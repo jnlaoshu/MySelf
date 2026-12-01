@@ -1,8 +1,8 @@
 # 规则名称: AIGC
-# 规则统计: 146
+# 规则统计: 147
 # 规则来源: blackmatrix7, ConnersHua, Repcz
 # 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Surge/Rule/AIGC.list
-# 更新时间: 2026-11-30 16:59:41
+# 更新时间: 2026-12-02 00:38:26
 
 DOMAIN,ai.google.dev
 DOMAIN,aicode.googleapis.com
@@ -132,6 +132,7 @@ DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
 DOMAIN-SUFFIX,openaicom.imgix.net
 DOMAIN-SUFFIX,openart.ai
+DOMAIN-SUFFIX,opencode.ai
 DOMAIN-SUFFIX,openrouter.ai
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,poe.com
