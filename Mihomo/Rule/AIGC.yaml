@@ -1,8 +1,8 @@
 # 规则名称: AIGC
-# 规则统计: 146
+# 规则统计: 147
 # 规则来源: blackmatrix7, ConnersHua, Repcz
 # 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Mihomo/Rule/AIGC.yaml
-# 更新时间: 2026-12-03 06:01:57
+# 更新时间: 2026-12-04 09:28:42
 
 payload:
   - DOMAIN,ai.google.dev
@@ -62,6 +62,7 @@ payload:
   - DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com
   - DOMAIN-KEYWORD,colab
   - DOMAIN-KEYWORD,developerprofiles
+  - DOMAIN-KEYWORD,geminiweb-pa.clients
   - DOMAIN-KEYWORD,generativelanguage
   - DOMAIN-KEYWORD,labs.google
   - DOMAIN-KEYWORD,notebooklm.google
