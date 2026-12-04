@@ -1,8 +1,8 @@
 # 规则名称: AIGC
-# 规则统计: 147
+# 规则统计: 148
 # 规则来源: blackmatrix7, ConnersHua, Repcz
 # 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/AIGC.yaml
-# 更新时间: 2026-12-02 00:28:51
+# 更新时间: 2026-12-04 09:21:54
 
 no_resolve: true
 domain_set:
@@ -144,6 +144,7 @@ domain_keyword_set:
 - alkalimakersuite-pa.clients6.google.com
 - colab
 - developerprofiles
+- geminiweb-pa.clients
 - generativelanguage
 - labs.google
 - notebooklm.google
