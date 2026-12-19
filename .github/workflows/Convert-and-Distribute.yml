@@ -1,6 +1,6 @@
 # =============================================================================
 # 工作流：规则转换与多平台分发
-# 更新：2026.08.16 11:33
+# 更新：2026.12.19（改为 Build 成功后触发分发；依赖钉版本）
 #
 # 功能：
 #   - 仅对 Egern/Rule 下的 AdBlock、AIGC、Telegram 多源合并规则进行转换，转换后分发到各平台对应目录
@@ -14,8 +14,10 @@ name: Convert and Distribute
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "40 0 * * *"
+  # 等 Build 成功后再分发，避免拿到昨天的规则（原 cron 0:40 与 Build 0:30 只隔 10 分钟会撞车）
+  workflow_run:
+    workflows: ["Build"]
+    types: [completed]
 
 concurrency:
   group: convert-and-distribute-rules
@@ -27,6 +29,7 @@ permissions:
 
 jobs:
   Convert:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     env:
       TZ: Asia/Shanghai
@@ -46,7 +49,7 @@ jobs:
       - name: Install Python Dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install pyyaml requests
+          pip install "requests==2.32.3" "PyYAML==6.0.2" "urllib3==2.2.3"
 
       - name: Convert and Distribute Rules
         shell: bash
