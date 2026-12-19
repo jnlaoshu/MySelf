@@ -1,5 +1,5 @@
 #!name=地图三合一去广告
-#!desc=2026.07.20 更新 | 高德地图、百度地图、腾讯地图去广告与精简
+#!desc=2026.12.19 更新 | 高德地图、百度地图、腾讯地图去广告与精简
 #!author=AI优化, RuCu6, ddgksf2013, fmz200, bai1zi, 可莉🅥, laoshu
 #!homepage=https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Module/MapAdBlock.yaml
 
@@ -67,4 +67,4 @@ Amap_Remove_Ads_M5ZB = type=http-response, pattern=^https:\/\/m5-zb\.amap\.com\/
 BaiduMap_Remove_Ads = type=http-response, pattern=^https?:\/\/newclient\.map\.baidu\.com\/(client\/phpui\d*\/\?([^#]*&)?qt=(ads|splash|startpage|openad|hw)|client\/crossmarketing|client\/(usersystem\/home\/dynamic|msgcenter\/pull)|operation\/activity), requires-body=true, script-path=https://ddgksf2013.top/scripts/bdmap.ads.js
 
 [MITM]
-hostname = *.amap.com, *.bdstatic.com, *.map.qq.com, newclient.map.baidu.com
+hostname = m5.amap.com, m5-zb.amap.com, ai.amap.com, sns.amap.com, newclient.map.baidu.com, sv.map.qq.com, dss0.bdstatic.com, tb1.bdstatic.com, tb2.bdstatic.com
