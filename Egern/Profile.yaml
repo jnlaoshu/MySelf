@@ -1,7 +1,7 @@
 # ==========================================
 # 配置文件: Egern@laoshu 专用配置
 # 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Profile.yaml
-# 更新时间: 2026.12.19 11:10
+# 更新时间: 2026.12.19 12:27
 # 适配版本: Egern 2.22.0 (TestFlight Build 804)
 # ==========================================
 # 主要功能：
@@ -48,6 +48,16 @@ bypass_tunnel_proxy:
 - '*.boc.cn'  # 中行
 - '*.bankcomm.com'  # 交行
 - '*.snccb.com'  # 遂宁银行
+# 微信图片/视频/头像 CDN 直接绕过隧道（不进 TUN，加载最快）
+- '*.qpic.cn'
+- '*.gtimg.cn'
+- '*.gtimg.com'
+- '*.qlogo.cn'
+- '*.tc.qq.com'
+- '*.wx.qq.com'
+- '*.wechat.com'
+- '*.weixin.com'
+- '*.video.qq.com'
 hijack_dns:
 - '*:53'                             # 劫持所有 53 端口 DNS 请求，交由下方 dns 模块处理
 
@@ -197,6 +207,28 @@ dns:
       value: DNSPod
   - domain_suffix:
       match: weixin.com
+      value: DNSPod
+  # 微信图片/头像 CDN（v8：此前落境外 DoH 兜底，CDN 调度到远端节点导致图片慢）
+  - domain_suffix:
+      match: qpic.cn
+      value: DNSPod
+  - domain_suffix:
+      match: gtimg.cn
+      value: DNSPod
+  - domain_suffix:
+      match: gtimg.com
+      value: DNSPod
+  - domain_suffix:
+      match: qlogo.cn
+      value: DNSPod
+  - domain_suffix:
+      match: qq.com
+      value: DNSPod
+  - domain_suffix:
+      match: servicewechat.com
+      value: DNSPod
+  - domain_suffix:
+      match: tenpay.com
       value: DNSPod
   - domain_suffix:
       match: xhscdn.com
@@ -446,6 +478,14 @@ real_ip_domains:
 - '*.boc.cn'
 - '*.bankcomm.com'
 - '*.snccb.com'
+# 微信图片/头像 CDN（真实 IP，避免 Fake-IP 影响 CDN 就近调度）
+- '*.qpic.cn'
+- '*.gtimg.cn'
+- '*.gtimg.com'
+- '*.qlogo.cn'
+- '*.qq.com'
+- '*.servicewechat.com'
+- '*.tenpay.com'
 
 # ------------------------------------------
 # 四、策略组
@@ -689,6 +729,7 @@ policy_groups:
     - DIRECT
     - Proxy
     flatten: true
+    block_quic: false  # v8：微信图片/视频走 QUIC，全局阻断会反复重试回落 TCP 导致慢
     icon: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/image/WeChat.png
 
 # —— 4.10 广告拦截（隐藏）：仅 REJECT，供 rules 中的广告规则引用 ——
