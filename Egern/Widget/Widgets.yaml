@@ -2,14 +2,14 @@
 # 📌 模块名称: Egern 桌面小组件合集
 # ✨ 主要功能: 提供全套小组件的全局可视化配置入口。完美适配最新版底层 JS 的各项高阶能力，包含黄历定制、时光倒数（防调休）、专属纪念日、全国油价定位及高可用多节点 SSH 服务器监控。
 # 🔗 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/Widgets.yaml
-# ⏱️ 更新时间: 2026.07.20 17:00
+# ⏱️ 更新时间: 2026.12.19 12:31
 # ==========================================
 
 name: "Egern 桌面小组件合集"
 description: "包含：岁时黄历、时光倒数、网络雷达、全国油价、服务器监控"
 
 auto_update:
-  interval: 43200
+  interval: 86400  # 与主配置 update_interval 统一为 24 小时
 
 env_schema:
 
@@ -273,9 +273,11 @@ scriptings:
   - generic:
       name: 岁时黄历
       script_url: https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/Almanac.js
+      timeout: 10
   - generic:
       name: 时光倒数
       script_url: https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/Countdown.js
+      timeout: 10
   - generic:
       name: 网络雷达
       script_url: https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/NetRadar.js
