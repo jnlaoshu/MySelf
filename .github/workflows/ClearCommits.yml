@@ -24,18 +24,19 @@ on:
 # -----------------------------------------------------------------------------
 permissions:
   contents: write   # 允许强制推送和修改仓库内容
+  actions: write    # 允许删除工作流运行记录
 
 # -----------------------------------------------------------------------------
 # 任务定义
 # -----------------------------------------------------------------------------
 jobs:
   build:
-    runs-on: windows-latest   # 使用 Windows 环境以兼容某些清理工具
+    runs-on: ubuntu-latest
 
     steps:
       # 检出仓库（指定默认分支，请根据实际情况修改 ref）
       - name: Checkout Repository
-        uses: actions/checkout@v7.0.0
+        uses: actions/checkout@v5
         with:
           ref: main   # 请将 main 替换为您的默认分支名称（如 master）
 
@@ -59,7 +60,7 @@ jobs:
 
       # 删除所有历史工作流运行记录（释放 GitHub 存储空间）
       - name: Cleanup Workflow Runs
-        uses: Mattraks/delete-workflow-runs@main
+        uses: Mattraks/delete-workflow-runs@v2.1.1  # 钉版本，勿用 @main
         with:
           retain_days: 0          # 保留天数（0 表示不保留任何历史）
           keep_minimum_runs: 2    # 最少保留运行次数（0 表示全部删除）
