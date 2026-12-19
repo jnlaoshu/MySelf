@@ -1,11 +1,10 @@
 #!name=雪球去广告
-#!desc=2026.05.03 11:00 更新。移除开屏广告、各类横幅广告、信息流广告、帖内广告、新用户定向广告、各类弹窗、股票/基金/私募/直播推荐。
+#!desc=2026.12.19 10:10 更新。移除开屏广告、各类横幅广告、信息流广告、帖内广告、新用户定向广告、各类弹窗、股票/基金/私募/直播推荐
 #!author=AI优化, 可莉🅥
 #!homepage=https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Module/Xueqiu.yaml
 
-https://monica.im/en/tools/rewrite-text
-# 开屏与促销广告精准拦截
-^https?:\/\/api\.xueqiu\.com\/snowpard\/launch_strategy\/query\.json _ reject-dict
+[URL Rewrite]
+# 开屏与促销广告精准拦截（launch_strategy 由下方 Map Local 处理，不再重复 reject）
 ^https?:\/\/api\.xueqiu\.com\/brand\/search\/v1\.json _ reject-dict
 ^https?:\/\/(api|promo)\.xueqiu\.com\/promotion\/(display_cache|display_ad|feed_display|search_ad) _ reject-dict
 
@@ -30,4 +29,4 @@ http-response-jq ^https:\/\/open\.xueqiu\.com\/mpaas\/config\/content\?.*timelin
 ^https:\/\/fund\.xueqiu\.com\/fundx\/activity\/x\/web\/c\/index\/dataByCode\? data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
 [MITM]
-hostname = %APPEND% api.xueqiu.com, promo.xueqiu.com, open.xueqiu.com, stock.xueqiu.com, fund.xueqiu.com, *.xueqiu.com, 39.103.79.14, 39.106.97.84, 47.95.49.75, 101.201.62.20, 101.201.62.26, 101.201.175.228, 124.250.48.3, 182.92.145.50, 182.92.251.113
+hostname = %APPEND% api.xueqiu.com, promo.xueqiu.com, open.xueqiu.com, stock.xueqiu.com, fund.xueqiu.com
