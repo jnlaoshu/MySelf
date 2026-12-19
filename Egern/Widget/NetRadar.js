@@ -12,7 +12,7 @@
  * • 稳健防护：针对 Fallback 策略组深度调优 AI 并发熔断机制，显著提升 ChatGPT 探测成功率。
  *
  * 🔗 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/NetRadar.js
- * ⏱️ 更新时间: 2026.08.17 09:00
+ * ⏱️ 更新时间: 2026.12.19 12:32
  * ==========================================
  */
 
@@ -29,6 +29,53 @@ export default async function (ctx) {
     'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
     'Cache-Control': 'no-cache, no-store, must-revalidate',
     'Pragma': 'no-cache'
+  };
+
+  // ── 共享探测层（小/中/大号共用，2026.12.19 去重）──
+  const httpGet = async (url, timeoutMs = 3500) => {
+    const start = Date.now();
+    try {
+      const resp = await ctx.http.get(url, { headers: commonHeaders, timeout: timeoutMs });
+      const text = await resp.text();
+      const json = JSON.parse(text);
+      return { data: json.data || json, ping: Date.now() - start };
+    } catch (e) { return { data: {}, ping: 0 }; }
+  };
+
+  async function timed(fn, timeoutMs = 3500) {
+    const start = Date.now();
+    try {
+      const result = await Promise.race([
+        fn(), new Promise((_, reject) => setTimeout(() => reject(new Error('Timeout')), timeoutMs))
+      ]);
+      return { ...result, ms: Date.now() - start };
+    } catch { return { code: 'ERR', ms: 0 }; }
+  }
+
+  const probe = (url, okStatuses, timeoutMs, followRedirect) => async () => {
+    const res = await ctx.http.get(url, { timeout: timeoutMs, headers: commonHeaders, ...(followRedirect === false ? { followRedirect: false } : {}) }).catch(() => null);
+    return { code: res && okStatuses.includes(res.status) ? 'OK' : 'ERR' };
+  };
+  const checkYouTube = (t = 3500) => probe('https://www.youtube.com/generate_204', [204], t)();
+  const checkNetflix = (t = 3500) => probe('https://www.netflix.com/generate_204', [204, 200], t, false)();
+  const checkSpotify = (t = 3500) => probe('https://open.spotify.com/', [200], t, false)();
+  const checkGrok    = (t = 3500) => probe('https://grok.com/', [200], t, false)();
+  const checkChatGPT = () => probe('https://chatgpt.com/', [200, 302, 401, 404], 4500, false)();
+  const checkClaude  = () => probe('https://api.anthropic.com/', [404, 401, 200], 4500, false)();
+  async function checkDisney() { const res = await ctx.http.get('https://www.disneyplus.com/', { timeout: 4500, headers: commonHeaders, followRedirect: false }).catch(() => null); return { code: (res && res.status !== 403) ? 'OK' : 'ERR' }; }
+  async function checkGemini() {
+    const startTime = Date.now();
+    try {
+      await ctx.http.get("https://generativelanguage.googleapis.com/v1beta/models", {
+        headers: { "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" },
+        timeout: 4500
+      });
+      return { status: 'OK', delay: `${Date.now() - startTime}ms` };
+    } catch (e) { return { status: 'ERR', delay: '--' }; }
+  }
+  const POLICY_REGION = {
+    'YouTube': 'HK', 'Netflix': 'SG', 'Disney+': 'SG', 'Spotify': 'US',
+    'ChatGPT': 'US', 'Claude': 'US', 'Gemini': 'US', 'Grok': 'US'
   };
 
   if (isSmall || isMedium) {
@@ -65,50 +112,6 @@ export default async function (ctx) {
     const mkSpacer = (length) => length != null ? { type: "spacer", length } : { type: "spacer" };
     const backgroundGradient = { type: 'linear', colors: C.bg, startPoint: { x: 0, y: 0 }, endPoint: { x: 1, y: 1 } };
 
-    const httpGet = async (url) => {
-      try {
-        const start = Date.now();
-        const resp = await ctx.http.get(url, { headers: commonHeaders, timeout: 3500 });
-        const text = await resp.text();
-        const json = JSON.parse(text);
-        return { data: json.data || json, ping: Date.now() - start };
-      } catch (e) { return { data: {}, ping: 0 }; }
-    };
-
-    async function timed(fn, timeoutMs = 3500) {
-      const start = Date.now();
-      try {
-        const result = await Promise.race([
-          fn(), new Promise((_, reject) => setTimeout(() => reject(new Error('Timeout')), timeoutMs))
-        ]);
-        return { ...result, ms: Date.now() - start };
-      } catch { return { code: 'ERR', ms: 0 }; }
-    }
-
-    async function checkYouTube() { const res = await ctx.http.get(`https://www.youtube.com/generate_204`, { timeout: 3500, headers: commonHeaders }).catch(() => null); return { code: res?.status === 204 ? 'OK' : 'ERR' }; }
-    async function checkNetflix() { const res = await ctx.http.get(`https://www.netflix.com/generate_204`, { timeout: 3500, headers: commonHeaders, followRedirect: false }).catch(() => null); return { code: (res?.status === 204 || res?.status === 200) ? 'OK' : 'ERR' }; }
-    async function checkDisney() { const res = await ctx.http.get(`https://www.disneyplus.com/`, { timeout: 4500, headers: commonHeaders, followRedirect: false }).catch(() => null); return { code: (res && res.status !== 403) ? 'OK' : 'ERR' }; }
-    async function checkSpotify() { const res = await ctx.http.get(`https://open.spotify.com/`, { timeout: 3500, headers: commonHeaders, followRedirect: false }).catch(() => null); return { code: res && res.status === 200 ? 'OK' : 'ERR' }; }
-    async function checkChatGPT() { const res = await ctx.http.get(`https://chatgpt.com/`, { timeout: 4500, headers: commonHeaders, followRedirect: false }).catch(() => null); return { code: (res && (res.status === 200 || res.status === 302 || res.status === 401 || res.status === 404)) ? 'OK' : 'ERR' }; }
-    async function checkClaude() { const res = await ctx.http.get(`https://api.anthropic.com/`, { timeout: 4500, headers: commonHeaders, followRedirect: false }).catch(() => null); return { code: (res && (res.status === 404 || res.status === 401 || res.status === 200)) ? 'OK' : 'ERR' }; }
-    async function checkGemini() {
-      const startTime = Date.now();
-      try {
-        // 探测无 Geo-IP 强前端拦截的底层 API 模型接口
-        const res = await ctx.http.get("https://generativelanguage.googleapis.com/v1beta/models", {
-          headers: {
-            "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-          },
-          timeout: 4500
-        });
-        // 只要 API 有响应（包含 403），即代表链路畅通且节点解锁成功
-        const delay = Date.now() - startTime;
-        return { status: 'OK', delay: `${delay}ms` };
-      } catch (e) {
-        return { status: 'ERR', delay: '--' };
-      }
-    }
-    async function checkGrok() { const res = await ctx.http.get(`https://grok.com/`, { timeout: 3500, headers: commonHeaders, followRedirect: false }).catch(() => null); return { code: res && res.status === 200 ? 'OK' : 'ERR' }; }
 
     const getFlagEmoji = (cc) => {
       if (!cc || cc === '--' || cc === 'XX') return "";
@@ -195,11 +198,6 @@ export default async function (ctx) {
       const nodeLoc   = [getFlagEmoji(nodeCountryCode), node.country, node.city].filter(Boolean).join(" ");
       const asnStr    = node.as ? String(node.as).split(' ')[0] : "";
       const r3Content = [node.query || node.ip || "获取中...", nodeLoc, asnStr, proxyProtocol].filter(Boolean).join(" / ");
-
-      const POLICY_REGION = {
-        'YouTube': 'HK', 'Netflix': 'SG', 'Disney+': 'SG', 'Spotify': 'US',
-        'ChatGPT': 'US', 'Claude':  'US', 'Gemini':  'US', 'Grok':    'US'
-      };
 
       const uf = (res, name) => {
         const isOk = res && (res.code === 'OK' || res.status === 'OK');
@@ -346,48 +344,6 @@ export default async function (ctx) {
 
     const isDarkMode = ctx.device?.isDarkMode || false;
 
-    const httpGet = async (url) => {
-      const start = Date.now();
-      try {
-        const resp = await ctx.http.get(url, { headers: commonHeaders, timeout: TIMEOUT_MS });
-        const text = await resp.text();
-        const json = JSON.parse(text);
-        return { data: json.data || json, ping: Date.now() - start };
-      } catch (e) { return { data: {}, ping: 0 }; }
-    };
-
-    async function timed(fn, timeoutMs = TIMEOUT_MS) {
-      const start = Date.now();
-      try {
-        const result = await Promise.race([ fn(), new Promise((_, reject) => setTimeout(() => reject(new Error('Timeout')), timeoutMs)) ]);
-        return { ...result, ms: Date.now() - start };
-      } catch { return { code: 'ERR', ms: 0 }; }
-    }
-
-    async function checkYouTube() { const res = await ctx.http.get(`https://www.youtube.com/generate_204`, { timeout: TIMEOUT_MS, headers: commonHeaders }).catch(() => null); return { code: res?.status === 204 ? 'OK' : 'ERR' }; }
-    async function checkNetflix() { const res = await ctx.http.get(`https://www.netflix.com/generate_204`, { timeout: TIMEOUT_MS, headers: commonHeaders, followRedirect: false }).catch(() => null); return { code: (res?.status === 204 || res?.status === 200) ? 'OK' : 'ERR' }; }
-    async function checkDisney() { const res = await ctx.http.get(`https://www.disneyplus.com/`, { timeout: 4500, headers: commonHeaders, followRedirect: false }).catch(() => null); return { code: (res && res.status !== 403) ? 'OK' : 'ERR' }; }
-    async function checkSpotify() { const res = await ctx.http.get(`https://open.spotify.com/`, { timeout: TIMEOUT_MS, headers: commonHeaders, followRedirect: false }).catch(() => null); return { code: res && res.status === 200 ? 'OK' : 'ERR' }; }
-    async function checkChatGPT() { const res = await ctx.http.get(`https://chatgpt.com/`, { timeout: 4500, headers: commonHeaders, followRedirect: false }).catch(() => null); return { code: (res && (res.status === 200 || res.status === 302 || res.status === 401 || res.status === 404)) ? 'OK' : 'ERR' }; }
-    async function checkClaude() { const res = await ctx.http.get(`https://api.anthropic.com/`, { timeout: 4500, headers: commonHeaders, followRedirect: false }).catch(() => null); return { code: (res && (res.status === 404 || res.status === 401 || res.status === 200)) ? 'OK' : 'ERR' }; }
-    async function checkGemini() {
-      const startTime = Date.now();
-      try {
-        // 探测无 Geo-IP 强前端拦截的底层 API 模型接口
-        const res = await ctx.http.get("https://generativelanguage.googleapis.com/v1beta/models", {
-          headers: {
-            "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-          },
-          timeout: 4500
-        });
-        // 只要 API 有响应（包含 403），即代表链路畅通且节点解锁成功
-        const delay = Date.now() - startTime;
-        return { status: 'OK', delay: `${delay}ms` };
-      } catch (e) {
-        return { status: 'ERR', delay: '--' };
-      }
-    }
-    async function checkGrok() { const res = await ctx.http.get(`https://grok.com/`, { timeout: TIMEOUT_MS, headers: commonHeaders, followRedirect: false }).catch(() => null); return { code: res && res.status === 200 ? 'OK' : 'ERR' }; }
 
     const d = ctx.device || {};
     const localIP = d.ipv4?.address || "127.0.0.1";
@@ -401,12 +357,12 @@ export default async function (ctx) {
       localInfo, nodeInfo, pureInfo, ipv6Resp,
       youtube, netflix, disney, spotify, chatgpt, claude, gemini, grok
     ] = await Promise.all([
-      httpGet('https://myip.ipip.net/json'),
-      httpGet(`http://ip-api.com/json/?lang=zh-CN&_t=${Date.now()}`),
-      httpGet('https://my.ippure.com/v1/info'),
-      httpGet('https://api64.ipify.org?format=json'),
-      timed(checkYouTube, TIMEOUT_MS), timed(checkNetflix, TIMEOUT_MS), timed(checkDisney, 4500), timed(checkSpotify, TIMEOUT_MS),
-      timed(checkChatGPT, 4500), timed(checkClaude, 4500), timed(checkGemini, 4500), timed(checkGrok, TIMEOUT_MS)
+      httpGet('https://myip.ipip.net/json', TIMEOUT_MS),
+      httpGet(`http://ip-api.com/json/?lang=zh-CN&_t=${Date.now()}`, TIMEOUT_MS),
+      httpGet('https://my.ippure.com/v1/info', TIMEOUT_MS),
+      httpGet('https://api64.ipify.org?format=json', TIMEOUT_MS),
+      timed(() => checkYouTube(TIMEOUT_MS), TIMEOUT_MS), timed(() => checkNetflix(TIMEOUT_MS), TIMEOUT_MS), timed(checkDisney, 4500), timed(() => checkSpotify(TIMEOUT_MS), TIMEOUT_MS),
+      timed(checkChatGPT, 4500), timed(checkClaude, 4500), timed(checkGemini, 4500), timed(() => checkGrok(TIMEOUT_MS), TIMEOUT_MS)
     ]);
 
     const local = localInfo.data || {};
@@ -449,11 +405,6 @@ export default async function (ctx) {
     
     const netIconName = wifiSsid ? 'wifi.circle.fill' : (cellularRadio ? 'antenna.radiowaves.left.and.right' : 'wifi.slash');
     const netTitle = wifiSsid ? `${ispPrefix}${wifiSsid}` : (radioType ? `${ispPrefix}${radioType}` : "未连接");
-
-    const POLICY_REGION = {
-      'YouTube': 'HK', 'Netflix': 'SG', 'Disney+': 'SG', 'Spotify': 'US',
-      'ChatGPT': 'US', 'Claude':  'US', 'Gemini':  'US', 'Grok':    'US'
-    };
 
     const resultInfo = (result, name) => {
       const available = result.code === 'OK' || result.status === 'OK';
