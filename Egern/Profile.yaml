@@ -1,12 +1,13 @@
 # ==========================================
 # 配置文件: Egern@laoshu 专用配置
 # 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Profile.yaml
-# 更新时间: 2026.12.19
+# 更新时间: 2026.12.19 11:10
 # 适配版本: Egern 2.22.0 (TestFlight Build 804)
 # ==========================================
 # 主要功能：
 #  1. 节点：Sub-Store 合集 AllServer 节点池，地区 smart 组按站点自动选优，
-#     AIGC/PayPal/Netflix/Disney 请在组内钉具体节点保证出口 IP 稳定。
+#     AIGC/PayPal 默认走「美国稳定」（在「美国手动」钉一个节点，故障自动切、恢复切回）；
+#     Netflix/Disney 请在组内钉具体节点保证出口 IP 稳定。
 #  2. 分流：国内直连、境外代理；字节/快手/小红书内联直连排在 TikTok 之前；
 #     Oracle 四域名（oracle.com/oraclecloud.com/cybersource.com/online-metrix.net）永久直连。
 #  3. DNS：厂商分流解析（阿里/腾讯/字节/Google），DoH 域名 hosts 钉 IP，
@@ -28,6 +29,25 @@ vif_only: true                       # 仅使用虚拟网卡（VIF）模式接�
 block_quic: true                     # 全局阻断 QUIC(UDP 443)，强制回落 TCP 以便 MITM/分流；需要 QUIC 的策略组单独设 block_quic: false
 close_connections_on_policy_change: true  # 切换策略组时关闭已有连接，使新策略立即生效
 hide_vpn_icon: false                 # 不隐藏状态栏 VPN 图标
+# 银行 App 绕过隧道代理（流量不进 VIF，缓解银行 VPN/代理检测；仍检测系统 VPN 状态的 App 只能临时关代理）
+bypass_tunnel_proxy:
+- '*.cebank.com'  # 光大
+- '*.cmbc.com.cn'  # 民生
+- '*.psbc.com'  # 邮储
+- '*.cgbchina.com.cn'  # 广发
+- '*.cmbchina.com'  # 招商
+- '*.citicbank.com'  # 中信
+- '*.ecitic.com'  # 中信动卡空间
+- '*.cib.com.cn'  # 兴业
+- '*.bocd.com.cn'  # 成都
+- '*.abchina.com.cn'  # 农行
+- '*.icbc.com.cn'  # 工行
+- '*.pingan.com'  # 平安
+- '*.spdb.com.cn'  # 浦发
+- '*.ccb.com'  # 建行
+- '*.boc.cn'  # 中行
+- '*.bankcomm.com'  # 交行
+- '*.snccb.com'  # 遂宁银行
 hijack_dns:
 - '*:53'                             # 劫持所有 53 端口 DNS 请求，交由下方 dns 模块处理
 
@@ -408,6 +428,24 @@ real_ip_domains:
 - '*.oraclecloud.com'
 - '*.cybersource.com'
 - '*.online-metrix.net'
+# 银行 App（真实 IP，避免 Fake-IP 触发风控）
+- '*.cebank.com'
+- '*.cmbc.com.cn'
+- '*.psbc.com'
+- '*.cgbchina.com.cn'
+- '*.cmbchina.com'
+- '*.citicbank.com'
+- '*.ecitic.com'
+- '*.cib.com.cn'
+- '*.bocd.com.cn'
+- '*.abchina.com.cn'
+- '*.icbc.com.cn'
+- '*.pingan.com'
+- '*.spdb.com.cn'
+- '*.ccb.com'
+- '*.boc.cn'
+- '*.bankcomm.com'
+- '*.snccb.com'
 
 # ------------------------------------------
 # 四、策略组
@@ -445,6 +483,23 @@ policy_groups:
     - 全部节点
     flatten: true
     filter: (?i)(?:🇺🇸|美国|洛杉矶|硅谷|西雅图|芝加哥|达拉斯|纽约|迈阿密|休斯顿|亚特兰大|波特兰|丹佛|凤凰城|底特律|盐湖城|拉斯维加斯|华盛顿|圣何塞|\b(?:US|USA|United[\s_-]*States|America)\b)
+    icon: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/image/UnitedStates.png
+
+# —— 美国手动 + 美国稳定（v7）：AIGC/PayPal 专用，平时钉一个美国节点保证出口 IP 不变，
+#    节点故障自动切到美国节点(smart)，恢复后自动切回；导入后请在「美国手动」里选一次节点 ——
+- select:
+    name: 美国手动
+    policies:
+    - 全部节点
+    flatten: true
+    filter: (?i)(?:🇺🇸|美国|洛杉矶|硅谷|西雅图|芝加哥|达拉斯|纽约|迈阿密|休斯顿|亚特兰大|波特兰|丹佛|凤凰城|底特律|盐湖城|拉斯维加斯|华盛顿|圣何塞|\b(?:US|USA|United[\s_-]*States|America)\b)
+    icon: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/image/UnitedStates.png
+- fallback:
+    name: 美国稳定
+    policies:
+    - 美国手动
+    - 美国节点
+    interval: 600
     icon: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/image/UnitedStates.png
 - smart:
     name: 台湾节点
@@ -499,11 +554,11 @@ policy_groups:
     - 其他节点
     icon: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/image/Proxy.png
 
-# —— 4.4 AI 服务：优先美国节点（部分 AI 服务对港区不友好）；关闭 QUIC 阻断 ——
-#    2.22 起美国节点(smart)按站点分散出口，要 IP 稳定请在本组内钉一个具体美国节点（flatten 保留的原因）
+# —— 4.4 AI 服务：默认美国稳定（手动钉节点+故障自动切换，见美国手动）；关闭 QUIC 阻断 ——
 - select:
     name: AIGC
     policies:
+    - 美国稳定
     - 美国节点
     - Proxy
     flatten: true
@@ -549,11 +604,11 @@ policy_groups:
     flatten: true
     icon: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/image/Bing.png
 
-# —— 4.7 金融支付：优先美国节点 ——
-#    同 AIGC：支付风控怕 IP 漂移，请在本组内钉具体节点，别直接选美国节点(smart)
+# —— 4.7 金融支付：默认美国稳定，支付风控怕 IP 漂移，不要直接选美国节点(smart) ——
 - select:
     name: PayPal
     policies:
+    - 美国稳定
     - 美国节点
     - Proxy
     flatten: true
@@ -662,6 +717,59 @@ rules:
     policy: DIRECT
 - domain_suffix:
     match: online-metrix.net
+    policy: DIRECT
+
+# —— 0a. 银行直连（在广告拦截之前，银行域名不被误拦、不走代理出口）——
+- domain_suffix:
+    match: cebank.com
+    policy: DIRECT
+- domain_suffix:
+    match: cmbc.com.cn
+    policy: DIRECT
+- domain_suffix:
+    match: psbc.com
+    policy: DIRECT
+- domain_suffix:
+    match: cgbchina.com.cn
+    policy: DIRECT
+- domain_suffix:
+    match: cmbchina.com
+    policy: DIRECT
+- domain_suffix:
+    match: citicbank.com
+    policy: DIRECT
+- domain_suffix:
+    match: ecitic.com
+    policy: DIRECT
+- domain_suffix:
+    match: cib.com.cn
+    policy: DIRECT
+- domain_suffix:
+    match: bocd.com.cn
+    policy: DIRECT
+- domain_suffix:
+    match: abchina.com.cn
+    policy: DIRECT
+- domain_suffix:
+    match: icbc.com.cn
+    policy: DIRECT
+- domain_suffix:
+    match: pingan.com
+    policy: DIRECT
+- domain_suffix:
+    match: spdb.com.cn
+    policy: DIRECT
+- domain_suffix:
+    match: ccb.com
+    policy: DIRECT
+- domain_suffix:
+    match: boc.cn
+    policy: DIRECT
+- domain_suffix:
+    match: bankcomm.com
+    policy: DIRECT
+- domain_suffix:
+    match: snccb.com
     policy: DIRECT
 
 # —— 1. 局域网直连 ——
@@ -928,6 +1036,24 @@ mitm:
     - '*.oraclecloud.com'
     - '*.cybersource.com'
     - '*.online-metrix.net'
+    # 银行（永不解密）
+    - '*.cebank.com'
+    - '*.cmbc.com.cn'
+    - '*.psbc.com'
+    - '*.cgbchina.com.cn'
+    - '*.cmbchina.com'
+    - '*.citicbank.com'
+    - '*.ecitic.com'
+    - '*.cib.com.cn'
+    - '*.bocd.com.cn'
+    - '*.abchina.com.cn'
+    - '*.icbc.com.cn'
+    - '*.pingan.com'
+    - '*.spdb.com.cn'
+    - '*.ccb.com'
+    - '*.boc.cn'
+    - '*.bankcomm.com'
+    - '*.snccb.com'
     # 微软 / Apple 系统服务
     - '*.microsoft.com'
     - '*.live.com'
