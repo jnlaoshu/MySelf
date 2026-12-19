@@ -1,5 +1,5 @@
 #!name=差旅出行去广告
-#!desc=2026.07.20 更新 | 滴滴、12306、携程、哈啰 等主流出行平台去广告
+#!desc=2026.12.19 更新 | 滴滴、12306、携程、哈啰 等主流出行平台去广告
 #!author=AI优化, LoonKissSurge, ZenmoFeiShi, kokoryh, blackmatrix7, RuCu6, 可莉🅥, laoshu
 #!homepage=https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Module/TravelAdBlock.yaml
 
@@ -54,4 +54,4 @@ http-response-jq ^https:\/\/api\.hellobike\.com\/api\.common\.activity\.AppAd\/g
 CR_Script = type=http-request, pattern=^https:\/\/mobile\.12306\.cn\/otsmobile\/app\/mgs\/mgw\.htm$, script-path=https://kelee.one/Resource/JavaScript/12306/12306_remove_ads.js, requires-body=true
 
 [MITM]
-hostname = hd.xiaojukeji.com, gwp.xiaojukeji.com, conf.diditaxi.com.cn, common.diditaxi.com.cn, api.udache.com, as.xiaojukeji.com, lion.didialift.com, ct.xiaojukeji.com, res.xiaojukeji.com, poi.map.xiaojukeji.com, daijia.kuaidadi.com, htwkop.xiaojukeji.com, ad.12306.cn, mobile.12306.cn, m.ctrip.com, ad.ctrip.com, ma-adx.ctrip.com, api.hellobike.com, ad.hellobike.com
+hostname = conf.diditaxi.com.cn, common.diditaxi.com.cn, api.udache.com, as.xiaojukeji.com, lion.didialift.com, ct.xiaojukeji.com, res.xiaojukeji.com, poi.map.xiaojukeji.com, daijia.kuaidadi.com, htwkop.xiaojukeji.com, ad.12306.cn, mobile.12306.cn, m.ctrip.com, api.hellobike.com
