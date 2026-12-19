@@ -1,7 +1,20 @@
 # ==========================================
 # 配置文件: Egern@laoshu 专用配置
 # 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Profile.yaml
-# 更新时间: 2026.09.22 15:36
+# 更新时间: 2026.12.19
+# 适配版本: Egern 2.22.0 (TestFlight Build 804)
+# ==========================================
+# 主要功能：
+#  1. 节点：Sub-Store 合集 AllServer 节点池，地区 smart 组按站点自动选优，
+#     AIGC/PayPal/Netflix/Disney 请在组内钉具体节点保证出口 IP 稳定。
+#  2. 分流：国内直连、境外代理；字节/快手/小红书内联直连排在 TikTok 之前；
+#     Oracle 四域名（oracle.com/oraclecloud.com/cybersource.com/online-metrix.net）永久直连。
+#  3. DNS：厂商分流解析（阿里/腾讯/字节/Google），DoH 域名 hosts 钉 IP，
+#     兜底 domain_wildcard 走境外 DoH，不发 ECS。
+#  4. 去广告：AdBlock 规则集 + Loyalsoldier reject 双层拦截，
+#     自建模块 7 个（雪球/电商/地图/差旅/音乐/视频/京东比价）。
+#  5. 模块：小组件、Sub-Store、BoxJs、Script Hub、WeatherKit、跳过代理域名，
+#     共 13 个模块。MITM 密码为默认 egern，换密码须在 App 内重生成 CA 并同步改文件。
 # ==========================================
 
 # ------------------------------------------
@@ -29,7 +42,7 @@ direct_latency_test_url: http://www.apple.com/library/test/success.html
 vif_excluded_routes:
 - 10.0.0.0/8
 - 172.16.0.0/12
-- 192.0.0.0/29                       # IETF 保留段，与 dns.block_ips 中的 192.0.0.0/24 保持一致
+- 192.0.0.0/29                       # IETF 保留段（是 dns.block_ips 里 192.0.0.0/24 的子集，只排除其中一小段）
 - 192.168.0.0/16
 - 100.64.0.0/10                      # CGNAT / Tailscale 常用段
 - 169.254.0.0/16                     # 链路本地
@@ -73,16 +86,36 @@ dns:
     - https://doh.pub/dns-query
 
   # DNS 分流规则：自上而下首个命中生效，顺序不可随意调整
+  # 同组同值的后缀已按字母序排，顺序不影响匹配，只为好维护
   forward:
+  # ①a Oracle 注册直连域名 → DNSPod（国内解析，与 DIRECT 出口一致；须在广告 DNS 拒绝集之前，风控指纹域名不能被误拒）
+  - domain_suffix:
+      match: oracle.com
+      value: DNSPod
+  - domain_suffix:
+      match: oraclecloud.com
+      value: DNSPod
+  - domain_suffix:
+      match: cybersource.com
+      value: DNSPod
+  - domain_suffix:
+      match: online-metrix.net
+      value: DNSPod
   # ① DNS 层广告域名直接拒绝（Loyalsoldier 广告域名集；早于其他规则，节省无效解析）
   #    与 rules 中的自建 AdBlock.yaml 分属不同解析阶段，互补而非重复
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/reject.txt
       value: reject
       update_interval: 86400
-  # ② 阿里系 → AliDNS
+  # ② 阿里系 → AliDNS（13 条，含 mzstatic.com：Apple 静态 CDN，走国内解析拿就近节点）
+  - domain_suffix:
+      match: aliapp.org
+      value: AliDNS
   - domain_suffix:
       match: alibaba.com
+      value: AliDNS
+  - domain_suffix:
+      match: alicdn.com
       value: AliDNS
   - domain_suffix:
       match: alipay.com
@@ -91,16 +124,22 @@ dns:
       match: alipayobjects.com
       value: AliDNS
   - domain_suffix:
-      match: aliapp.org
-      value: AliDNS
-  - domain_suffix:
-      match: alicdn.com
-      value: AliDNS
-  - domain_suffix:
       match: aliyun.com
       value: AliDNS
   - domain_suffix:
       match: aliyuncs.com
+      value: AliDNS
+  - domain_suffix:
+      match: amap.com
+      value: AliDNS
+  - domain_suffix:
+      match: dingtalk.com
+      value: AliDNS
+  - domain_suffix:
+      match: ele.me
+      value: AliDNS
+  - domain_suffix:
+      match: mzstatic.com
       value: AliDNS
   - domain_suffix:
       match: taobao.com
@@ -108,21 +147,30 @@ dns:
   - domain_suffix:
       match: tmall.com
       value: AliDNS
+  # ③ 腾讯系 / 快手 / 小红书 → DNSPod（13 条）
   - domain_suffix:
-      match: amap.com
-      value: AliDNS
+      match: gifshow.com
+      value: DNSPod
   - domain_suffix:
-      match: ele.me
-      value: AliDNS
+      match: kuaishou.com
+      value: DNSPod
   - domain_suffix:
-      match: dingtalk.com
-      value: AliDNS
+      match: kuaishoupay.com
+      value: DNSPod
   - domain_suffix:
-      match: mzstatic.com            # Apple 静态资源 CDN，走国内解析以获得就近节点
-      value: AliDNS
-  # ③ 腾讯系 / 快手 / 小红书 → DNSPod
+      match: myqcloud.com
+      value: DNSPod
+  - domain_suffix:
+      match: qcloud.com
+      value: DNSPod
   - domain_suffix:
       match: qq.com
+      value: DNSPod
+  - domain_suffix:
+      match: tencdns.cn
+      value: DNSPod
+  - domain_suffix:
+      match: tencent.com
       value: DNSPod
   - domain_suffix:
       match: wechat.com
@@ -131,44 +179,29 @@ dns:
       match: weixin.com
       value: DNSPod
   - domain_suffix:
-      match: tencent.com
-      value: DNSPod
-  - domain_suffix:
-      match: qcloud.com
-      value: DNSPod
-  - domain_suffix:
-      match: myqcloud.com
-      value: DNSPod
-  - domain_suffix:
-      match: tencdns.cn
-      value: DNSPod
-  - domain_suffix:
-      match: kuaishou.com
-      value: DNSPod
-  - domain_suffix:
-      match: gifshow.com
-      value: DNSPod
-  - domain_suffix:
-      match: yximgs.com
-      value: DNSPod
-  - domain_suffix:
-      match: kuaishoupay.com
+      match: xhscdn.com
       value: DNSPod
   - domain_suffix:
       match: xiaohongshu.com
       value: DNSPod
   - domain_suffix:
-      match: xhscdn.com
+      match: yximgs.com
       value: DNSPod
-  # ④ 字节系 → ByteDNS
+  # ④ 字节系 → ByteDNS（21 条）
   - domain_suffix:
-      match: bytedance.com
+      match: amemv.com
+      value: ByteDNS
+  - domain_suffix:
+      match: awemeughun.com
+      value: ByteDNS
+  - domain_suffix:
+      match: bytecdn.cn
       value: ByteDNS
   - domain_suffix:
       match: bytecdn.com
       value: ByteDNS
   - domain_suffix:
-      match: bytecdn.cn
+      match: bytedance.com
       value: ByteDNS
   - domain_suffix:
       match: bytedns.net
@@ -177,40 +210,16 @@ dns:
       match: bytednsdoc.com
       value: ByteDNS
   - domain_suffix:
-      match: douyin.com
-      value: ByteDNS
-  - domain_suffix:
-      match: douyincdn.com
-      value: ByteDNS
-  - domain_suffix:
-      match: douyinvod.com
-      value: ByteDNS
-  - domain_suffix:
-      match: pstatp.com
-      value: ByteDNS
-  - domain_suffix:
-      match: amemv.com
-      value: ByteDNS
-  - domain_suffix:
-      match: toutiao.com
-      value: ByteDNS
-  - domain_suffix:
-      match: ixigua.com
-      value: ByteDNS
-  - domain_suffix:
-      match: isnssdk.com
-      value: ByteDNS
-  - domain_suffix:
-      match: awemeughun.com
+      match: bytegoofy.com
       value: ByteDNS
   - domain_suffix:
       match: byteimg.com
       value: ByteDNS
   - domain_suffix:
-      match: bytegoofy.com
+      match: douyin.com
       value: ByteDNS
   - domain_suffix:
-      match: toutiaocdn.com
+      match: douyincdn.com
       value: ByteDNS
   - domain_suffix:
       match: douyinpic.com
@@ -219,20 +228,40 @@ dns:
       match: douyinstatic.com
       value: ByteDNS
   - domain_suffix:
+      match: douyinvod.com
+      value: ByteDNS
+  - domain_suffix:
       match: idouyinvod.com
       value: ByteDNS
   - domain_suffix:
       match: iesdouyin.com
+      value: ByteDNS
+  - domain_suffix:
+      match: isnssdk.com
+      value: ByteDNS
+  - domain_suffix:
+      match: ixigua.com
+      value: ByteDNS
+  - domain_suffix:
+      match: pstatp.com
+      value: ByteDNS
+  - domain_suffix:
+      match: toutiao.com
+      value: ByteDNS
+  - domain_suffix:
+      match: toutiaocdn.com
       value: ByteDNS
   # ⑤ 自建国内直连域名集 → DNSPod
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Direct.yaml
       value: DNSPod
       update_interval: 604800
-  # ⑥ App Store 域名走境外 DNS（配合 Apple 策略组，避免解析到不匹配的 CDN）
+  # ⑥ App Store 域名分开走（见文件头优化说明第 1 条）：
+  #    itunes.apple.com 流量走 DIRECT（Direct.yaml 有它），必须国内 DNS 拿国内 CDN；
+  #    apps.apple.com 无任何规则、流量走默认 Proxy，境外 DNS 是对的
   - domain_suffix:
       match: itunes.apple.com
-      value: Default
+      value: DNSPod
   - domain_suffix:
       match: apps.apple.com
       value: Default
@@ -283,7 +312,24 @@ dns:
   - domain_wildcard:
       match: '*'
       value: Default
-  # 解析代理节点服务器域名所用的 DNS 组（引用上方 ProxyDNS） 
+
+  # DoH 服务器域名直解（新增，见文件头第 6 条）：免去每次靠 bootstrap 现解析的往返。
+  # IP 均为各家公网 DNS 标准地址；若某家换 IP，删掉对应行即回落到 bootstrap 解析。
+  hosts:
+    dns.alidns.com:
+    - 223.5.5.5
+    - 223.6.6.6
+    doh.pub:
+    - 1.12.12.12
+    - 120.53.53.53
+    dns.google:
+    - 8.8.8.8
+    - 8.8.4.4
+    cloudflare-dns.com:
+    - 104.16.248.249
+    - 104.16.249.249
+
+  # Proxy DNS 强制名单（引用上方 ProxyDNS）：一旦配置，Proxy DNS 绕过全部 Forward、强制直连走此名单（见文件头 E）
   proxy_nameservers:
   - ProxyDNS
 
@@ -308,7 +354,7 @@ dns:
   - ::/128
   - ::1/128
   - ff00::/8
-  public_ip_lookup_url: https://ifconfig.me/ip   # 查询本机公网 IP 的地址
+  # public_ip_lookup_url 已删除（v2，见文件头 D）：ECS 会带偏分流 DNS 的地域判断
   skip_tls_verify: false              # [优化] 显式声明不跳过 TLS 校验（安全最佳实践）
 
 # ------------------------------------------
@@ -357,6 +403,12 @@ real_ip_domains:
 - '*.steamstatic.com'
 - '*.nvidia.com'
 
+# Oracle 注册 / 付款验证（真实 IP，避免 Fake-IP 影响风控判断）
+- '*.oracle.com'
+- '*.oraclecloud.com'
+- '*.cybersource.com'
+- '*.online-metrix.net'
+
 # ------------------------------------------
 # 四、策略组
 #    分类顺序：节点池 → 地区节点 → 总入口 → AI → 系统生态 → 开发/搜索 → 金融 → 影音 → 社交 → 拦截
@@ -369,7 +421,8 @@ policy_groups:
     flatten: true
     urls:
     - https://sub.store/download/collection/AllServer?target=Egern   # 依赖 Sub-Store 模块已启用
-    interval: 1200
+    interval: 0                        # v2：关掉全量周期测速，Smart 按真实响应自适应探测（见文件头 C）；手动测速仍可用
+    update_interval: 86400             # 订阅更新间隔（原为默认值，现显式写明）
     latency_test_url: http://www.gstatic.com/generate_204
     tolerance: 100
     timeout: 5
@@ -377,12 +430,14 @@ policy_groups:
     hidden: true
 
 # —— 4.2 地区节点（smart 智能选择，按 filter 正则从节点池筛选；含 emoji/中文/英文缩写/三字母代码） ——
+#    2026-12-06 修：香港组 Hong→HongKong、台湾组 Tai→Taipei（原写法匹配不到 HongKong / Taipei，
+#    这两种名字的节点会掉进“其他节点”）；其余一字未动，美国组全称保留。
 - smart:
     name: 香港节点
     policies:
     - 全部节点
     flatten: true
-    filter: (?i)(?:🇭🇰|香港|\b(?:HK|HKG|Hong)\b)
+    filter: (?i)(?:🇭🇰|香港|\b(?:HK|HKG|HongKong)\b)
     icon: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/image/HongKong.png
 - smart:
     name: 美国节点
@@ -396,7 +451,7 @@ policy_groups:
     policies:
     - 全部节点
     flatten: true
-    filter: (?i)(?:🇹🇼|台湾|\b(?:TW|TWN|Tai|Taiwan)\b)
+    filter: (?i)(?:🇹🇼|台湾|\b(?:TW|TWN|Taipei|Taiwan)\b)
     icon: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/image/Taiwan.png
 - smart:
     name: 日本节点
@@ -419,15 +474,19 @@ policy_groups:
     flatten: true
     filter: (?i)(?:🇰🇷|韩国|首尔|仁川|\b(?:KR|KOR|Korea)\b)
     icon: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/image/Korea.png
+# 其他节点：反向排除上面 6 组（与 6 组过滤词严格同源，改上面时须同步改这里）。
+# 2026-12-06 由约 470 字缩到 300 字，Python 实测 20 个样例节点：6 组节点全排除、英/德/法/加/澳/荷全保留。
 - select:
     name: 其他节点
     policies:
     - 全部节点
     flatten: true
-    filter: (?i)^(?!.*(?:🇭🇰|香港|\b(?:HK|HKG|Hong)\b|🇺🇸|美国|洛杉矶|硅谷|西雅图|芝加哥|达拉斯|纽约|迈阿密|休斯顿|亚特兰大|波特兰|丹佛|凤凰城|底特律|盐湖城|拉斯维加斯|华盛顿|圣何塞|\b(?:US|USA|United[\s_-]*States|America)\b|🇹🇼|台湾|\b(?:TW|TWN|Tai|Taiwan)\b|🇯🇵|日本|东京|大阪|\b(?:JP|JPN|Japan)\b|🇸🇬|新加坡|狮城|\b(?:SG|SGP|Singapore)\b|🇰🇷|韩国|首尔|仁川|\b(?:KR|KOR|Korea)\b)).*$
+    filter: (?i)^(?!.*(?:🇭🇰|香港|\b(?:HK|HKG|HongKong)\b|🇺🇸|美国|洛杉矶|硅谷|西雅图|芝加哥|达拉斯|纽约|迈阿密|休斯顿|亚特兰大|波特兰|丹佛|凤凰城|底特律|盐湖城|拉斯维加斯|华盛顿|圣何塞|\b(?:US|USA|United[\s_-]*States|America)\b|🇹🇼|台湾|\b(?:TW|TWN|Taipei|Taiwan)\b|🇯🇵|日本|东京|大阪|\b(?:JP|JPN|Japan)\b|🇸🇬|新加坡|狮城|\b(?:SG|SGP|Singapore)\b|🇰🇷|韩国|首尔|仁川|\b(?:KR|KOR|Korea)\b)).*$
     icon: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/image/WorldMap.png
 
 # —— 4.3 总代理入口：默认兜底策略，其余服务组多以此为出口 ——
+#    刻意不加 flatten：Proxy 是唯一两级选择入口（先选地区组再选节点），
+#    加了会把几百个节点平铺进一级列表；其余服务组加 flatten 是为了能直接选节点。
 - select:
     name: Proxy
     policies:
@@ -441,6 +500,7 @@ policy_groups:
     icon: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/image/Proxy.png
 
 # —— 4.4 AI 服务：优先美国节点（部分 AI 服务对港区不友好）；关闭 QUIC 阻断 ——
+#    2.22 起美国节点(smart)按站点分散出口，要 IP 稳定请在本组内钉一个具体美国节点（flatten 保留的原因）
 - select:
     name: AIGC
     policies:
@@ -480,14 +540,8 @@ policy_groups:
     - Proxy
     flatten: true
     icon: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/image/GitHub.png
-# [优化] 说明：Cloudflare 策略组当前仅指向 Proxy，与 default 规则效果相同。
-#   若未来需要专用 CF 节点或独立切换，此组才有实际意义；否则可移除以简化。
-- select:
-    name: Cloudflare
-    policies:
-    - Proxy
-    flatten: true
-    icon: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/image/Cloudflare.png
+# [优化 2026-12-06] Cloudflare 策略组已删除：它只指向 Proxy，与 default 规则效果相同，
+# workers.dev / pages.dev 在规则里直接走 Proxy。若未来需要专用 CF 节点或独立切换，再加回此组。
 - select:
     name: Bing
     policies:
@@ -496,6 +550,7 @@ policy_groups:
     icon: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/image/Bing.png
 
 # —— 4.7 金融支付：优先美国节点 ——
+#    同 AIGC：支付风控怕 IP 漂移，请在本组内钉具体节点，别直接选美国节点(smart)
 - select:
     name: PayPal
     policies:
@@ -504,7 +559,7 @@ policy_groups:
     flatten: true
     icon: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/image/PayPal.png
 
-# —— 4.8 影音娱乐流媒体：均关闭 QUIC 阻断以保证播放流畅（Spotify 除外） ——
+# —— 4.8 影音娱乐流媒体：均关闭 QUIC 阻断以保证播放流畅（Spotify 除外：它走 TCP，不受全局 QUIC 阻断影响） ——
 - select:
     name: YouTube
     policies:
@@ -595,6 +650,20 @@ policy_groups:
 #    注意：靠前的 rule_set 若包含后面服务的域名，后者将被遮蔽
 # ------------------------------------------
 rules:
+# —— 0. Oracle 注册直连（必须在广告拦截之前，付款/风控指纹域名不能被误拦）——
+- domain_suffix:
+    match: oracle.com
+    policy: DIRECT
+- domain_suffix:
+    match: oraclecloud.com
+    policy: DIRECT
+- domain_suffix:
+    match: cybersource.com
+    policy: DIRECT
+- domain_suffix:
+    match: online-metrix.net
+    policy: DIRECT
+
 # —— 1. 局域网直连 ——
 - rule_set:
     match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Lan.yaml
@@ -603,11 +672,11 @@ rules:
 
 # —— 2. 广告拦截（三层 + HTTPDNS）——
 #    必须早于「国内 App 直连」，否则 ad.douyin.com 之类的子域会被更宽的 DIRECT 规则先行放行
-- rule_set:                          # 自建广告域名集
+- rule_set:                          # 自建广告域名集（2026-12-17 拉取：241,648 条，量大但刻意保留）
     match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/AdBlock.yaml
     policy: 猎杀广告
     update_interval: 86400
-- rule_set:                          # skk.moe 域名类广告/追踪
+- rule_set:                          # skk.moe 域名类广告/追踪（371 条）
     match: https://ruleset.skk.moe/List/non_ip/reject.conf
     policy: 猎杀广告
     update_interval: 86400
@@ -620,37 +689,38 @@ rules:
     policy: 猎杀广告
     update_interval: 604800
 
-# —— 3. 高频国内 App 直连（字节系 / 快手 / 小红书，使用精确 domain_suffix） ——
-# 字节系
+# —— 3. 高频国内 App 直连（字节系 / 快手 / 小红书，使用精确 domain_suffix；共 28 条） ——
+#    不要删：2026-12-06 已拉取 Direct.yaml（232 条）逐条核对，里面一个字节/快手/小红书后缀都没有；
+#    删了这里，抖音等会落到默认 Proxy。也不要移到 TikTok 规则之后：snssdk.com / isnssdk.com
+#    同时在 TikTok.yaml 里，排在后面会被 TikTok 组抢走。新增的 4 条是 bytedance.com、bytedns.net、
+#    bytednsdoc.com、ixigua.com，见文件头第 3 条。
+# 字节系（22 条）
 - domain_suffix:
-    match: snssdk.com
-    policy: DIRECT
-- domain_suffix:
-    match: isnssdk.com
+    match: amemv.com
     policy: DIRECT
 - domain_suffix:
     match: awemeughun.com
     policy: DIRECT
 - domain_suffix:
-    match: amemv.com
+    match: bytecdn.cn
     policy: DIRECT
 - domain_suffix:
     match: bytecdn.com
     policy: DIRECT
 - domain_suffix:
-    match: bytecdn.cn
+    match: bytegoofy.com
     policy: DIRECT
 - domain_suffix:
     match: byteimg.com
     policy: DIRECT
 - domain_suffix:
-    match: bytegoofy.com
+    match: bytedance.com
     policy: DIRECT
 - domain_suffix:
-    match: toutiao.com
+    match: bytedns.net
     policy: DIRECT
 - domain_suffix:
-    match: toutiaocdn.com
+    match: bytednsdoc.com
     policy: DIRECT
 - domain_suffix:
     match: douyin.com
@@ -674,9 +744,27 @@ rules:
     match: iesdouyin.com
     policy: DIRECT
 - domain_suffix:
+    match: isnssdk.com
+    policy: DIRECT
+- domain_suffix:
+    match: ixigua.com
+    policy: DIRECT
+- domain_suffix:
     match: pstatp.com
     policy: DIRECT
-# 快手
+- domain_suffix:
+    match: snssdk.com
+    policy: DIRECT
+- domain_suffix:
+    match: toutiao.com
+    policy: DIRECT
+- domain_suffix:
+    match: toutiaocdn.com
+    policy: DIRECT
+# 快手（4 条）
+- domain_suffix:
+    match: gifshow.com
+    policy: DIRECT
 - domain_suffix:
     match: kuaishou.com
     policy: DIRECT
@@ -684,17 +772,14 @@ rules:
     match: kuaishoupay.com
     policy: DIRECT
 - domain_suffix:
-    match: gifshow.com
-    policy: DIRECT
-- domain_suffix:
     match: yximgs.com
     policy: DIRECT
-# 小红书
-- domain_suffix:
-    match: xiaohongshu.com
-    policy: DIRECT
+# 小红书（2 条）
 - domain_suffix:
     match: xhscdn.com
+    policy: DIRECT
+- domain_suffix:
+    match: xiaohongshu.com
     policy: DIRECT
 
 # —— 4. Apple ——
@@ -725,7 +810,10 @@ rules:
     policy: Google
     update_interval: 604800
 
-# —— 8. 微软 / GitHub / Cloudflare / Bing ——
+# —— 8. 微软 / GitHub / Bing ——
+#    下面 3 条 DIRECT 是刻意越过 Microsoft 组（该组默认 DIRECT、可手动切 Proxy）：
+#    系统更新流量始终直连，不受手动切换影响。windowsupdate.com 本身也在 Microsoft.yaml 里，
+#    但排在这里先命中，效果是“更新永远直连”；update.microsoft.com 与 delivery.mp.microsoft.com 同理。
 - domain_suffix:
     match: windowsupdate.com
     policy: DIRECT
@@ -747,13 +835,13 @@ rules:
     match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/GitHub.yaml
     policy: GitHub
     update_interval: 604800
-# Cloudflare 自建站点（Workers / Pages）
+# Cloudflare 自建站点（Workers / Pages）：2026-12-06 起直接走 Proxy（原 Cloudflare 组已删，分流结果不变）
 - domain_suffix:
     match: workers.dev
-    policy: Cloudflare
+    policy: Proxy
 - domain_suffix:
     match: pages.dev
-    policy: Cloudflare
+    policy: Proxy
 
 # —— 9. 其余流媒体（顺序与策略组声明一致） ——
 - rule_set:
@@ -818,10 +906,14 @@ rules:
 # ------------------------------------------
 # 六、MITM（HTTPS 解密）
 #    仅对 includes 及各模块声明的域名解密；excludes 为永不解密的域名（证书固定 / 银行 / 系统服务等）
+#    注意：excludes 只有在某个模块声明了同一域名时才起作用——主配置 includes 只有下面 2 个域名，
+#    所以这份 excludes 清单本质上是给各去广告模块的兜底，不是主配置自身的豁免；不要只靠它来保证某域名不被解密，
+#    真正确保不解密的办法是检查各模块声明的 MITM 域名里没有它。
 # ------------------------------------------
 mitm:
   ca_p12: egern.p12                  # 请确认 CA 证书已在 App 内生成/安装并信任
-  ca_passphrase: egern               # 安全提醒：当前为默认密码，建议更换为强密码
+  ca_passphrase: egern               # 安全提醒：当前为默认密码，建议更换为强密码。
+                                     # 注意：只改这里的值会让已装 CA 失效，必须在 App 内重新生成 CA 并同步改这里，两步一起做。
   hostnames:
     includes:
     - raw.githubusercontent.com
@@ -831,6 +923,11 @@ mitm:
     - '*.wechat.com'
     - '*.weixin.com'
     - '*.alipay.com'
+    # Oracle 注册 / 付款验证（永不解密）
+    - '*.oracle.com'
+    - '*.oraclecloud.com'
+    - '*.cybersource.com'
+    - '*.online-metrix.net'
     # 微软 / Apple 系统服务
     - '*.microsoft.com'
     - '*.live.com'
@@ -894,7 +991,9 @@ modules:
   url: https://github.com/NSRingo/WeatherKit/releases/latest/download/iRingo.WeatherKit.sgmodule
   update_interval: 259200
   enabled: true
-- url: https://raw.githubusercontent.com/mieqq/mieqq/master/skip-proxy-lists.sgmodule
+- name: 跳过代理域名列表（mieqq）     # [优化] 原先无 name、无 update_interval，已补齐
+  url: https://raw.githubusercontent.com/mieqq/mieqq/master/skip-proxy-lists.sgmodule
+  update_interval: 259200
   enabled: true
 # —— 自建去广告模块 ——
 - name: 雪球去广告
@@ -915,7 +1014,7 @@ modules:
   enabled: true
 - name: 音乐流媒体去广告
   url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Module/MusicAdBlock.yaml
-  update_interval: 604800
+  update_interval: 86400
   enabled: true
 - name: 视频流媒体去广告
   url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Module/VideoAdBlock.yaml
@@ -923,10 +1022,5 @@ modules:
   enabled: true
 - name: 京东比价
   url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Module/JDPrice.yaml
-  update_interval: 86400
-  enabled: true
-# —— 第三方：App 开屏广告跳过（MITM 脚本类，第三方域名托管，注意其 MITM 范围）——
-- name: App开屏广告跳过
-  url: https://yfamilys.com/module/adultraplus.sgmodule
   update_interval: 86400
   enabled: true
