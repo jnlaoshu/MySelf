@@ -51,7 +51,7 @@ http-response-jq ^https:\/\/api\.hellobike\.com\/api\.common\.activity\.AppAd\/g
 
 [Script]
 # 12306 去广告脚本
-CR_Script = type=http-request, pattern=^https:\/\/mobile\.12306\.cn\/otsmobile\/app\/mgs\/mgw\.htm$, script-path=https://kelee.one/Resource/JavaScript/12306/12306_remove_ads.js, requires-body=true
+CR_Script = type=http-request, pattern=^https:\/\/mobile\.12306\.cn\/otsmobile\/app\/mgs\/mgw\.htm$, script-path=https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/12306.js, requires-body=true
 
 [MITM]
 hostname = conf.diditaxi.com.cn, common.diditaxi.com.cn, api.udache.com, as.xiaojukeji.com, lion.didialift.com, ct.xiaojukeji.com, res.xiaojukeji.com, poi.map.xiaojukeji.com, daijia.kuaidadi.com, htwkop.xiaojukeji.com, ad.12306.cn, mobile.12306.cn, m.ctrip.com, api.hellobike.com
