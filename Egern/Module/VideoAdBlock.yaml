@@ -1,5 +1,5 @@
 #!name=流媒体去广告
-#!desc=2026.08.02 更新 | 爱奇艺、优酷、腾讯视频、芒果TV、B站、YouTube、Netflix、Disney+、HBO Max 等主流视频平台去广告
+#!desc=2026.12.19 更新 | 爱奇艺、优酷、腾讯视频、芒果TV、B站、YouTube、Netflix、Disney+、HBO Max 等主流视频平台去广告
 #!author=AI优化, ddgksf2013, app2smile, Maasea, laoshu
 #!homepage=https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Module/VideoAdBlock.yaml
 
@@ -108,4 +108,4 @@ YTM_Request = type=http-request, pattern=^https:\/\/youtubei\.googleapis\.com\/y
 YTM_Enhance = type=http-response, pattern=^https:\/\/youtubei\.googleapis\.com\/(youtubei\/v1\/(browse|next|player|search|reel\/reel_watch_sequence|guide|account\/get_setting|get_watch))(\?(.*))?$, requires-body=true, binary-body-mode=true, max-size=-1, timeout=20, argument={"lyricLang":"off","captionLang":"off","blockUpload":true,"blockImmersive":true,"blockShorts":false,"debug":false}, script-path=https://raw.githubusercontent.com/Maasea/sgmodule/master/Script/Youtube/youtube.response.js
 
 [MITM]
-hostname = *.bilibili.com, grpc.biliapi.net, i0.hdslb.com, *.disney.com, *.disneyplus.com, *.googlevideo.com, *.hbomax.com, *.iqiyi.com, *.max.com, *.mgtv.com, *.netflix.com, *.qq.com, *.youku.com, youtubei.googleapis.com
+hostname = app.bilibili.com, livew.l.qq.com, ifacelog.iqiyi.com, dash-api.iqiyi.com, vali.cp31.ott.cibntv.net, *.youku.com, app.mgtv.com, youtubei.googleapis.com
