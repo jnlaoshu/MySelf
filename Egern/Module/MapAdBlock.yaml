@@ -60,8 +60,8 @@ http-response-jq ^https?:\/\/sv\.map\.qq\.com\/txmap\/search\/ 'if .result then 
 
 [Script]
 # ==================== 高德地图 脚本 ====================
-Amap_Remove_Ads_M5 = type=http-response, pattern=^https:\/\/m5\.amap\.com\/ws\/.*, requires-body=true, script-path=https://kelee.one/Resource/JavaScript/Amap/Amap_remove_ads.js
-Amap_Remove_Ads_M5ZB = type=http-response, pattern=^https:\/\/m5-zb\.amap\.com\/ws\/.*, requires-body=true, script-path=https://kelee.one/Resource/JavaScript/Amap/Amap_remove_ads.js
+Amap_Remove_Ads_M5 = type=http-response, pattern=^https:\/\/m5\.amap\.com\/ws\/.*, requires-body=true, script-path=https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/amap.js
+Amap_Remove_Ads_M5ZB = type=http-response, pattern=^https:\/\/m5-zb\.amap\.com\/ws\/.*, requires-body=true, script-path=https://raw.githubusercontent.com/ddgksf2013/Scripts/refs/heads/master/amap.js
 
 # ==================== 百度地图 脚本 ====================
 BaiduMap_Remove_Ads = type=http-response, pattern=^https?:\/\/newclient\.map\.baidu\.com\/(client\/phpui\d*\/\?([^#]*&)?qt=(ads|splash|startpage|openad|hw)|client\/crossmarketing|client\/(usersystem\/home\/dynamic|msgcenter\/pull)|operation\/activity), requires-body=true, script-path=https://ddgksf2013.top/scripts/bdmap.ads.js
