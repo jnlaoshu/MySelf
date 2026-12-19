@@ -1,5 +1,5 @@
 #!name=音乐流媒体净化
-#!desc=2026.12.19 更新 | 酷狗/酷我/波点/Spotify/YTM/网易云/汽水/QQ音乐/喜马拉雅/蜻蜓/猫耳 等主流音乐平台去广告 + 酷狗会员/歌曲解锁
+#!desc=2026.12.19 更新 | 酷狗/酷我/波点/Spotify/网易云/汽水/QQ音乐/喜马拉雅/蜻蜓/猫耳 等主流音乐平台去广告
 #!author=AI整合优化 | 奶思, Yu9191, Yuheng0101, Maasea, ddgksf2013, app2smile, WeiGiegie, chmg2025, laoshu
 #!homepage=https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Module/MusicAdBlock.yaml
 
@@ -86,8 +86,6 @@ DOMAIN,adlaunch.qtfm.cn,REJECT
 # ── 猫耳FM ──
 DOMAIN,ad.missevan.com,REJECT
 
-# ── 汽水音乐 ──
-
 [Rewrite]
 # URL 快速拦截（仅保留未被上方 DOMAIN REJECT 覆盖、非冗余的条目）
 ^https?:\/\/splash\.kugou\.com\/.* reject
@@ -133,19 +131,5 @@ http-response-jq ^https:\/\/app\.missevan\.com\/site\/config$ 'delpaths([["info"
 # 酷我 — 广告净化（酷狗净化脚本已 404、VIP 解锁脚本已删，酷狗只保留规则层拦截）
 酷我_核心净化 = type=http-response, pattern=^https?:\/\/.*\.kuwo\.cn\/(openapi|mobi|vip|homepages)\/.*, requires-body=true, script-path=https://raw.githubusercontent.com/Yuheng0101/X/main/Scripts/Kuwo/kuwo.js
 
-# 酷狗 — 会员/歌曲解锁 (MAC+iPad+iOS)
-
 # 波点音乐
-波点音乐_增强 = type=http-response, pattern=^https?:\/\/(?:(?:bd-api|h5app|bodianyin|ab-bodian)\.kuwo\.cn\/(?:api\/(?:ucenter\/users\/(?:pub|login)|play\/(?:music\/v2\/(?:audioUrl|checkRight)|advert\/info)|service\/(?:music\/(?:info|download\/(?:info|config))|home\/module|global\/config\/(?:scene|vipEnter)|banner\/positions|advert\/config)|search\/topic\/word\/list|pay\/(?:vip\/(?:invitation\/(?:assist\/popup|swell)|lowPriceText)|sp\/actVip|audition\/url)|advert\/free\/config|popup\/start\/info|abtest\/ui\/info|rec\/feed)|abtest\/ui\/info)|us\.l\.qq\.com\/exapp|xs\.gdt\.qq\.com\/style_factory\/template_list), requires-body=true, max-size=-1, timeout=60, script-path=https://raw.githubusercontent.com/WeiGiegie/666/main/bdyy.js
-
-# Spotify（Protobuf + JSON）
-Spotify_去广告_Proto = type=http-response, pattern=^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/(bootstrap\/v1\/bootstrap|user-customization-service\/v1\/customize)$, requires-body=true, binary-body-mode=true, max-size=-1, timeout=20, script-path=https://raw.githubusercontent.com/app2smile/rules/master/js/spotify-proto.js
-Spotify_去广告_Request = type=http-request, pattern=^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/(?:artistview\/v1\/artist|album-entity-view\/v2\/album)\/, requires-body=false, timeout=20, script-path=https://raw.githubusercontent.com/app2smile/rules/master/js/spotify-json.js
-
-
-# 网易云 & 喜马拉雅
-网易云_核心净化 = type=http-response, pattern=^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/(link|ad|search|vipnewcenter|side-bar|vip)\/.*, requires-body=true, script-path=https://gist.githubusercontent.com/ddgksf2013/4f53b7c6083678df25fecc8ff68b52c4/raw/netease.adblock.js
-喜马拉雅_核心净化 = type=http-response, pattern=^https?:\/\/.+((ximalaya)|(xmcdn)).+(mobile-user\/v2\/homePage|product\/detail\/v1|v1\/album\/track\/ts|mobile-playpage\/playpage\/tabs\/v2|mobile-playpage\/playpage\/track\/qualityAndEffect|mobile\/download\/v2\/track|mobile-user-grade\/decoratorV2\/decorationDetails\/page|mobile-album\/album\/plant\/grass), requires-body=true, script-path=https://raw.githubusercontent.com/WeiGiegie/666/main/ximalaya.js
-
-[MITM]
-hostname = *.kugou.com, *.kuwo.cn, *.music.163.com, *.y.qq.com, *.ximalaya.com, *.xmcdn.com, app.qtfm.cn, app.missevan.com, beta-luna.douyin.com, api.qishui.com, spclient.wg.spotify.com, *-spclient.spotify.com, *.googlevideo.com, us.l.qq.com, xs.gdt.qq.com
+波点音乐_增强 = type=http-response, pattern=^https?:\/\/(?:(?:bd-api|h5app|bodianyin|ab-bodian)\.kuwo\.cn\/(?:api\/(?:ucenter\/
