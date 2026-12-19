@@ -1,6 +1,6 @@
 # =============================================================================
 # 工作流：Egern 规则自动构建
-# 更新：2026.08.15 22:26
+# 更新：2026.12.19（actions 版本统一 checkout v5 / setup-python v6）
 #
 # 主要功能：
 #   - 合并 AdGuard DNS Filter + AdRules + AWAvenue 生成 AdBlock.yaml
@@ -42,12 +42,12 @@ jobs:
       PYTHONUNBUFFERED: "1"
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           fetch-depth: 0
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.11"
 
