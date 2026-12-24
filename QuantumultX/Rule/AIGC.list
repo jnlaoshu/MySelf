@@ -1,8 +1,8 @@
 # 规则名称: AIGC
-# 规则统计: 148
+# 规则统计: 149
 # 规则来源: blackmatrix7, ConnersHua, Repcz
 # 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/QuantumultX/Rule/AIGC.list
-# 更新时间: 2026-12-23 14:25:58
+# 更新时间: 2026-12-24 14:35:18
 
 DOMAIN,ai.google.dev
 DOMAIN,aicode.googleapis.com
@@ -37,6 +37,7 @@ DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
 DOMAIN,file.oaiusercontent.com
 DOMAIN,gateway.ai.cloudflare.com
 DOMAIN,gemini.google.com
+DOMAIN,geminiweb-pa.clients6.google.com
 DOMAIN,graph.facebook.com
 DOMAIN,gspe1-ssl.ls.apple.com
 DOMAIN,guzzoni.apple.com
