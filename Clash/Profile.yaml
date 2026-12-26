@@ -1,422 +1,478 @@
 # 𝐥𝐚𝐨𝐬𝐡𝐮 自用配置
 # 𝐔𝐑𝐋： https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Clash/Profile.yaml
-# 𝐔𝐩𝐝𝐚𝐭𝐞： 2022.10.20 10:43
+# 𝐔𝐩𝐝𝐚𝐭𝐞： 2026.12.26 16:08
 
 mixed-port: 7890
-  # 本地混合代理(http和socks5合并）端口
-allow-lan: true
-  # 允许局域网连接(false/true)
-bind-address:
-  # 监听IP白名单（当allow-lan：true），只允许列表设备
-  '*'
-  # 全部设备
-  # 192.168.122.11
-  #单个ip4地址
-  # "[aaaa::a8aa:ff:fe09:57d8]"
-  #单个ip6地址
+allow-lan: false
 mode: rule
-  # clash工作模式（rule/global/direct）
-log-level: debug
-  # 日志等级（info/warning/error/debug/silent）
+log-level: info
+ipv6: false
 external-controller: 127.0.0.1:9090
-  # 控制器监听地址
+unified-delay: true
+tcp-concurrent: true
+profile:
+  store-selected: true
+  store-fake-ip: true
 dns:
   enable: true
-  # DNS开关(false/true)
   listen: 0.0.0.0:1053
-  # DNS监听地址
   ipv6: false
-  # IP6解析开关；如果为false，将返回ip6结果为空
-  default-nameserver:
-  # 解析非IP的dns用的dns服务器,只支持纯IP
-    - 223.5.5.5
-    - 119.29.29.29
   enhanced-mode: fake-ip
-  # DNS模式(redir-host/fake-ip)
   fake-ip-range: 198.18.0.1/16
-  # Fake-IP解析地址池
   fake-ip-filter:
-  # Fake-ip过滤，列表中的域名返回真实ip
-  # Local Area Network
-    - '*.lan'
-  # Stun Services
-    - '+.stun.*.*'
-    - '+.stun.*.*.*'
-    - '+.stun.*.*.*.*'
-    - '+.stun.*.*.*.*.*'
-  # Google Voices
-    - 'lens.l.google.com'
-  # Nintendo Switch
-    - '*.n.n.srv.nintendo.net'
-  # PlayStation
-    - '+.stun.playstation.net'
-  # XBox
-    - 'xbox.*.*.microsoft.com'
-    - '*.*.xboxlive.com'
-  # Microsoft
-    - '*.msftncsi.com'
-    - '*.msftconnecttest.com'
-  # Bilibili CDN
-    - '*.mcdn.bilivideo.cn'
+  - '*.lan'
+  - +.local
+  - +.msftncsi.com
+  - +.msftconnecttest.com
+  - +.mcdn.bilivideo.cn
+  - byr.pt
+  default-nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
   nameserver:
-  # 默认DNS服务器，支持udp/tcp/dot/doh/doq
-    - https://223.6.6.6/dns-query
-    - https://doh.pub/dns-query
-
-proxies:
-  # 本地服务器
-
+  - https://223.6.6.6/dns-query
+  - https://doh.pub/dns-query
+  fallback:
+  - https://dns.google/dns-query#Proxy
+  - https://cloudflare-dns.com/dns-query#Proxy
+  fallback-filter:
+    geoip: true
+    geoip-code: CN
+    ipcidr:
+    - 240.0.0.0/4
 proxy-providers:
-
-  #全部节点
-  All: &All #建立锚点
+  AllServer:
     type: http
-    url: ""
-    # 请使用Clash类型订阅链接填入引号""内使用。
-    # 或可使用通用订阅链接通过Sub-Store进行订阅转换。
-    interval: 3600
-    path: ./all.yaml
+    url: https://example.com/your-subscription
+    interval: 86400
+    path: ./providers/all.yaml
     health-check:
-      enable: true
+      enable: false
+      url: http://www.gstatic.com/generate_204
       interval: 600
-      url: http://cp.cloudflare.com/generate_204
-    
-  #香港节点
-  HK:
-    <<: *All #引用锚点内容
-    filter: 港|🇭🇰|HK|(?i)Hong
- 
-  #台湾节点
-  TW:
-    <<: *All
-    filter: 台|🇹🇼|TW|(?i)Taiwan
- 
-  #日本节点
-  JP:
-    <<: *All
-    filter: 日|🇯🇵|JP|(?i)Japan
-    
-  #狮城节点
-  SG:
-    <<: *All
-    filter: 坡|🇸🇬|狮城|SG|(?i)Singapore
-    
-  #韩国节点
-  KR:
-    <<: *All
-    filter: 韩|🇰🇷|韓|KR|KOR|(?i)Korea
-    
-  #美国节点    
-  US:
-    <<: *All
-    filter: 美|🇺🇲|US|(?i)States|American
-
 proxy-groups:
-  # 策略组
-
-  - name: Final # 漏网之鱼
-    type: select
-    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Final.png
-    proxies:
-      - Proxy
-
-  - name: Proxy # 节点选择
-    type: select
-    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Rocket.png
-    proxies:
-      - AutoTest
-      - Fallback
-      - Others
-
-  - name: AutoTest # 自动筛选
-    type: url-test
-    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Auto.png
-    use: 
-       - All
-    url: "http://cp.cloudflare.com/generate_204"
-    interval: 300
-
-  - name: Fallback #故障转移
-    type: fallback
-    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Available.png
-    use:
-      - All
-    url: "http://cp.cloudflare.com/generate_204"
-    interval: 300
-
-  - name: Foreign # 国外网站
-    type: select
-    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Global.png
-    proxies: &F
-      - Proxy
-      - AutoTest
-      - Fallback
-      - HongKong
-      - TaiWan
-      - Japan
-      - Singapore
-      - Korea
-      - America
-      - Others
-      - DIRECT
-
-  - name: Domestic # 国内网站
-    type: select
-    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/China_Map.png
-    proxies: &D
-      - DIRECT
-      - Proxy
-      - AutoTest
-      - Fallback
-      - HongKong
-      - TaiWan
-      - Japan
-      - Singapore
-      - Korea
-      - America
-      - Others
-
-  - name: BiliBili # 哔哩哔哩
-    type: select
-    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/bilibili.png
-    proxies:
-      *D
-
-  - name: Spotify # 声田音乐
-    type: select
-    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Spotify.png
-    proxies:
-      *F
-
-  - name: TikTok # 海外抖音
-    type: select
-    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/TikTok.png
-    proxies:
-      *F
-
-  - name: Streaming # 国际媒体
-    type: select
-    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/GlobalMedia.png
-    proxies:
-      *F
-
-  - name: Telegram # 电报信息
-    type: select
-    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Telegram_X.png
-    proxies:
-      *F
-
-  - name: Apple # 苹果服务
-    type: select
-    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Apple.png
-    proxies:
-      *D
-
-  - name: Microsoft # 微软服务
-    type: select
-    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Microsoft.png
-    proxies:
-      *D
-
-  - name: ADblock # 广告拦截
-    type: select
-    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Advertising.png
-    proxies:
-      - REJECT
-      - DIRECT
-
-  - name: HongKong # 香港节点
-    type: select
-    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Hong_Kong.png
-    use:
-      - HK
-    
-  - name: TaiWan # 台湾节点
-    type: select
-    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/China.png
-    use:
-      - TW
-    
-  - name: Japan # 日本节点
-    type: select
-    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Japan.png
-    use:
-      - JP
-      
-  - name: Singapore # 狮城节点
-    type: select
-    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Singapore.png
-    use:
-      - SG
-    
-  - name: Korea # 韩国节点
-    type: select
-    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Korea.png
-    use:
-      - KR
-
-  - name: America # 美国节点
-    type: select
-    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/United_States.png
-    use:
-      - US
-
-  - name: Others # 其他节点
-    type: select
-    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Airport.png
-    use: 
-       - All
-    proxies:
-      - DIRECT
-
+- name: 香港节点
+  type: url-test
+  use:
+  - AllServer
+  filter: (?i)(?:🇭🇰|香港|\b(?:HK|HKG|HongKong)\b)
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 美国节点
+  type: url-test
+  use:
+  - AllServer
+  filter: (?i)(?:🇺🇸|美国|洛杉矶|硅谷|西雅图|芝加哥|达拉斯|纽约|迈阿密|休斯顿|亚特兰大|波特兰|丹佛|凤凰城|底特律|盐湖城|拉斯维加斯|华盛顿|圣何塞|\b(?:US|USA|United[\s_-]*States|America)\b)
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 美国手动
+  type: select
+  use:
+  - AllServer
+  filter: (?i)(?:🇺🇸|美国|洛杉矶|硅谷|西雅图|芝加哥|达拉斯|纽约|迈阿密|休斯顿|亚特兰大|波特兰|丹佛|凤凰城|底特律|盐湖城|拉斯维加斯|华盛顿|圣何塞|\b(?:US|USA|United[\s_-]*States|America)\b)
+- name: 美国稳定
+  type: fallback
+  proxies:
+  - 美国手动
+  - 美国节点
+  url: http://www.gstatic.com/generate_204
+  interval: 600
+- name: 台湾节点
+  type: url-test
+  use:
+  - AllServer
+  filter: (?i)(?:🇹🇼|台湾|\b(?:TW|TWN|Taipei|Taiwan)\b)
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 日本节点
+  type: url-test
+  use:
+  - AllServer
+  filter: (?i)(?:🇯🇵|日本|东京|大阪|\b(?:JP|JPN|Japan)\b)
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 狮城节点
+  type: url-test
+  use:
+  - AllServer
+  filter: (?i)(?:🇸🇬|新加坡|狮城|\b(?:SG|SGP|Singapore)\b)
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 韩国节点
+  type: url-test
+  use:
+  - AllServer
+  filter: (?i)(?:🇰🇷|韩国|首尔|仁川|\b(?:KR|KOR|Korea)\b)
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 其他节点
+  type: select
+  use:
+  - AllServer
+  filter: (?i)^(?!.*(?:🇭🇰|香港|\b(?:HK|HKG|HongKong)\b|🇺🇸|美国|洛杉矶|硅谷|西雅图|芝加哥|达拉斯|纽约|迈阿密|休斯顿|亚特兰大|波特兰|丹佛|凤凰城|底特律|盐湖城|拉斯维加斯|华盛顿|圣何塞|\b(?:US|USA|United[\s_-]*States|America)\b|🇹🇼|台湾|\b(?:TW|TWN|Taipei|Taiwan)\b|🇯🇵|日本|东京|大阪|\b(?:JP|JPN|Japan)\b|🇸🇬|新加坡|狮城|\b(?:SG|SGP|Singapore)\b|🇰🇷|韩国|首尔|仁川|\b(?:KR|KOR|Korea)\b)).*$
+- name: Proxy
+  type: select
+  proxies:
+  - 香港节点
+  - 美国节点
+  - 日本节点
+  - 狮城节点
+  - 台湾节点
+  - 韩国节点
+  - 其他节点
+- name: AIGC
+  type: select
+  proxies:
+  - 美国稳定
+  - 美国节点
+  - Proxy
+- name: Apple
+  type: select
+  proxies:
+  - DIRECT
+  - Proxy
+- name: Google
+  type: select
+  proxies:
+  - Proxy
+- name: Microsoft
+  type: select
+  proxies:
+  - DIRECT
+  - Proxy
+- name: GitHub
+  type: select
+  proxies:
+  - Proxy
+- name: Bing
+  type: select
+  proxies:
+  - Proxy
+- name: PayPal
+  type: select
+  proxies:
+  - 美国稳定
+  - 美国节点
+  - Proxy
+- name: YouTube
+  type: select
+  proxies:
+  - Proxy
+- name: YouTubeMusic
+  type: select
+  proxies:
+  - Proxy
+- name: Spotify
+  type: select
+  proxies:
+  - Proxy
+- name: TikTok
+  type: select
+  proxies:
+  - Proxy
+- name: Netflix
+  type: select
+  proxies:
+  - Proxy
+- name: Disney
+  type: select
+  proxies:
+  - Proxy
+- name: HBO
+  type: select
+  proxies:
+  - Proxy
+- name: Telegram
+  type: select
+  proxies:
+  - Proxy
+- name: Twitter
+  type: select
+  proxies:
+  - Proxy
+- name: Instagram
+  type: select
+  proxies:
+  - Proxy
+- name: WeChat
+  type: select
+  proxies:
+  - DIRECT
+  - Proxy
+- name: 猎杀广告
+  type: select
+  proxies:
+  - REJECT
 rule-providers:
-  # 远程规则集
-
-  Unbreak: # 规则修正
+  Lan:
     type: http
     behavior: classical
-    url: https://raw.githubusercontents.com/DivineEngine/Profiles/master/Clash/RuleSet/Unbreak.yaml
-    path: ./ruleset/Unbreak.yaml
-    interval: 86400
-
-  AD-Ban: # 广告拦截
-    type: http
-    behavior: classical
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Advertising/Advertising.yaml
-    path: ./ruleset/Advertising.yaml
-    interval: 86400
-
-  Privacy: # 隐私保护
-    type: http
-    behavior: classical
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Privacy/Privacy.yaml
-    path: ./ruleset/Privacy.yaml
-    interval: 86400
-
-  Hijacking: # 运营劫持
-    type: http
-    behavior: classical
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Hijacking/Hijacking.yaml
-    path: ./ruleset/Hijacking.yaml
-    interval: 86400
-
-  BiliBili: # 哔哩哔哩
-    type: http
-    behavior: classical
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BiliBili/BiliBili.yaml
-    path: ./ruleset/BiliBili.yaml
-    interval: 86400
-
-  Spotify: # 声田音乐
-    type: http
-    behavior: classical
-    url: https://raw.githubusercontents.com/blackmatrix7/ios_rule_script/master/rule/Clash/Spotify/Spotify.yaml
-    path: ./ruleset/Spotify.yaml
-    interval: 86400
-
-  YouTube: # 油管视频
-    type: http
-    behavior: classical
-    url: https://raw.githubusercontents.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTube/YouTube.yaml
-    path: ./ruleset/YouTube.yaml
-    interval: 86400
-
-  TikTok: # 海外抖音
-    type: http
-    behavior: classical
-    url: https://raw.githubusercontents.com/blackmatrix7/ios_rule_script/master/rule/Clash/TikTok/TikTok.yaml
-    path: ./ruleset/TikTok.yaml
-    interval: 86400
-
-  Streaming: # 国际媒体
-    type: http
-    behavior: classical
-    url: https://raw.githubusercontents.com/ACL4SSR/ACL4SSR/master/Clash/Providers/ProxyMedia.yaml
-    path: ./ruleset/Streaming.yaml
-    interval: 86400
-
-  Telegram: # 电报信息
-    type: http
-    behavior: classical
-    url: https://raw.githubusercontents.com/blackmatrix7/ios_rule_script/master/rule/Clash/Telegram/Telegram.yaml
-    path: ./ruleset/Telegram.yaml
-    interval: 86400
-
-  Twitter: # 推特分流
-    type: http
-    behavior: classical
-    url: https://raw.githubusercontents.com/blackmatrix7/ios_rule_script/master/rule/Clash/Twitter/Twitter.yaml
-    path: ./ruleset/Twitter.yaml
-    interval: 86400
-
-  Google: # 谷歌分流
-    type: http
-    behavior: classical
-    url: https://raw.githubusercontents.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google.yaml
-    path: ./ruleset/Google.yaml
-    interval: 86400
-
-  Github: # Github
-    type: http
-    behavior: classical
-    url: https://raw.githubusercontents.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitHub/GitHub.yaml
-    path: ./ruleset/Github.yaml
-    interval: 86400
-
-  Foreign: # 国外网站
-    type: http
-    behavior: classical
-    url: https://raw.githubusercontents.com/ACL4SSR/ACL4SSR/master/Clash/Providers/ProxyLite.yaml
-    path: ./ruleset/Foreign.yaml
-    interval: 86400
-
-  Apple: # 苹果服务
-    type: http
-    behavior: classical
-    url: https://raw.githubusercontents.com/blackmatrix7/ios_rule_script/master/rule/Clash/Apple/Apple.yaml
-    path: ./ruleset/Apple.yaml
-    interval: 86400
-
-  Microsoft: # 微软服务
-    type: http
-    behavior: classical
-    url: https://raw.githubusercontents.com/blackmatrix7/ios_rule_script/master/rule/Clash/Microsoft/Microsoft.yaml
-    path: ./ruleset/Microsoft.yaml
-    interval: 86400
-
-  Domestic: # 国内网站
-    type: http
-    behavior: classical
-    url: https://raw.githubusercontents.com/ACL4SSR/ACL4SSR/master/Clash/Providers/ChinaDomain.yaml
-    path: ./ruleset/Domestic.yaml
-    interval: 86400
-
-  LAN: # 局域网
-    type: http
-    behavior: classical
-    url: https://raw.githubusercontents.com/ACL4SSR/ACL4SSR/master/Clash/Providers/LocalAreaNetwork.yaml
+    format: yaml
+    url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/Lan.yaml
     path: ./ruleset/Lan.yaml
     interval: 86400
-
+  AdBlock:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/AdBlock.yaml
+    path: ./ruleset/AdBlock.yaml
+    interval: 86400
+  skk-reject:
+    type: http
+    behavior: classical
+    format: text
+    url: https://ruleset.skk.moe/List/non_ip/reject.conf
+    path: ./ruleset/skk-reject.txt
+    interval: 86400
+  skk-reject-ip:
+    type: http
+    behavior: classical
+    format: text
+    url: https://ruleset.skk.moe/List/ip/reject.conf
+    path: ./ruleset/skk-reject-ip.txt
+    interval: 86400
+  BlockHttpDNS:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/BlockHttpDNS.yaml
+    path: ./ruleset/BlockHttpDNS.yaml
+    interval: 86400
+  Apple:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/Apple.yaml
+    path: ./ruleset/Apple.yaml
+    interval: 86400
+  AIGC:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/AIGC.yaml
+    path: ./ruleset/AIGC.yaml
+    interval: 86400
+  YouTube:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/YouTube.yaml
+    path: ./ruleset/YouTube.yaml
+    interval: 86400
+  YouTubeMusic:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/YouTubeMusic.yaml
+    path: ./ruleset/YouTubeMusic.yaml
+    interval: 86400
+  Google:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/Google.yaml
+    path: ./ruleset/Google.yaml
+    interval: 86400
+  Bing:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/Bing.yaml
+    path: ./ruleset/Bing.yaml
+    interval: 86400
+  Microsoft:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/Microsoft.yaml
+    path: ./ruleset/Microsoft.yaml
+    interval: 86400
+  GitHub:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/GitHub.yaml
+    path: ./ruleset/GitHub.yaml
+    interval: 86400
+  Spotify:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/Spotify.yaml
+    path: ./ruleset/Spotify.yaml
+    interval: 86400
+  TikTok:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/TikTok.yaml
+    path: ./ruleset/TikTok.yaml
+    interval: 86400
+  Netflix:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/Netflix.yaml
+    path: ./ruleset/Netflix.yaml
+    interval: 86400
+  Disney:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/Disney.yaml
+    path: ./ruleset/Disney.yaml
+    interval: 86400
+  HBO:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/HBO.yaml
+    path: ./ruleset/HBO.yaml
+    interval: 86400
+  PayPal:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/PayPal.yaml
+    path: ./ruleset/PayPal.yaml
+    interval: 86400
+  Telegram:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/Telegram.yaml
+    path: ./ruleset/Telegram.yaml
+    interval: 86400
+  Twitter:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/Twitter.yaml
+    path: ./ruleset/Twitter.yaml
+    interval: 86400
+  Instagram:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/Instagram.yaml
+    path: ./ruleset/Instagram.yaml
+    interval: 86400
+  WeChat:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/WeChat.yaml
+    path: ./ruleset/WeChat.yaml
+    interval: 86400
+  Direct:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/Direct.yaml
+    path: ./ruleset/Direct.yaml
+    interval: 86400
 rules:
-  # 分流规则引用
-  - RULE-SET,Unbreak,DIRECT
-  - RULE-SET,AD-Ban,ADblock
-  - RULE-SET,Privacy,ADblock
-  - RULE-SET,Hijacking,ADblock
-  - RULE-SET,BiliBili,BiliBili
-  - RULE-SET,Spotify,Spotify
-  - RULE-SET,YouTube,Foreign
-  - RULE-SET,TikTok,TikTok
-  - RULE-SET,Streaming,Streaming
-  - RULE-SET,Telegram,Telegram
-  - RULE-SET,Twitter,Foreign
-  - RULE-SET,Google,Foreign
-  - RULE-SET,Github,Foreign
-  - RULE-SET,Foreign,Foreign
-  - RULE-SET,Apple,Apple
-  - RULE-SET,Microsoft,Microsoft
-  - RULE-SET,Domestic,Domestic
-  - RULE-SET,LAN,DIRECT
-  - GEOIP,CN,Domestic
-  - MATCH,Final
+- DOMAIN-SUFFIX,byr.pt,Proxy
+- DOMAIN-SUFFIX,hdbits.org,DIRECT
+- DOMAIN-SUFFIX,broadcasthe.net,DIRECT
+- DOMAIN-SUFFIX,passthepopcorn.me,DIRECT
+- DOMAIN-SUFFIX,oracle.com,DIRECT
+- DOMAIN-SUFFIX,oraclecloud.com,DIRECT
+- DOMAIN-SUFFIX,cybersource.com,DIRECT
+- DOMAIN-SUFFIX,online-metrix.net,DIRECT
+- DOMAIN-SUFFIX,cebank.com,DIRECT
+- DOMAIN-SUFFIX,cmbc.com.cn,DIRECT
+- DOMAIN-SUFFIX,psbc.com,DIRECT
+- DOMAIN-SUFFIX,cgbchina.com.cn,DIRECT
+- DOMAIN-SUFFIX,cmbchina.com,DIRECT
+- DOMAIN-SUFFIX,citicbank.com,DIRECT
+- DOMAIN-SUFFIX,ecitic.com,DIRECT
+- DOMAIN-SUFFIX,cib.com.cn,DIRECT
+- DOMAIN-SUFFIX,bocd.com.cn,DIRECT
+- DOMAIN-SUFFIX,abchina.com.cn,DIRECT
+- DOMAIN-SUFFIX,icbc.com.cn,DIRECT
+- DOMAIN-SUFFIX,pingan.com,DIRECT
+- DOMAIN-SUFFIX,spdb.com.cn,DIRECT
+- DOMAIN-SUFFIX,ccb.com,DIRECT
+- DOMAIN-SUFFIX,boc.cn,DIRECT
+- DOMAIN-SUFFIX,bankcomm.com,DIRECT
+- DOMAIN-SUFFIX,snccb.com,DIRECT
+- DOMAIN-SUFFIX,unionpay.com,DIRECT
+- DOMAIN-SUFFIX,unionpayintl.com,DIRECT
+- DOMAIN-SUFFIX,unionpaysecure.com,DIRECT
+- DOMAIN-SUFFIX,95516.com,DIRECT
+- DOMAIN-SUFFIX,95516.net,DIRECT
+- DOMAIN-SUFFIX,abchina.com,DIRECT
+- DOMAIN-SUFFIX,cebbank.com,DIRECT
+- DOMAIN-SUFFIX,cmbimg.com,DIRECT
+- DOMAIN-SUFFIX,cmbimg.cn,DIRECT
+- DOMAIN-SUFFIX,cmbt.cn,DIRECT
+- DOMAIN-SUFFIX,bankofchina.com,DIRECT
+- DOMAIN-SUFFIX,icbc-ltd.com,DIRECT
+- RULE-SET,Lan,DIRECT
+- DOMAIN,msmp.abchina.com.cn,REJECT
+- RULE-SET,AdBlock,猎杀广告
+- RULE-SET,skk-reject,猎杀广告
+- RULE-SET,skk-reject-ip,猎杀广告,no-resolve
+- RULE-SET,BlockHttpDNS,猎杀广告
+- DOMAIN-SUFFIX,amemv.com,DIRECT
+- DOMAIN-SUFFIX,awemeughun.com,DIRECT
+- DOMAIN-SUFFIX,bytecdn.cn,DIRECT
+- DOMAIN-SUFFIX,bytecdn.com,DIRECT
+- DOMAIN-SUFFIX,bytegoofy.com,DIRECT
+- DOMAIN-SUFFIX,byteimg.com,DIRECT
+- DOMAIN-SUFFIX,bytedance.com,DIRECT
+- DOMAIN-SUFFIX,bytedns.net,DIRECT
+- DOMAIN-SUFFIX,bytednsdoc.com,DIRECT
+- DOMAIN-SUFFIX,douyin.com,DIRECT
+- DOMAIN-SUFFIX,douyincdn.com,DIRECT
+- DOMAIN-SUFFIX,douyinpic.com,DIRECT
+- DOMAIN-SUFFIX,douyinstatic.com,DIRECT
+- DOMAIN-SUFFIX,douyinvod.com,DIRECT
+- DOMAIN-SUFFIX,idouyinvod.com,DIRECT
+- DOMAIN-SUFFIX,iesdouyin.com,DIRECT
+- DOMAIN-SUFFIX,isnssdk.com,DIRECT
+- DOMAIN-SUFFIX,ixigua.com,DIRECT
+- DOMAIN-SUFFIX,pstatp.com,DIRECT
+- DOMAIN-SUFFIX,snssdk.com,DIRECT
+- DOMAIN-SUFFIX,toutiao.com,DIRECT
+- DOMAIN-SUFFIX,toutiaocdn.com,DIRECT
+- DOMAIN-SUFFIX,gifshow.com,DIRECT
+- DOMAIN-SUFFIX,kuaishou.com,DIRECT
+- DOMAIN-SUFFIX,kuaishoupay.com,DIRECT
+- DOMAIN-SUFFIX,yximgs.com,DIRECT
+- DOMAIN-SUFFIX,xhscdn.com,DIRECT
+- DOMAIN-SUFFIX,xiaohongshu.com,DIRECT
+- RULE-SET,Apple,Apple
+- RULE-SET,AIGC,AIGC
+- RULE-SET,YouTube,YouTube
+- RULE-SET,YouTubeMusic,YouTubeMusic
+- RULE-SET,Google,Google
+- DOMAIN-SUFFIX,windowsupdate.com,DIRECT
+- DOMAIN-SUFFIX,update.microsoft.com,DIRECT
+- DOMAIN-SUFFIX,delivery.mp.microsoft.com,DIRECT
+- RULE-SET,Bing,Bing
+- RULE-SET,Microsoft,Microsoft
+- RULE-SET,GitHub,GitHub
+- DOMAIN-SUFFIX,workers.dev,Proxy
+- DOMAIN-SUFFIX,pages.dev,Proxy
+- RULE-SET,Spotify,Spotify
+- RULE-SET,TikTok,TikTok
+- RULE-SET,Netflix,Netflix
+- RULE-SET,Disney,Disney
+- RULE-SET,HBO,HBO
+- RULE-SET,PayPal,PayPal
+- RULE-SET,Telegram,Telegram
+- RULE-SET,Twitter,Twitter
+- RULE-SET,Instagram,Instagram
+- RULE-SET,WeChat,WeChat
+- GEOIP,CN,DIRECT,no-resolve
+- RULE-SET,Direct,DIRECT
+- MATCH,Proxy
