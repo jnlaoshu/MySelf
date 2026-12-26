@@ -1,7 +1,7 @@
 # > 名称: Clash Party@laoshu 自用配置
 # > 功能: 六地区节点自动优选分流 · 大厂域名专属 DoH · 四层广告拦截 · AIGC/Apple 双轨路由 · TUN 透明代理 · Smart Core 就绪
 # > 引用: https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Mihomo/ClashParty/Profile.yaml
-# > 更新: 2026.03.24 11:05
+# > 更新: 2026.12.26（AIGC/PayPal 美国稳定、PT/Oracle/银行直连）
 
 # ── 锚点 ─────────────────────────────────────────────────────────────
 p: &p
@@ -138,6 +138,24 @@ proxy-groups:
     filter: "(?i)🇺🇸|美国|United\\s*States|America|\\bUSA?\\b|洛杉矶|硅谷|西雅图|芝加哥|达拉斯|凤凰城|阿什本|纽约|迈阿密|波士顿|休斯顿|亚特兰大|拉斯维加斯|圣地亚哥|盐湖城|奥斯汀|波特兰|丹佛|奥克兰|安大略|圣安娜|\\b(?:LAX|SJC|SFO|SEA|ORD|JFK|DFW|IAD|PHX|ATL|BOS|MIA|EWR|LGA|IAH|HOU|DEN|OAK|ONT|SNA|LAS|PDX|DAL|SAN|SLC|MSP)\\b"
     icon: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/image/UnitedStates.png
 
+  - name: 美国手动
+    type: select
+    include-all: true
+    filter: "(?i)🇺🇸|美国|United\\s*States|America|\\bUSA?\\b|洛杉矶|硅谷|西雅图|芝加哥|达拉斯|凤凰城|纽约|迈阿密|休斯顿|亚特兰大|波特兰|丹佛"
+    icon: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/image/UnitedStates.png
+
+  - name: 美国稳定
+    type: fallback
+    proxies: [美国手动, 美国节点]
+    url: https://www.gstatic.com/generate_204
+    interval: 600
+    icon: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/image/UnitedStates.png
+
+  - name: Instagram
+    type: select
+    proxies: [香港节点, Proxy, DIRECT]
+    icon: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/image/Instagram.png
+
   - name: 狮城节点
     <<: *pg_auto
     filter: "(?i)🇸🇬|新加坡|狮城|Singapore|\\b(?:SGP?|SIN)\\b"
@@ -172,7 +190,7 @@ proxy-groups:
 
   - name: AIGC
     type: select
-    proxies: [美国节点, Proxy, DIRECT]
+    proxies: [美国稳定, 美国节点, Proxy]
     icon: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/image/ChatGPT.png
 
   - name: Bing
@@ -222,7 +240,7 @@ proxy-groups:
 
   - name: PayPal
     type: select
-    proxies: [美国节点, Proxy, DIRECT]
+    proxies: [美国稳定, 美国节点, Proxy]
     icon: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/image/PayPal.png
 
   - name: Spotify
@@ -294,8 +312,7 @@ proxy-groups:
 # ── 规则集 ───────────────────────────────────────────────────────────
 rule-providers:
 
-  CustomReject: {<<: *c, url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/AdBlock.yaml}
-  AppAdBlock:   {<<: *c, url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/AppAdBlock.yaml}
+  CustomReject: {<<: *c, url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/AdBlock.yaml}
   MediaAdBlock: {<<: *c, url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/MediaAdBlock.yaml}
   Reject:       {<<: *c, url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Advertising/Advertising.yaml}
 
@@ -323,6 +340,8 @@ rule-providers:
   Twitter:      {<<: *c, url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Twitter/Twitter.yaml}
   WeChat:       {<<: *c, url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/WeChat/WeChat.yaml}
 
+  Instagram:    {<<: *c, url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/Instagram.yaml}
+  BlockHttpDNS: {<<: *c, url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/BlockHttpDNS.yaml}
   Proxy:        {<<: *c, url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Proxy/Proxy_Classical_No_Resolve.yaml}
   Direct:       {<<: *c, url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Direct/Direct.yaml}
   Lan:          {<<: *c, url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Lan/Lan.yaml}
@@ -330,12 +349,49 @@ rule-providers:
 
 # ── 规则 ─────────────────────────────────────────────────────────────
 rules:
+  - DOMAIN-SUFFIX,byr.pt,Proxy
+  - DOMAIN-SUFFIX,hdbits.org,DIRECT
+  - DOMAIN-SUFFIX,broadcasthe.net,DIRECT
+  - DOMAIN-SUFFIX,passthepopcorn.me,DIRECT
+  - DOMAIN-SUFFIX,oracle.com,DIRECT
+  - DOMAIN-SUFFIX,oraclecloud.com,DIRECT
+  - DOMAIN-SUFFIX,cybersource.com,DIRECT
+  - DOMAIN-SUFFIX,online-metrix.net,DIRECT
+  - DOMAIN-SUFFIX,cebank.com,DIRECT
+  - DOMAIN-SUFFIX,cmbc.com.cn,DIRECT
+  - DOMAIN-SUFFIX,psbc.com,DIRECT
+  - DOMAIN-SUFFIX,cgbchina.com.cn,DIRECT
+  - DOMAIN-SUFFIX,cmbchina.com,DIRECT
+  - DOMAIN-SUFFIX,citicbank.com,DIRECT
+  - DOMAIN-SUFFIX,ecitic.com,DIRECT
+  - DOMAIN-SUFFIX,cib.com.cn,DIRECT
+  - DOMAIN-SUFFIX,bocd.com.cn,DIRECT
+  - DOMAIN-SUFFIX,abchina.com.cn,DIRECT
+  - DOMAIN-SUFFIX,icbc.com.cn,DIRECT
+  - DOMAIN-SUFFIX,pingan.com,DIRECT
+  - DOMAIN-SUFFIX,spdb.com.cn,DIRECT
+  - DOMAIN-SUFFIX,ccb.com,DIRECT
+  - DOMAIN-SUFFIX,boc.cn,DIRECT
+  - DOMAIN-SUFFIX,bankcomm.com,DIRECT
+  - DOMAIN-SUFFIX,snccb.com,DIRECT
+  - DOMAIN-SUFFIX,unionpay.com,DIRECT
+  - DOMAIN-SUFFIX,unionpayintl.com,DIRECT
+  - DOMAIN-SUFFIX,unionpaysecure.com,DIRECT
+  - DOMAIN-SUFFIX,95516.com,DIRECT
+  - DOMAIN-SUFFIX,95516.net,DIRECT
+  - DOMAIN-SUFFIX,abchina.com,DIRECT
+  - DOMAIN-SUFFIX,cebbank.com,DIRECT
+  - DOMAIN-SUFFIX,cmbimg.com,DIRECT
+  - DOMAIN-SUFFIX,cmbimg.cn,DIRECT
+  - DOMAIN-SUFFIX,cmbt.cn,DIRECT
+  - DOMAIN-SUFFIX,bankofchina.com,DIRECT
+  - DOMAIN-SUFFIX,icbc-ltd.com,DIRECT
+  - DOMAIN,msmp.abchina.com.cn,REJECT
   - RULE-SET,Lan,DIRECT
 
-  - RULE-SET,AppAdBlock,REJECT
-  - RULE-SET,MediaAdBlock,REJECT
   - RULE-SET,CustomReject,REJECT
   - RULE-SET,Reject,REJECT
+  - RULE-SET,BlockHttpDNS,REJECT
 
   - GEOSITE,douyin,DIRECT
 
@@ -361,6 +417,7 @@ rules:
   - RULE-SET,PayPal,PayPal
   - RULE-SET,Telegram,Telegram
   - RULE-SET,Twitter,Twitter
+  - RULE-SET,Instagram,Instagram
   - RULE-SET,WeChat,WeChat
 
   - RULE-SET,Proxy,Proxy
