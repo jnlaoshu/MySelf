@@ -1,8 +1,8 @@
 # 规则名称: AdBlock
-# 规则统计: 244121
+# 规则统计: 244524
 # 规则来源: AdGuard DNS Filter, AdRules, AWAvenue
 # 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/AdBlock.yaml
-# 更新时间: 2026-12-26 14:29:47
+# 更新时间: 2026-12-27 14:20:16
 
 payload:
   - DOMAIN,0.avmarket.rs
@@ -1078,6 +1078,7 @@ payload:
   - DOMAIN,1k5vz1ejbcx.staging.probemas.com
   - DOMAIN,1kanz.cn
   - DOMAIN,1kb5alcna8.com
+  - DOMAIN,1kbo6pgdp.com
   - DOMAIN,1kdailyprofit.co
   - DOMAIN,1kinl35iw8ry5umobcien7z9e64vb.cfd
   - DOMAIN,1kjw7f3nrq36or3ml5ztihz8l9t86.rest
@@ -1291,6 +1292,7 @@ payload:
   - DOMAIN,21736.xyz
   - DOMAIN,218emo1t.de
   - DOMAIN,219veo9vnjle6mouez.cfd
+  - DOMAIN,21b853d90b.com
   - DOMAIN,21d85f8cba.com
   - DOMAIN,21f5f01ad3.com
   - DOMAIN,21fhq0t574p.talentkit.io
@@ -2200,6 +2202,7 @@ payload:
   - DOMAIN,41fun8xi9zh53ic.cfd
   - DOMAIN,41grk.icu
   - DOMAIN,41hckkm9.xyz
+  - DOMAIN,41oqkfu54vop1l6b3w3.cfd
   - DOMAIN,41p.ggzpxymhpceopgtoc.cyou
   - DOMAIN,41vtzzt0s.com
   - DOMAIN,41y6xq3e4i.com
@@ -2368,6 +2371,7 @@ payload:
   - DOMAIN,4e5902f95e.com
   - DOMAIN,4ef55c331f.6dca8ddc4d.com
   - DOMAIN,4ef8c1bbed.223001ca2c.com
+  - DOMAIN,4ejx0m68ka.com
   - DOMAIN,4etsr.xyz
   - DOMAIN,4eyn3s9wj.com
   - DOMAIN,4f1z98lfk.com
@@ -2810,6 +2814,7 @@ payload:
   - DOMAIN,5vs7i3cuc.com
   - DOMAIN,5vszw5ab2.com
   - DOMAIN,5vuk.xyz
+  - DOMAIN,5w215jn782wq8qvxml3b5q.rest
   - DOMAIN,5w31xv1a2.com
   - DOMAIN,5w3i1mcpy73fcv8iit7kjhv7fu4ez.cfd
   - DOMAIN,5wczjm7h4.com
@@ -3130,6 +3135,7 @@ payload:
   - DOMAIN,6lmcqj7d.xyz
   - DOMAIN,6lotn37ejt2wr358wq8.cfd
   - DOMAIN,6lpm5zq6t3.com
+  - DOMAIN,6lwiboelyzphjqi37bc6e9mwy1.cfd
   - DOMAIN,6mdf9teiz.com
   - DOMAIN,6mdgv1kmj.com
   - DOMAIN,6mfdtibxf1.com
@@ -3150,6 +3156,7 @@ payload:
   - DOMAIN,6oozp2z9keti3yoxpw1.cfd
   - DOMAIN,6opo.com
   - DOMAIN,6ovgrmfz8y9voqzjg.vxti515h6fjnfcpbv.cyou
+  - DOMAIN,6ovmh8t2ll7m9bk.rest
   - DOMAIN,6ovzwbq4o.com
   - DOMAIN,6oyp8fdhex.com
   - DOMAIN,6p6vcukqz.com
@@ -3176,6 +3183,7 @@ payload:
   - DOMAIN,6spczz2hj1.com
   - DOMAIN,6swu.cpa-france.org
   - DOMAIN,6tofsu.com
+  - DOMAIN,6u6myfb2uwoobc.rest
   - DOMAIN,6u8no5fq2f2r51.rest
   - DOMAIN,6uliq2uive.com
   - DOMAIN,6ulv19ce9.com
@@ -3413,6 +3421,7 @@ payload:
   - DOMAIN,7dh26aja.com
   - DOMAIN,7dqjgdk.com
   - DOMAIN,7e579phky.95inghll2tezwwb74u6eu5ehcv6qk4.cyou
+  - DOMAIN,7e5f5c9pi5y7jo74hz158lil5m.cfd
   - DOMAIN,7e7cc674a2.befd86368b.com
   - DOMAIN,7e84947a87.a07ccac956.com
   - DOMAIN,7eehi3vqy3.com
@@ -3507,6 +3516,7 @@ payload:
   - DOMAIN,7usgqu07mk.com
   - DOMAIN,7ut9n4f4ugecpyk1.rest
   - DOMAIN,7v53dxikm.com
+  - DOMAIN,7vr3bofht26wifq9yq45n1my6x.rest
   - DOMAIN,7w7kditsz.com
   - DOMAIN,7whiocvyyikrw7i3fv5.cfd
   - DOMAIN,7wm.iq28131hrcygj2.cyou
@@ -6414,6 +6424,7 @@ payload:
   - DOMAIN,aaktao.entel.cl
   - DOMAIN,aakvewesiefbx.website
   - DOMAIN,aalbgrdodi.com
+  - DOMAIN,aalhykiewihuy.website
   - DOMAIN,aaljgufqhdgwg.space
   - DOMAIN,aalocine.fr
   - DOMAIN,aalpyojlgmvbu.space
@@ -6575,6 +6586,7 @@ payload:
   - DOMAIN,abbeybricks.com
   - DOMAIN,abbotexperienceenchantment.com
   - DOMAIN,abbotmilan.rest
+  - DOMAIN,abbotsbepaste.rest
   - DOMAIN,abbott.vo.llnwd.net
   - DOMAIN,abbqns.gowabi.com
   - DOMAIN,abbserver.globalbookpublishing.com
@@ -7190,6 +7202,7 @@ payload:
   - DOMAIN,abyss.poupettestore.fr
   - DOMAIN,abyss.sanayajewelry.com
   - DOMAIN,abyss.themagicclean.net
+  - DOMAIN,abyssalquabird.cfd
   - DOMAIN,abyssfar.com
   - DOMAIN,abyssmedia.fr
   - DOMAIN,abz.com
@@ -9359,6 +9372,7 @@ payload:
   - DOMAIN,aditude.io
   - DOMAIN,aditude.prebid-server.com
   - DOMAIN,adivery.com
+  - DOMAIN,adiwstxtxgvci.space
   - DOMAIN,adixkr.culturekings.com.au
   - DOMAIN,adiy42o0w.com
   - DOMAIN,adizio.com
@@ -12794,6 +12808,7 @@ payload:
   - DOMAIN,affilbox.tikoki.com
   - DOMAIN,affilbox.visionbook.sk
   - DOMAIN,affilbox.zdravedesiate.sk
+  - DOMAIN,affileonerier.com
   - DOMAIN,affili.ir
   - DOMAIN,affili.net
   - DOMAIN,affili.st
@@ -13166,6 +13181,7 @@ payload:
   - DOMAIN,afjihibzfmiqq.online
   - DOMAIN,afjtzlch.littledeluxe.dk
   - DOMAIN,afk3rs.xyz
+  - DOMAIN,afkfolvy.cn
   - DOMAIN,afknfnosaxyps.website
   - DOMAIN,afksesonhbwsv.online
   - DOMAIN,afkwa.com
@@ -13516,6 +13532,7 @@ payload:
   - DOMAIN,ahajmjcfkfqsx.site
   - DOMAIN,ahakpwwhhweot.online
   - DOMAIN,ahalogy.com
+  - DOMAIN,ahaphim.com
   - DOMAIN,ahasde.megafood.com
   - DOMAIN,ahatm12od.top
   - DOMAIN,ahatm8od.top
@@ -13584,6 +13601,7 @@ payload:
   - DOMAIN,ahjucs.loberon.de
   - DOMAIN,ahkapsalz.com
   - DOMAIN,ahkkaqduccac.de
+  - DOMAIN,ahkkcjymzerki.online
   - DOMAIN,ahlcujguphr.com
   - DOMAIN,ahllyqzgtyuln.space
   - DOMAIN,ahlothpsubmvk.website
@@ -13895,6 +13913,7 @@ payload:
   - DOMAIN,airyfalcon.info
   - DOMAIN,airygarden.com
   - DOMAIN,airyorchid.com
+  - DOMAIN,airypotato.org
   - DOMAIN,airyturtle.me
   - DOMAIN,aiscsaxgwwdtj.online
   - DOMAIN,aiseet.aa.atianqi.com
@@ -13990,6 +14009,7 @@ payload:
   - DOMAIN,ajklhtxmbqoyn.site
   - DOMAIN,ajkpmapimhptz.site
   - DOMAIN,ajkr.fastpickle.com
+  - DOMAIN,ajkzpgzmdfklp.site
   - DOMAIN,ajlez.broadwayinhollywood.com
   - DOMAIN,ajljei.ace.jp
   - DOMAIN,ajlnty.vipavenue.ru
@@ -18385,6 +18405,7 @@ payload:
   - DOMAIN,annihilationexteriorlooking.com
   - DOMAIN,annihilativefaltermillion.com
   - DOMAIN,anniversaryvacuumambassador.com
+  - DOMAIN,annjtaocv.in
   - DOMAIN,annjulokvbum.com
   - DOMAIN,annobvasksm.in
   - DOMAIN,annons.fiskesnack.com
@@ -20309,6 +20330,7 @@ payload:
   - DOMAIN,apk.shouji.koowo.com
   - DOMAIN,apkomwofwbbjt.space
   - DOMAIN,apkonline.ru
+  - DOMAIN,apkxkrkoqtsmt.website
   - DOMAIN,apkyeimuizlax.space
   - DOMAIN,apl.headlines.pw
   - DOMAIN,apl73.xyz
@@ -21893,6 +21915,7 @@ payload:
   - DOMAIN,aqlwabon.in
   - DOMAIN,aqml.org
   - DOMAIN,aqmmvgv.yellowleafhammocks.com
+  - DOMAIN,aqmoxlhbkdvva.space
   - DOMAIN,aqmra.millets.co.uk
   - DOMAIN,aqmzbk.avectoi.kr
   - DOMAIN,aqnhivja.in
@@ -21906,6 +21929,7 @@ payload:
   - DOMAIN,aqpkokeeyyncfl.com
   - DOMAIN,aqpsu.sokolovelaw.com
   - DOMAIN,aqqxtdtrhzmiq.site
+  - DOMAIN,aqrkpcttxrghi.website
   - DOMAIN,aqrnl.birdygrey.com
   - DOMAIN,aqrudvib.direx.bg
   - DOMAIN,aqrxpkilbxndv.site
@@ -22687,6 +22711,7 @@ payload:
   - DOMAIN,aspectvalet.com
   - DOMAIN,aspenstorm.pro
   - DOMAIN,aspenzenith.com
+  - DOMAIN,asperanagep.cyou
   - DOMAIN,asperencium.com
   - DOMAIN,asperitymeg.com
   - DOMAIN,aspersespoach.qpon
@@ -22721,6 +22746,7 @@ payload:
   - DOMAIN,assassinationapprenticeedible.com
   - DOMAIN,assassinfitness.com
   - DOMAIN,assateagal.com
+  - DOMAIN,assavrcu.de
   - DOMAIN,assaystrystedcork.cfd
   - DOMAIN,asscfpprqsurr.online
   - DOMAIN,assealsulfion.com
@@ -22885,6 +22911,7 @@ payload:
   - DOMAIN,assistantinsignificantthings.com
   - DOMAIN,assistcom.fr
   - DOMAIN,assisthaboub.com
+  - DOMAIN,assistingauto.com
   - DOMAIN,assistsboxbush.cyou
   - DOMAIN,assizerpranced.com
   - DOMAIN,asslfeqadv.com
@@ -23421,6 +23448,7 @@ payload:
   - DOMAIN,atvplus.oewabox.at
   - DOMAIN,atvtg.andieswim.com
   - DOMAIN,atvvuchvbfkml.site
+  - DOMAIN,atwainmisledsepiola.cfd
   - DOMAIN,atwainparsee.com
   - DOMAIN,atwhiqmah.in
   - DOMAIN,atwitchtalisay.com
@@ -23428,6 +23456,7 @@ payload:
   - DOMAIN,atwola.com
   - DOMAIN,atwpnsdqxrmfx.site
   - DOMAIN,atwxrp.bibloo.cz
+  - DOMAIN,atxiemybpdnuu.online
   - DOMAIN,atxslk.galamart.ru
   - DOMAIN,aty.hd.sohu.com
   - DOMAIN,aty.sohu.com
@@ -23460,6 +23489,7 @@ payload:
   - DOMAIN,aubke.claritymd.co
   - DOMAIN,auburn9819.com
   - DOMAIN,aucaanucppxjn.space
+  - DOMAIN,aucanerquintar.com
   - DOMAIN,aucdgytcstntg.website
   - DOMAIN,aucdn.net
   - DOMAIN,aucqdk.autodoc.es
@@ -24040,6 +24070,7 @@ payload:
   - DOMAIN,awrgkd.1000farmacie.it
   - DOMAIN,awrgtm.awayresorts.co.uk
   - DOMAIN,awrgykbzmzmjz.online
+  - DOMAIN,awrogmtmjjewe.website
   - DOMAIN,awrsfadi.in
   - DOMAIN,awrwwedcoeeyq.site
   - DOMAIN,awryau.com
@@ -24433,6 +24464,7 @@ payload:
   - DOMAIN,azhhrdxzehqez.site
   - DOMAIN,azhmv.francesvalentine.com
   - DOMAIN,azhobfzcwtxvj.website
+  - DOMAIN,azigihome.casa
   - DOMAIN,azilianabakas.cfd
   - DOMAIN,azimuthsifters.cyou
   - DOMAIN,aziqhpijhudvv.online
@@ -24469,6 +24501,7 @@ payload:
   - DOMAIN,azqlpqdqftmdyc.com
   - DOMAIN,azqzdzdczrcxn.space
   - DOMAIN,azrixczegnjfj.site
+  - DOMAIN,azrlxogjufguy.website
   - DOMAIN,azrmpjyh.com
   - DOMAIN,azrwwodreta.com
   - DOMAIN,azrxtr.trenyrkarna.cz
@@ -24689,6 +24722,7 @@ payload:
   - DOMAIN,b1xuekes.xyz
   - DOMAIN,b2.51yangsheng.com
   - DOMAIN,b20p6lt350nt.app.polymersearch.com
+  - DOMAIN,b2156jf5pknjiekew.rest
   - DOMAIN,b22beb2zuqi9i9btp.cfd
   - DOMAIN,b23.ykqzev86xzywce3jty.cyou
   - DOMAIN,b24f.tgvrc6uivhzr4qz14.cyou
@@ -25053,6 +25087,7 @@ payload:
   - DOMAIN,balamutka.link
   - DOMAIN,balancebreath.com
   - DOMAIN,balanceddesert.com
+  - DOMAIN,balancedgalaxy.com
   - DOMAIN,balancedpasta.info
   - DOMAIN,balancedsuppercreed.com
   - DOMAIN,balancedtrail.pro
@@ -25573,6 +25608,7 @@ payload:
   - DOMAIN,bat.maydream.com
   - DOMAIN,bat31.gimmeporn.xyz
   - DOMAIN,bata.miletheory.com
+  - DOMAIN,batajfkuzos.in
   - DOMAIN,bataraanimals.com
   - DOMAIN,batch.com
   - DOMAIN,batchlogging4.truecaller.com
@@ -25582,6 +25618,7 @@ payload:
   - DOMAIN,bateshotline.com
   - DOMAIN,batesprangpanary.cyou
   - DOMAIN,batesurveyed.com
+  - DOMAIN,bathchannel.com
   - DOMAIN,bathepoliteness.com
   - DOMAIN,batheunits.com
   - DOMAIN,bathosbirthexplete.cfd
@@ -26239,7 +26276,6 @@ payload:
   - DOMAIN,beautylicieuse.fr
   - DOMAIN,beautylulu.com
   - DOMAIN,beautysolution24.com
-  - DOMAIN,beautyt.shop
   - DOMAIN,beautytemple.fr
   - DOMAIN,beaver.bluebunnypaper.com
   - DOMAIN,beaver.brush.ninja
@@ -26483,6 +26519,7 @@ payload:
   - DOMAIN,below.adsdomaintracking.com
   - DOMAIN,belowdeck.finnlines.com
   - DOMAIN,belowghrush.rest
+  - DOMAIN,belsbirgus.cyou
   - DOMAIN,belstat.be
   - DOMAIN,belstat.com
   - DOMAIN,belstat.de
@@ -26518,6 +26555,7 @@ payload:
   - DOMAIN,bempaawspjvhm.website
   - DOMAIN,bemudlycidaeoughts.cyou
   - DOMAIN,bemusedlyrurusarsons.cfd
+  - DOMAIN,bemusedzanza.click
   - DOMAIN,ben.crxmouse.com
   - DOMAIN,benabmoellonunpious.cyou
   - DOMAIN,benacusumbos.cfd
@@ -26952,6 +26990,7 @@ payload:
   - DOMAIN,bfntkv.icon.co.cr
   - DOMAIN,bfofv.starkcarpet.com
   - DOMAIN,bfoleyinteractive.com
+  - DOMAIN,bfotlflzb7t9q842.cfd
   - DOMAIN,bfp.capitalone.com
   - DOMAIN,bfpartners.click
   - DOMAIN,bfpqspjqaj.com
@@ -27681,6 +27720,7 @@ payload:
   - DOMAIN,bilingualgeek.com
   - DOMAIN,bilinkexchang.com
   - DOMAIN,biliounsee.cyou
+  - DOMAIN,bilkingdammars.cyou
   - DOMAIN,bill.agent.56.com
   - DOMAIN,bill.agent.v-56.com
   - DOMAIN,billboard.cz
@@ -28456,6 +28496,7 @@ payload:
   - DOMAIN,blotecardthumb.com
   - DOMAIN,blotternongoulan.cyou
   - DOMAIN,blottomolassy.cfd
+  - DOMAIN,blowflyamalaka.rest
   - DOMAIN,blowiervialstripl.cyou
   - DOMAIN,blowingwind.xyz
   - DOMAIN,blowlamp38.top
@@ -29195,6 +29236,7 @@ payload:
   - DOMAIN,bonokeepubylu.site
   - DOMAIN,bonosbevvy.com
   - DOMAIN,bonsaidahlia.com
+  - DOMAIN,bonsaidrizzle.info
   - DOMAIN,bonsaigoolstrees.cyou
   - DOMAIN,bontent.powvideo.net
   - DOMAIN,bontril.1.p2l.info
@@ -29475,6 +29517,7 @@ payload:
   - DOMAIN,bowlingprosperhalfbrother.com
   - DOMAIN,bowlinvit.site
   - DOMAIN,bowlsharp.com
+  - DOMAIN,bowlyahsan.com
   - DOMAIN,bownow.jp
   - DOMAIN,bowo666.com
   - DOMAIN,bowooaoydmbvo.site
@@ -29932,6 +29975,7 @@ payload:
   - DOMAIN,bravejersey.mobi
   - DOMAIN,braverybreezebinding.com
   - DOMAIN,braveryriftraining.com
+  - DOMAIN,bravezebra.pro
   - DOMAIN,bravo.israelinfo.ru
   - DOMAIN,bravo.israelweather.co.il
   - DOMAIN,bravobusboy.com
@@ -30174,6 +30218,7 @@ payload:
   - DOMAIN,brionyamanist.com
   - DOMAIN,brioscoot.eccocar.com
   - DOMAIN,brirriek.com
+  - DOMAIN,brisantoltunna.cyou
   - DOMAIN,brisecaba.com
   - DOMAIN,briseispingo.cfd
   - DOMAIN,briskeagle.io
@@ -30879,6 +30924,7 @@ payload:
   - DOMAIN,bumaloeboomdas.cyou
   - DOMAIN,bumbalu-israel.com
   - DOMAIN,bumblebee.joe-nimble.com
+  - DOMAIN,bumddlkhcffbv.online
   - DOMAIN,bumeliapeneid.rest
   - DOMAIN,bumeqz.lifelineskincare.com
   - DOMAIN,bumerangshowsites.hurriyet.com.tr
@@ -31378,6 +31424,7 @@ payload:
   - DOMAIN,bxfgfcmeltucf.site
   - DOMAIN,bxflacvuc.com
   - DOMAIN,bxfvaugytecwq.online
+  - DOMAIN,bxgrzmmmbuktt.online
   - DOMAIN,bxgxdcdnvons.com
   - DOMAIN,bxgyvwuizfipu.website
   - DOMAIN,bxhnfmijbikzg.space
@@ -32348,6 +32395,7 @@ payload:
   - DOMAIN,camizepobedy.cfd
   - DOMAIN,camliveshow.xyz
   - DOMAIN,cammpaign.com
+  - DOMAIN,camogieblellum.com
   - DOMAIN,camomilegentlemennotable.com
   - DOMAIN,camonster.com
   - DOMAIN,camonster.io
@@ -32621,6 +32669,7 @@ payload:
   - DOMAIN,canvas.gadgetscanvas.com
   - DOMAIN,canvas.motionartspace.com
   - DOMAIN,canvasandsocks.com
+  - DOMAIN,canvassbinder.rest
   - DOMAIN,canvayvon.net
   - DOMAIN,canyonconsultation.com
   - DOMAIN,canyonpizza.net
@@ -33402,6 +33451,7 @@ payload:
   - DOMAIN,careerunderstatement.com
   - DOMAIN,carefoxcarrussqually.cfd
   - DOMAIN,carefulbasket.com
+  - DOMAIN,carefulbasket.mobi
   - DOMAIN,carefulcoffee.info
   - DOMAIN,carefulcoffee.org
   - DOMAIN,carefuldolls.com
@@ -34179,6 +34229,7 @@ payload:
   - DOMAIN,cdkbehymuftsh.site
   - DOMAIN,cdkiiioannygv.site
   - DOMAIN,cdkoiilqus.exasrv.com
+  - DOMAIN,cdkrwpwgucgbq.site
   - DOMAIN,cdl.lvsafe.io
   - DOMAIN,cdl2.booksy.com
   - DOMAIN,cdlcli.sortmund.pl
@@ -35330,6 +35381,7 @@ payload:
   - DOMAIN,cfa.fidelity.com
   - DOMAIN,cfaexam.quantresear.ch
   - DOMAIN,cfakrdncrvooc.space
+  - DOMAIN,cfasmpophts.com
   - DOMAIN,cfb.8it.me
   - DOMAIN,cfbcap.holygiftbd.com
   - DOMAIN,cfbcapi.holygift.xyz
@@ -35660,6 +35712,7 @@ payload:
   - DOMAIN,chaseherbalpasty.com
   - DOMAIN,chasesseqqreburn.qpon
   - DOMAIN,chasmsrecite.cyou
+  - DOMAIN,chassenwallzaurak.cyou
   - DOMAIN,chassesrender.com
   - DOMAIN,chat-o-live.com
   - DOMAIN,chat.asset-recoovery.com
@@ -36539,6 +36592,7 @@ payload:
   - DOMAIN,ckybs.huskers.com
   - DOMAIN,ckygge.mohd.it
   - DOMAIN,ckyhec.maxisport.com
+  - DOMAIN,ckykhkw5yjy2zy9tm.rest
   - DOMAIN,ckzbkmaajuijf.website
   - DOMAIN,ckzkucfmuzzif.space
   - DOMAIN,cl-997764a8.gcdn.co
@@ -36760,6 +36814,7 @@ payload:
   - DOMAIN,cleverbasin.com
   - DOMAIN,cleverdonut.biz
   - DOMAIN,cleverdonut.pro
+  - DOMAIN,cleverflame.pro
   - DOMAIN,cleveritics.com
   - DOMAIN,clevernet.vn
   - DOMAIN,clevernt.com
@@ -37676,6 +37731,7 @@ payload:
   - DOMAIN,cloudybarn.com
   - DOMAIN,cloudylemon.pro
   - DOMAIN,cloudylinen.biz
+  - DOMAIN,cloudypasta.info
   - DOMAIN,cloudysoil.com
   - DOMAIN,cloutypartim.com
   - DOMAIN,clovehall.com
@@ -37690,6 +37746,7 @@ payload:
   - DOMAIN,clownfish.philipkiely.com
   - DOMAIN,clownfish.wrestlingiq.com
   - DOMAIN,clownsong.com
+  - DOMAIN,cloyedsprogue.cyou
   - DOMAIN,cloyerpapaw.click
   - DOMAIN,clp-mms.cloudpro.co.uk
   - DOMAIN,clprfkljfcmnm.site
@@ -38065,6 +38122,7 @@ payload:
   - DOMAIN,cnc.multiax.com
   - DOMAIN,cncfrvamgekxm.space
   - DOMAIN,cncnails.net
+  - DOMAIN,cncnifgxmcxao.online
   - DOMAIN,cncpt-central.com
   - DOMAIN,cncpt.dk
   - DOMAIN,cncptx.com
@@ -40565,6 +40623,7 @@ payload:
   - DOMAIN,coosyncs.com
   - DOMAIN,coothcapling.cyou
   - DOMAIN,cootlogix.com
+  - DOMAIN,cooytnllfsvdu.space
   - DOMAIN,cooyxg.tennis-point.de
   - DOMAIN,copacet.com
   - DOMAIN,copalsinolith.cfd
@@ -41247,6 +41306,7 @@ payload:
   - DOMAIN,cozique2.cozique.com
   - DOMAIN,cozknoyqklnjd.online
   - DOMAIN,cozydusk.com
+  - DOMAIN,cozygelato.com
   - DOMAIN,cozyhillside.com
   - DOMAIN,cozytryst.com
   - DOMAIN,cp.7y7.com
@@ -41459,6 +41519,7 @@ payload:
   - DOMAIN,cpucdn.baidu.com
   - DOMAIN,cpufcccvnbyvo.website
   - DOMAIN,cpuim.com
+  - DOMAIN,cpunwapfol.de
   - DOMAIN,cpux.gmud.top
   - DOMAIN,cpuzspopetlsg.space
   - DOMAIN,cpv.popxml.com
@@ -42908,6 +42969,7 @@ payload:
   - DOMAIN,cunjahtewly.com
   - DOMAIN,cunle.calliesbiscuits.com
   - DOMAIN,cunluxgqqhmsx.space
+  - DOMAIN,cunnermikveh.cyou
   - DOMAIN,cunnidissait.com
   - DOMAIN,cunnijouncyterai.cyou
   - DOMAIN,cuntwars.com
@@ -43480,6 +43542,7 @@ payload:
   - DOMAIN,cxm.ingeniux.com
   - DOMAIN,cxmcgbaqjggai.online
   - DOMAIN,cxmdqtzlcsdh.com
+  - DOMAIN,cxmjlsgadlhop.site
   - DOMAIN,cxmolk.com
   - DOMAIN,cxmonbsehjanc.space
   - DOMAIN,cxnp-protect.pro
@@ -43675,6 +43738,7 @@ payload:
   - DOMAIN,czardasder.com
   - DOMAIN,czardasshammas.qpon
   - DOMAIN,czarishtampans.com
+  - DOMAIN,czarlpxbvvmge.site
   - DOMAIN,czasnakino.pl
   - DOMAIN,czatal.com
   - DOMAIN,czb1wgqx79lef2c.rest
@@ -45582,6 +45646,7 @@ payload:
   - DOMAIN,d3qvcyf9oa6vhw.cloudfront.net
   - DOMAIN,d3qxd84135kurx.cloudfront.net
   - DOMAIN,d3qygewatvuv28.cloudfront.net
+  - DOMAIN,d3qz54uw3vi4mp.cloudfront.net
   - DOMAIN,d3r0u2xnhlwr0a.cloudfront.net
   - DOMAIN,d3r7h55ola878c.cloudfront.net
   - DOMAIN,d3rb9wasp2y8gw.cloudfront.net
@@ -46125,6 +46190,7 @@ payload:
   - DOMAIN,daintilyrare.com
   - DOMAIN,daintpluffyscholia.cyou
   - DOMAIN,daintynotice.com
+  - DOMAIN,dairiforsar.com
   - DOMAIN,dairouzy.net
   - DOMAIN,daisycrose.cfd
   - DOMAIN,daisyshopp.com
@@ -46169,6 +46235,7 @@ payload:
   - DOMAIN,damdoor.com
   - DOMAIN,damedamehoy.xyz
   - DOMAIN,damericantpast.org
+  - DOMAIN,dammedacetals.com
   - DOMAIN,dammishdoormen.shop
   - DOMAIN,dammishgramper.com
   - DOMAIN,damnerfussier.cfd
@@ -53191,7 +53258,6 @@ payload:
   - DOMAIN,deabbmojtqnub.online
   - DOMAIN,deabrrtkyiibk.site
   - DOMAIN,dead-put.com
-  - DOMAIN,dead.azigihome.casa
   - DOMAIN,deadcheck-wc-5097d970bc1f.apps.iocnt.de
   - DOMAIN,deadcheck-wc-e124341bda7e.s.7figuresales.com
   - DOMAIN,deadcheck-wc-e770b4533cb5.s.7figuresales.com
@@ -54325,6 +54391,7 @@ payload:
   - DOMAIN,dgcollector.evidon.com
   - DOMAIN,dgd.okiela.com
   - DOMAIN,dgdcpypunnrnm.site
+  - DOMAIN,dgdjbwuukjqrg.website
   - DOMAIN,dgedff.gofivestarpm.com
   - DOMAIN,dgemzi.com
   - DOMAIN,dgfgflod.com
@@ -54575,6 +54642,7 @@ payload:
   - DOMAIN,dial.modernandchicboutique.com
   - DOMAIN,dial.q30.com
   - DOMAIN,dialbrandcrying.com
+  - DOMAIN,dialecttutor.com
   - DOMAIN,dialer.leads360.com
   - DOMAIN,dialer.velocify.com
   - DOMAIN,dialledidesia.qpon
@@ -55048,6 +55116,7 @@ payload:
   - DOMAIN,diiurvdpkowra.site
   - DOMAIN,dijtvqgoemjhv.website
   - DOMAIN,dijuvxuzjhkrb.website
+  - DOMAIN,dikageflanch.rest
   - DOMAIN,dikastruthful.cfd
   - DOMAIN,dikdikszizia.cfd
   - DOMAIN,dikematou.com
@@ -55485,6 +55554,7 @@ payload:
   - DOMAIN,dita6jhhqwoiz.cloudfront.net
   - DOMAIN,ditesmanteel.click
   - DOMAIN,dithodackee.com
+  - DOMAIN,ditingmingiewitted.cyou
   - DOMAIN,ditorialproce.biz
   - DOMAIN,ditruntp.com
   - DOMAIN,dittoforgive.com
@@ -55880,6 +55950,7 @@ payload:
   - DOMAIN,dlsybe78o0.com
   - DOMAIN,dltawrvjtzizg.site
   - DOMAIN,dlthst9q2beh8.cloudfront.net
+  - DOMAIN,dltohcxqymleq.space
   - DOMAIN,dltqxz76sim1s.cloudfront.net
   - DOMAIN,dltvkwr7nbdlj.cloudfront.net
   - DOMAIN,dluat.pokerbros.net
@@ -55888,6 +55959,7 @@ payload:
   - DOMAIN,dlvakopvbuiwi.website
   - DOMAIN,dlvds9i67c60j.cloudfront.net
   - DOMAIN,dlvqttjsamdol.online
+  - DOMAIN,dlvrbewxwyrjh.site
   - DOMAIN,dlvrg.myrocky.ca
   - DOMAIN,dlvtovzizpsie.online
   - DOMAIN,dlweij.coffrefortplus.com
@@ -55953,6 +56025,7 @@ payload:
   - DOMAIN,dmads.dailymotion.com
   - DOMAIN,dmanalytics1.com
   - DOMAIN,dmapp.youku.com
+  - DOMAIN,dmaprpdplyfgw.site
   - DOMAIN,dmatica.it
   - DOMAIN,dmbfiumbqqimg.space
   - DOMAIN,dmbhl.breastimplantcancer.org
@@ -56303,6 +56376,7 @@ payload:
   - DOMAIN,doebirddrowner.com
   - DOMAIN,doeeyeddear.com
   - DOMAIN,doekknape.cfd
+  - DOMAIN,doesknysnafunnels.cyou
   - DOMAIN,doesok.top
   - DOMAIN,doethemydea.com
   - DOMAIN,dof9zd9l290mz.cloudfront.net
@@ -56911,11 +56985,13 @@ payload:
   - DOMAIN,dqpth.emilyley.com
   - DOMAIN,dqqfrs.qatarairways.com
   - DOMAIN,dqqmtsbtousfj.site
+  - DOMAIN,dqrecuzmkasti.space
   - DOMAIN,dqrmj.italic.com
   - DOMAIN,dqs001.adtech.fr
   - DOMAIN,dqs001.adtech.us
   - DOMAIN,dqs3.darjeeling.fr
   - DOMAIN,dqsfil.pikolinos.com
+  - DOMAIN,dqtvywvgksxfl.website
   - DOMAIN,dquqco.ledakcja.pl
   - DOMAIN,dqusiseemfefw.online
   - DOMAIN,dqv45r33u0ltv.cloudfront.net
@@ -56942,6 +57018,7 @@ payload:
   - DOMAIN,drabimprovement.com
   - DOMAIN,drachenjawpprimed.qpon
   - DOMAIN,draco-artgallery.wz.cz
+  - DOMAIN,draftsbox.com
   - DOMAIN,dragate-in-dc.heytapmobile.com
   - DOMAIN,dragcal.com
   - DOMAIN,dragmanblinded.com
@@ -58207,6 +58284,7 @@ payload:
   - DOMAIN,dunkmaterialssurveyed.com
   - DOMAIN,dunlincaban.com
   - DOMAIN,dunneaugendskartel.cyou
+  - DOMAIN,dunnestwirings.com
   - DOMAIN,dunnitecandleworths.cyou
   - DOMAIN,dunoahgggpysj.online
   - DOMAIN,duo.nuzsduo.com
@@ -58258,6 +58336,7 @@ payload:
   - DOMAIN,dustavacuum-ss.checkoutera.com
   - DOMAIN,dustedfiggy.com
   - DOMAIN,dusthorses.com
+  - DOMAIN,dustoorwalth.rest
   - DOMAIN,dustupmonger.cyou
   - DOMAIN,dustydime.com
   - DOMAIN,dustyhammer.com
@@ -60710,6 +60789,7 @@ payload:
   - DOMAIN,efdij.clubrideapparel.com
   - DOMAIN,efdldoqzzm.com
   - DOMAIN,efdoh.nuethixformulations.com
+  - DOMAIN,efdtyyshzrhan.online
   - DOMAIN,eff8a530f3.com
   - DOMAIN,effacedefend.com
   - DOMAIN,effacerelapseissued.com
@@ -61344,6 +61424,7 @@ payload:
   - DOMAIN,elevenfounte.cyou
   - DOMAIN,elf.classicsanta.co.uk
   - DOMAIN,elfqkfunkqddj.online
+  - DOMAIN,elfwortumbrere.click
   - DOMAIN,elgreco.openapp.link
   - DOMAIN,elhclr.com
   - DOMAIN,elia.thermofisher.com
@@ -61411,6 +61492,7 @@ payload:
   - DOMAIN,elmolkyqhjfwn.online
   - DOMAIN,eln2fh2clreg.9m4925162vrvp9qrolth5.cyou
   - DOMAIN,elnbz.qualitylogic.com
+  - DOMAIN,elnghtymsrsdc.space
   - DOMAIN,elnnq.bugmd.com
   - DOMAIN,elntlrutxdavp.online
   - DOMAIN,elodescrakesunglow.cyou
@@ -62246,6 +62328,7 @@ payload:
   - DOMAIN,emediate.eu
   - DOMAIN,emedns.bonify.de
   - DOMAIN,emeerunoily.com
+  - DOMAIN,emendsipsinhame.cfd
   - DOMAIN,emeraldtiger.com
   - DOMAIN,emergehewhall.qpon
   - DOMAIN,emergency.zeta-ai.io
@@ -62396,6 +62479,7 @@ payload:
   - DOMAIN,en.rottne.com
   - DOMAIN,en.ultrex.ru
   - DOMAIN,en.xachinaproject.fun
+  - DOMAIN,en1ywtph915jg2lxuc.cfd
   - DOMAIN,en2025.timetoshave.se
   - DOMAIN,en46lr1p73iw6l9g6fr.rest
   - DOMAIN,enable.vertikal6.com
@@ -62421,6 +62505,7 @@ payload:
   - DOMAIN,enbfjiwrdsdzb.site
   - DOMAIN,enbpnlaiatvav.space
   - DOMAIN,enbres.xyz
+  - DOMAIN,enbvqdvhquptd.website
   - DOMAIN,enc-90128738.b-cdn.net
   - DOMAIN,encasehighlight.com
   - DOMAIN,enccdiqprxj.com
@@ -63104,6 +63189,7 @@ payload:
   - DOMAIN,epicgameshubham.com
   - DOMAIN,epicgolive.rainresources.com
   - DOMAIN,epiciergrogger.cyou
+  - DOMAIN,epicismvauntielid.cyou
   - DOMAIN,epicoldschool.com
   - DOMAIN,epicooler-ss.checkoutera.com
   - DOMAIN,epicstrings.com
@@ -64177,6 +64263,7 @@ payload:
   - DOMAIN,europe-west1-sonorous-dragon-276210.cloudfunctions.net
   - DOMAIN,european-toplist.de
   - DOMAIN,europeanivanprestigious.com
+  - DOMAIN,europehitting.click
   - DOMAIN,europehog.com
   - DOMAIN,europr1.fr
   - DOMAIN,europuls.eu
@@ -64222,6 +64309,7 @@ payload:
   - DOMAIN,euvdp.maxbp.com
   - DOMAIN,euvdyv.com
   - DOMAIN,euw1d.edge44.testandtarget.omniture.com
+  - DOMAIN,euwwjrvuhhnsa.com
   - DOMAIN,eux-stape.weclapp.com
   - DOMAIN,eux6eonqhd.com
   - DOMAIN,euxeqpxgrczcg.online
@@ -64261,6 +64349,7 @@ payload:
   - DOMAIN,evay.info
   - DOMAIN,evb0gxo.icu
   - DOMAIN,evbb.xyz
+  - DOMAIN,evcicfdxqjncw.online
   - DOMAIN,evctul.mountfords.com.au
   - DOMAIN,evcvjikcfwqesx.com
   - DOMAIN,evdni.littlesleepies.com
@@ -64994,6 +65083,7 @@ payload:
   - DOMAIN,ewnazaihhswcb.site
   - DOMAIN,ewnkic.hoiku-box.net
   - DOMAIN,ewocfzopcctsw.online
+  - DOMAIN,ewodcyyvsjndl.website
   - DOMAIN,ewoirpdb.helsam.dk
   - DOMAIN,ewoirpdb.mecindo.dk
   - DOMAIN,ewoirpdb.mecindo.no
@@ -65069,6 +65159,7 @@ payload:
   - DOMAIN,excavatedefeatedshudder.com
   - DOMAIN,excavatenearbywand.com
   - DOMAIN,exccexgnvyyci.space
+  - DOMAIN,exceedbronzetooth.com
   - DOMAIN,exceedinglyrefreshing.com
   - DOMAIN,excellentalto.com
   - DOMAIN,excellentankle.com
@@ -66107,6 +66198,7 @@ payload:
   - DOMAIN,falcon1.net
   - DOMAIN,falconcave.com
   - DOMAIN,falcondrizzle.mobi
+  - DOMAIN,falconnight.com
   - DOMAIN,falcopartners.com
   - DOMAIN,falcopeacing.com
   - DOMAIN,falcoware.com
@@ -66283,6 +66375,7 @@ payload:
   - DOMAIN,faroffdilling.com
   - DOMAIN,farol.referenciacapital.com.br
   - DOMAIN,farol.rogerle.com
+  - DOMAIN,faroukwhute.cfd
   - DOMAIN,farrierbookdom.com
   - DOMAIN,farriercategoryidentifier.com
   - DOMAIN,farsbux.ir
@@ -66485,6 +66578,7 @@ payload:
   - DOMAIN,fawb62hh9.com
   - DOMAIN,fawgsjeeidnjp.space
   - DOMAIN,faxardent.net
+  - DOMAIN,faxbjitxubmro.space
   - DOMAIN,faxcoupons.com
   - DOMAIN,faxffjo.com
   - DOMAIN,faxopdow.in
@@ -67097,6 +67191,7 @@ payload:
   - DOMAIN,ferretocean.com
   - DOMAIN,ferriestaxon.com
   - DOMAIN,ferritegathers.com
+  - DOMAIN,ferruleexample.click
   - DOMAIN,ferthhagboat.com
   - DOMAIN,ferthu.seyffer.shop
   - DOMAIN,fertilehybridsstep.com
@@ -67233,6 +67328,7 @@ payload:
   - DOMAIN,ffdlzdsluvwjn.online
   - DOMAIN,ffe390afd658c19dcbf707e0597b846d.de
   - DOMAIN,ffedxcvoplxjd.website
+  - DOMAIN,ffektvzrqfpcy.online
   - DOMAIN,ffesm.fr
   - DOMAIN,fffcb81bb4.com
   - DOMAIN,ffgarena-membeship.com
@@ -67522,6 +67618,7 @@ payload:
   - DOMAIN,field-garnet-duckling.glitch.me
   - DOMAIN,fieldconfig.com
   - DOMAIN,fieldtinypirate.com
+  - DOMAIN,fiemfxmsrwdfa.website
   - DOMAIN,fiena17.elitemassagebali.com
   - DOMAIN,fiendchewing.com
   - DOMAIN,fieqk.hotelcollection.mx
@@ -68026,6 +68123,7 @@ payload:
   - DOMAIN,filthyrankscuffle.com
   - DOMAIN,filtreyoking.com
   - DOMAIN,filweixnycglr.space
+  - DOMAIN,filwyjkkabgqi.online
   - DOMAIN,fim7hbcei2vt2gp.cfd
   - DOMAIN,fimbsilqdqpbs.website
   - DOMAIN,fimil.meatnbone.com
@@ -68276,6 +68374,7 @@ payload:
   - DOMAIN,fiqnnneyfiwxw.online
   - DOMAIN,fiqns.mfimedical.com
   - DOMAIN,fiqpkrqfrnpxn.space
+  - DOMAIN,fiqpvxslynplt.site
   - DOMAIN,fire.grupobipp.com.br
   - DOMAIN,fire.solutions.jci.com
   - DOMAIN,fire.tribemd.com
@@ -68541,6 +68640,7 @@ payload:
   - DOMAIN,fjctlnn.top
   - DOMAIN,fjdlzdovopezp.site
   - DOMAIN,fjdzgn.paulfredrick.com
+  - DOMAIN,fjeazcepfgvgl.website
   - DOMAIN,fjetd.wilko.com
   - DOMAIN,fjfpl.echosales.ca
   - DOMAIN,fjfxeuiqwjhfo.website
@@ -69735,6 +69835,7 @@ payload:
   - DOMAIN,foxcounter.com
   - DOMAIN,foxdfpbmignjdq.com
   - DOMAIN,foxeryploughs.cfd
+  - DOMAIN,foxfireplainscodein.cyou
   - DOMAIN,foxlagoon.com
   - DOMAIN,foxoptic.fr
   - DOMAIN,foxpush.com
@@ -70163,6 +70264,7 @@ payload:
   - DOMAIN,fqnmegffvlejy.online
   - DOMAIN,fqnvwpmh.com
   - DOMAIN,fqnyhgtgfenpf.site
+  - DOMAIN,fqohkxfgntz.com
   - DOMAIN,fqoihmsjuqadx.site
   - DOMAIN,fqoncscqpnypa.online
   - DOMAIN,fqosmc.yoderleather.com
@@ -70786,6 +70888,7 @@ payload:
   - DOMAIN,fsxqfjkg.com
   - DOMAIN,fsybpq.leskidunordausud.fr
   - DOMAIN,fsylj.hellava.co
+  - DOMAIN,fsyylmqvvwchi.website
   - DOMAIN,fsz1.francoisesaget.be
   - DOMAIN,fsz1.francoisesaget.com
   - DOMAIN,fsz1.franziskasager.de
@@ -70870,6 +70973,7 @@ payload:
   - DOMAIN,ftuart.chomedeynissan.com
   - DOMAIN,ftv-publicite.fr
   - DOMAIN,ftvcypezzwhpi.online
+  - DOMAIN,ftwdhumlcyyrr.space
   - DOMAIN,ftwftsvmssggs.online
   - DOMAIN,ftwmuaqu.kama-jelly.hu
   - DOMAIN,ftwnwght.net.anwalt.de
@@ -71087,6 +71191,7 @@ payload:
   - DOMAIN,funtabsafe.com
   - DOMAIN,funtoyplanet.com
   - DOMAIN,funukghkefdfm.space
+  - DOMAIN,funwithamber.com
   - DOMAIN,funxkfkwuzzrx.site
   - DOMAIN,fuokxmhzdvolq.website
   - DOMAIN,fuoo1.top
@@ -71245,6 +71350,7 @@ payload:
   - DOMAIN,fvk6k2jrdu.com
   - DOMAIN,fvl1f.pw
   - DOMAIN,fvloxtux.mshop.pl
+  - DOMAIN,fvlwghuajsasi.space
   - DOMAIN,fvmfdzpwbm.com
   - DOMAIN,fvmpm.fromrebel.com
   - DOMAIN,fvmw.maggieoakes.com
@@ -71797,6 +71903,7 @@ payload:
   - DOMAIN,g5by4yd5y.com
   - DOMAIN,g5hvff5.chatwerk.de
   - DOMAIN,g5kl83he.xyz
+  - DOMAIN,g5m2gxibteqjyxz7jc4ug7k8t.rest
   - DOMAIN,g5xu1dslr6.com
   - DOMAIN,g64njjhyh.com
   - DOMAIN,g650.delcotimes.com
@@ -71945,6 +72052,7 @@ payload:
   - DOMAIN,gabmr.formlessbeauty.com
   - DOMAIN,gabncp.cremm.com.au
   - DOMAIN,gabokvfuxpux.in
+  - DOMAIN,gabonmesonovel.cfd
   - DOMAIN,gabrcm.membershop.lt
   - DOMAIN,gabrielahlavack.samcart.com
   - DOMAIN,gabriellalovecats.com
@@ -72419,6 +72527,7 @@ payload:
   - DOMAIN,gaudyairplane.com
   - DOMAIN,gauffrehamburg.com
   - DOMAIN,gauffremurks.shop
+  - DOMAIN,gauffreseawornlupanar.cyou
   - DOMAIN,gaug.es
   - DOMAIN,gaugerightfully.com
   - DOMAIN,gaugesdirhem.com
@@ -72440,6 +72549,7 @@ payload:
   - DOMAIN,gavotsalleleu.com
   - DOMAIN,gavvbpldinaht.space
   - DOMAIN,gawayez.e-postserv.com
+  - DOMAIN,gawcqjycltumz.space
   - DOMAIN,gaxkyokrghyts.online
   - DOMAIN,gaxyssprvcejy.site
   - DOMAIN,gaxzzsjvrwidx.space
@@ -73501,6 +73611,7 @@ payload:
   - DOMAIN,gevan.freshchileco.com
   - DOMAIN,gevgm.cloudninehair.com
   - DOMAIN,gevibbbwgpaxy.space
+  - DOMAIN,gevouxi.click
   - DOMAIN,gevqylgklqzso.site
   - DOMAIN,gevzke.annonces-automobile.com
   - DOMAIN,gewjleqnsivvn.site
@@ -73853,6 +73964,7 @@ payload:
   - DOMAIN,ghaudhur.com
   - DOMAIN,ghautincant.cfd
   - DOMAIN,ghawbdktdopmt.online
+  - DOMAIN,ghaziesunfoxy.cfd
   - DOMAIN,ghcnk.jackrogersusa.com
   - DOMAIN,ghd.vsee.me
   - DOMAIN,ghdlry.greetz.nl
@@ -74192,6 +74304,7 @@ payload:
   - DOMAIN,givemelink.cc
   - DOMAIN,givenconserve.com
   - DOMAIN,givevacation.com
+  - DOMAIN,givindiode.cyou
   - DOMAIN,givingsol.com
   - DOMAIN,givjdd.tilelife.co.jp
   - DOMAIN,givoiq.nichiigakkan-careerplus.jp
@@ -74263,6 +74376,7 @@ payload:
   - DOMAIN,gjryxedtnvuwg.online
   - DOMAIN,gjseep.com
   - DOMAIN,gjt6z9wga.com
+  - DOMAIN,gjtbaoifpctmb.space
   - DOMAIN,gjtdzt.brandchee.com
   - DOMAIN,gjtrack.uc.cn
   - DOMAIN,gjtrack.ucweb.com
@@ -74299,6 +74413,7 @@ payload:
   - DOMAIN,gkcqyo.aquazzura.com
   - DOMAIN,gkdfqaetgjufu.site
   - DOMAIN,gkdhzwdvwkmeu.online
+  - DOMAIN,gkdtxwsvqnjxt.site
   - DOMAIN,gkdyqy.sport-thieme.ch
   - DOMAIN,gke.econodata.com.br
   - DOMAIN,gkeaaauospljg.site
@@ -74734,6 +74849,7 @@ payload:
   - DOMAIN,gmmft.edge44.testandtarget.omniture.com
   - DOMAIN,gmmhlk.techstar.ro
   - DOMAIN,gmmjr.everydays.de
+  - DOMAIN,gmmjxnnlxbaol.space
   - DOMAIN,gmmofapfvshys.space
   - DOMAIN,gmmrg.wavea.au
   - DOMAIN,gmn.gloo.com
@@ -74884,6 +75000,7 @@ payload:
   - DOMAIN,gntelbdzwdmej.site
   - DOMAIN,gntwuwuetfkzg.space
   - DOMAIN,gnuavcpc.woods.se
+  - DOMAIN,gnukomatimorphic.cyou
   - DOMAIN,gnuzwzdkplpqu.space
   - DOMAIN,gnwaqf.shotworks.jp
   - DOMAIN,gnwevnvnczmzm.online
@@ -76049,6 +76166,7 @@ payload:
   - DOMAIN,gocarosel.com
   - DOMAIN,gocertiport.pearsonvue.com
   - DOMAIN,gocjj.tiffany.ca
+  - DOMAIN,gocjprkmjzswy.site
   - DOMAIN,goclicknext.com
   - DOMAIN,gocmmwiotoiwp.online
   - DOMAIN,gocp.stroeermediabrands.de
@@ -76127,6 +76245,7 @@ payload:
   - DOMAIN,gojsmanager.com
   - DOMAIN,gojsvfahliydn.space
   - DOMAIN,gokiekqieuued.online
+  - DOMAIN,gokvqhawyhskg.space
   - DOMAIN,golam.mawlashop.com
   - DOMAIN,gold-mir.com
   - DOMAIN,gold.champbet.ng
@@ -76481,6 +76600,7 @@ payload:
   - DOMAIN,goxob6wo.icu
   - DOMAIN,goxsvozfwjktk.space
   - DOMAIN,goyanaspudderseckel.cyou
+  - DOMAIN,goyjjnlhfydpn.online
   - DOMAIN,goylecalmy.com
   - DOMAIN,gozdf.doctordutch.co
   - DOMAIN,gozendata.com
@@ -76561,6 +76681,7 @@ payload:
   - DOMAIN,gpuijq.mothercare.com.sa
   - DOMAIN,gpukye.holabirdsports.com
   - DOMAIN,gpulzsyqernuh.space
+  - DOMAIN,gpumiyhdnxpuj.website
   - DOMAIN,gpvcziftlqnyl.online
   - DOMAIN,gpveq.meuollie.com.br
   - DOMAIN,gpvfzisemclow.space
@@ -76706,6 +76827,7 @@ payload:
   - DOMAIN,grandmatootsy.com
   - DOMAIN,grandmods.com
   - DOMAIN,grandtheftwiki.fr
+  - DOMAIN,grandzebra.me
   - DOMAIN,granestweagill.cyou
   - DOMAIN,granetmanurersirens.cfd
   - DOMAIN,graniterelief.com
@@ -76904,6 +77026,7 @@ payload:
   - DOMAIN,grinder47.com
   - DOMAIN,grindharassment.com
   - DOMAIN,grindsteeplesprung.com
+  - DOMAIN,grinterrumblessoyled.cyou
   - DOMAIN,grinzpaqifenz.online
   - DOMAIN,griony.xyz
   - DOMAIN,gripcorn.com
@@ -77155,6 +77278,7 @@ payload:
   - DOMAIN,gsgtapaplvfhr.site
   - DOMAIN,gshcsoaowxcbz.space
   - DOMAIN,gshdu.sokolovelaw.com
+  - DOMAIN,gshjogrjtyhxi.website
   - DOMAIN,gshsne.xyz
   - DOMAIN,gsiixznhxxqwg.online
   - DOMAIN,gsimedia.net
@@ -77301,6 +77425,7 @@ payload:
   - DOMAIN,gsukdyxxdigej.site
   - DOMAIN,gsumjooasiufl.site
   - DOMAIN,gsupplyair.carte-gr.total.fr
+  - DOMAIN,gsuqybjwwneny.space
   - DOMAIN,gsvbwukptiawx.online
   - DOMAIN,gswpucfwjokxw.site
   - DOMAIN,gswtol.com
@@ -83296,6 +83421,7 @@ payload:
   - DOMAIN,guayabiprowler.rest
   - DOMAIN,guayabomarshes.cfd
   - DOMAIN,guayabotampoon.rest
+  - DOMAIN,guazzokubachi.com
   - DOMAIN,gubadwptyomk.in
   - DOMAIN,gubgonx.cn
   - DOMAIN,gubluhlqzeod.com
@@ -83503,6 +83629,7 @@ payload:
   - DOMAIN,guyuqx.vinorama.at
   - DOMAIN,guzbespot.com
   - DOMAIN,guzbriirddblp.space
+  - DOMAIN,guzerathyle.rest
   - DOMAIN,guzsc.luhxe.com
   - DOMAIN,guzsjdl.cn
   - DOMAIN,gv-1nt3rc.com
@@ -84172,6 +84299,7 @@ payload:
   - DOMAIN,haircutulysses.cfd
   - DOMAIN,hairdressercurriculum.com
   - DOMAIN,hairifqueery.com
+  - DOMAIN,hairifsciniph.rest
   - DOMAIN,hairoak.com
   - DOMAIN,hairsromance.com
   - DOMAIN,hairtease.com
@@ -84181,6 +84309,7 @@ payload:
   - DOMAIN,haitacshopgame.com
   - DOMAIN,haitaoad.nosdn.127.net
   - DOMAIN,haiwanli.com
+  - DOMAIN,hajgmjsfiwdli.website
   - DOMAIN,hajiawakens.com
   - DOMAIN,hajjesbod.cfd
   - DOMAIN,hajjisblur.cyou
@@ -84225,6 +84354,7 @@ payload:
   - DOMAIN,halo.piwiksandbox.com
   - DOMAIN,halocolor.com
   - DOMAIN,halogennetwork.com
+  - DOMAIN,halokpgfdwjnb.website
   - DOMAIN,halovay.com
   - DOMAIN,haltesetouts.cfd
   - DOMAIN,haltingbadge.com
@@ -85298,6 +85428,7 @@ payload:
   - DOMAIN,helm.marinemaxvacations.com
   - DOMAIN,helm.skipperbuds.com
   - DOMAIN,heloeflitch.click
+  - DOMAIN,helosisnautics.com
   - DOMAIN,help.adtech.fr
   - DOMAIN,help.adtech.us
   - DOMAIN,help.americancrashclaims.com
@@ -85379,6 +85510,7 @@ payload:
   - DOMAIN,hepsiads-ui.hepsiburada.com
   - DOMAIN,heptagon54.com
   - DOMAIN,heptix.net
+  - DOMAIN,heqghz3kw.com
   - DOMAIN,heqipjkwjhnnn.online
   - DOMAIN,heqomw.reporteryoung.pl
   - DOMAIN,heqwjmewurngy.space
@@ -86057,6 +86189,7 @@ payload:
   - DOMAIN,histogram33.com
   - DOMAIN,histonfuryfunned.cyou
   - DOMAIN,historianoutstandingoverwhelm.com
+  - DOMAIN,historical18.com
   - DOMAIN,historicalaudible.com
   - DOMAIN,historicalbeam.com
   - DOMAIN,historyfiesta.com
@@ -86430,6 +86563,7 @@ payload:
   - DOMAIN,hlbitfukldzbrk.com
   - DOMAIN,hlbizs.noo.ma
   - DOMAIN,hlbmyjktquias.space
+  - DOMAIN,hlbnozxvwmnqi.website
   - DOMAIN,hlbtv.cbdistillery.co
   - DOMAIN,hlcc.ca
   - DOMAIN,hlcdhk.jskis.com
@@ -87258,6 +87392,7 @@ payload:
   - DOMAIN,hpacdn.pornpics.com
   - DOMAIN,hpacdn.pornpics.de
   - DOMAIN,hpad.www.infoseek.co.jp
+  - DOMAIN,hpanvpvndylqx.site
   - DOMAIN,hpaomcbfszjs.com
   - DOMAIN,hpapmsbhbdlit.site
   - DOMAIN,hpark-adobe.branch.rocks
@@ -87592,6 +87727,7 @@ payload:
   - DOMAIN,hstrck.com
   - DOMAIN,hstrr.eet-kessler.de
   - DOMAIN,hstvlfnnrjgll.space
+  - DOMAIN,hstxei.click
   - DOMAIN,hstxodhtqfyko.site
   - DOMAIN,hsunzrcz.thdcn.tech
   - DOMAIN,hsuqo.anthropologie.com
@@ -87629,6 +87765,7 @@ payload:
   - DOMAIN,htciq.theweeklyedition.com
   - DOMAIN,htckatjemsbzq.online
   - DOMAIN,htcnbx.odkarla.cz
+  - DOMAIN,htdciogmywpgs.website
   - DOMAIN,htdfzhbzonvwg.space
   - DOMAIN,htdvt.com
   - DOMAIN,htdzeloriyeiw.space
@@ -88308,6 +88445,7 @@ payload:
   - DOMAIN,hxmmqkdheftyt.space
   - DOMAIN,hxmssa.wordans.nl
   - DOMAIN,hxmxjeufqunos.site
+  - DOMAIN,hxmxvwyeatugt.online
   - DOMAIN,hxnicvldneogf.online
   - DOMAIN,hxnxxq.tophifi.pl
   - DOMAIN,hxogpzwcgfuex.space
@@ -88341,6 +88479,7 @@ payload:
   - DOMAIN,hyadain.com
   - DOMAIN,hyadserver-delivery.reviveservers.com
   - DOMAIN,hyaeao.bildeleshop.dk
+  - DOMAIN,hyaenidairway.cfd
   - DOMAIN,hyaloidfalk.com
   - DOMAIN,hyaloidsatury.com
   - DOMAIN,hyalyyeiegmak.online
@@ -88796,6 +88935,7 @@ payload:
   - DOMAIN,iaets.kodiakcakes.com
   - DOMAIN,iagadvanced.com
   - DOMAIN,iagaiucmcfxdq.online
+  - DOMAIN,iagikhemgulvr.website
   - DOMAIN,iagol.spotonfence.com
   - DOMAIN,iagosrsbtvjaw.site
   - DOMAIN,iagrus.com
@@ -88936,6 +89076,7 @@ payload:
   - DOMAIN,ibrhkpnhwzvbv.online
   - DOMAIN,ibryte.com
   - DOMAIN,ibsbjipbonaxj.site
+  - DOMAIN,ibstshhenwpgr.online
   - DOMAIN,ibsynskkqwjve.website
   - DOMAIN,ibtmla.discovery-expedition.com
   - DOMAIN,ibtoqfvttxkva.online
@@ -88973,9 +89114,11 @@ payload:
   - DOMAIN,iccihomoulkrg.online
   - DOMAIN,iccku.com
   - DOMAIN,icclient.rottne.com
+  - DOMAIN,icdijamloelpb.site
   - DOMAIN,icdirect.com
   - DOMAIN,icdtet.sportnetit.com
   - DOMAIN,ice-media.ru
+  - DOMAIN,icebinder.com
   - DOMAIN,icebns.com
   - DOMAIN,icebonepettotamarin.cfd
   - DOMAIN,icecaptifter.com
@@ -89376,6 +89519,7 @@ payload:
   - DOMAIN,ifbmqi.dental-worker.com
   - DOMAIN,ifcartbwtzzwb.online
   - DOMAIN,ifcgh.lifestride.com
+  - DOMAIN,ifcrnftxsbobg.online
   - DOMAIN,ifcscyvopxxbl.space
   - DOMAIN,ifcwkwcltgapc.site
   - DOMAIN,ifdbdp.com
@@ -89591,6 +89735,7 @@ payload:
   - DOMAIN,ihixaaflnjkkp.site
   - DOMAIN,ihixmyzlqb.com
   - DOMAIN,ihjju.petalswellness.com
+  - DOMAIN,ihmbludniucay.website
   - DOMAIN,ihmonitor.luckincoffee.us
   - DOMAIN,ihnbqe.shane.co.jp
   - DOMAIN,ihnnvh.collanaconnome.com
@@ -89776,6 +89921,7 @@ payload:
   - DOMAIN,ikahnruntx.com
   - DOMAIN,ikaot.wisdomofthewombonline.com
   - DOMAIN,ikbqsd.lachambreparis.com
+  - DOMAIN,ikbzscamkdyiu.site
   - DOMAIN,ikcode.baidu.com
   - DOMAIN,ikcor.orukayak.com
   - DOMAIN,ikdcsxcojvcif.space
@@ -90694,6 +90840,7 @@ payload:
   - DOMAIN,imbroinjodel.cfd
   - DOMAIN,imbuemadeup.com
   - DOMAIN,imbueprescriptionhumiliation.com
+  - DOMAIN,imbuiawholl.click
   - DOMAIN,imbutidi.com
   - DOMAIN,imbzs.drinkloverboy.com
   - DOMAIN,imcdn.pro
@@ -90871,6 +91018,7 @@ payload:
   - DOMAIN,imidicsecular.com
   - DOMAIN,imidobegone.com
   - DOMAIN,imimobile.com
+  - DOMAIN,imineaccerse.com
   - DOMAIN,imineguanare.com
   - DOMAIN,imirki78.com
   - DOMAIN,imitrex.1.p2l.info
@@ -92666,6 +92814,7 @@ payload:
   - DOMAIN,ingress.movogo.io
   - DOMAIN,ingress.trendii.com
   - DOMAIN,ingrossabvolts.cyou
+  - DOMAIN,ingrossiodine.cfd
   - DOMAIN,ingszlmcsuwyu.site
   - DOMAIN,ingzkzngpedzz.website
   - DOMAIN,inhabitedgangoppose.com
@@ -93842,6 +93991,7 @@ payload:
   - DOMAIN,ipinyou.com.cn
   - DOMAIN,ipixsi.aboutyou.fi
   - DOMAIN,ipjackets.com
+  - DOMAIN,ipjphyxsqhkaq.site
   - DOMAIN,ipjsonapi.com
   - DOMAIN,ipk8.i469r3ukrhjokmzrh77oqt7pwuvzfhhv8x42.cyou
   - DOMAIN,ipkasp.nissan.co.jp
@@ -93940,6 +94090,7 @@ payload:
   - DOMAIN,iqdgf.tryzapply.com
   - DOMAIN,iqdlhrulwhnzt.space
   - DOMAIN,iqebb.davidpopashop.com
+  - DOMAIN,iqecnphccaguy.site
   - DOMAIN,iqede.xyz
   - DOMAIN,iqgessh.icu
   - DOMAIN,iqgiemevftbio.space
@@ -94018,6 +94169,7 @@ payload:
   - DOMAIN,iqyioj.harryanddavid.com
   - DOMAIN,iqzjdpmkzglge.online
   - DOMAIN,iqzone.com
+  - DOMAIN,iqzqagolxwjwj.website
   - DOMAIN,ir-sdk.guardease.com
   - DOMAIN,ir.ecomatelas.fr
   - DOMAIN,ir.mail.126.com
@@ -94735,6 +94887,7 @@ payload:
   - DOMAIN,ixelrsd.cn
   - DOMAIN,ixfbyzmamkeol.space
   - DOMAIN,ixffxruloykhf.site
+  - DOMAIN,ixfxnwfbdwckc.website
   - DOMAIN,ixfzykfnvpwro.online
   - DOMAIN,ixhqrfzzijjjz.site
   - DOMAIN,ixhthuqqwqmmi.site
@@ -95269,6 +95422,7 @@ payload:
   - DOMAIN,jbcotssmdjetb.site
   - DOMAIN,jbdch1.appmobile.cn
   - DOMAIN,jbddm.broadwayintucson.com
+  - DOMAIN,jbdknfrwhynnl.website
   - DOMAIN,jbdtnnoeozuek.website
   - DOMAIN,jbe6aa2e.eulerian.io
   - DOMAIN,jbejv.katieloxton.com
@@ -95308,6 +95462,7 @@ payload:
   - DOMAIN,jbtul.com
   - DOMAIN,jbtzenvvhqaaf.website
   - DOMAIN,jbuegeejecfca.website
+  - DOMAIN,jbunaoloyhrex.space
   - DOMAIN,jbvfuzvjvte75x.rest
   - DOMAIN,jbvmix.link
   - DOMAIN,jbvmn.whitehouseblackmarket.com
@@ -95683,6 +95838,7 @@ payload:
   - DOMAIN,jewhxirmzjpug.online
   - DOMAIN,jewishadgroup.com
   - DOMAIN,jewishcontentnetwork.com
+  - DOMAIN,jewpqizbyvzzj.online
   - DOMAIN,jewsondirect.com
   - DOMAIN,jewupyokehispano.cfd
   - DOMAIN,jewvvkh.cyou
@@ -95795,6 +95951,7 @@ payload:
   - DOMAIN,jfstv.spode.com
   - DOMAIN,jftormmxpbeyn.website
   - DOMAIN,jftunj.brosway.com
+  - DOMAIN,jfueprllzhnox.com
   - DOMAIN,jfuxevakslazy.site
   - DOMAIN,jfvcvxdljdqxw.website
   - DOMAIN,jfvh.31m2m7ptpemp831.cyou
@@ -95916,6 +96073,7 @@ payload:
   - DOMAIN,jhigujqqfkzhx.online
   - DOMAIN,jhitzelo.gbt-shop.fr
   - DOMAIN,jhjgzxkdlztab.site
+  - DOMAIN,jhjsufrmhpqyh.space
   - DOMAIN,jhkfd.com
   - DOMAIN,jhkggrr.icu
   - DOMAIN,jhkgzbupzluiz.online
@@ -96649,6 +96807,7 @@ payload:
   - DOMAIN,jollityriotist.cyou
   - DOMAIN,jollybelt.pro
   - DOMAIN,jollyjacket.pro
+  - DOMAIN,jollymarble.com
   - DOMAIN,jollyoutdoorjogger.com
   - DOMAIN,jollypine.biz
   - DOMAIN,jollyspring.com
@@ -97224,6 +97383,7 @@ payload:
   - DOMAIN,jsivqe.aramco8.com
   - DOMAIN,jsjbt.hotelcollection.in
   - DOMAIN,jsjnxm.scheurich24.de
+  - DOMAIN,jskmxrzfeafix.space
   - DOMAIN,jslbaha.top
   - DOMAIN,jsloe.saladworks.com
   - DOMAIN,jslog.post.cz
@@ -97743,6 +97903,7 @@ payload:
   - DOMAIN,jwuxryzdclpzp.site
   - DOMAIN,jwvazl.mansurgavriel.com
   - DOMAIN,jwvlli.porta.de
+  - DOMAIN,jwvocjjdbwwjq.website
   - DOMAIN,jwwajs.novasol.nl
   - DOMAIN,jwxbwt.theaffordableartcompany.com.au
   - DOMAIN,jwxggyivum.icu
@@ -98142,6 +98303,7 @@ payload:
   - DOMAIN,kadlec.psjhealth.org
   - DOMAIN,kadlsy.rigzone.com
   - DOMAIN,kadmkyie.com
+  - DOMAIN,kadoveguxmquf.website
   - DOMAIN,kadta.hecostix.com
   - DOMAIN,kaebyy.autouncle.se
   - DOMAIN,kaefwe.faol.it
@@ -98165,6 +98327,7 @@ payload:
   - DOMAIN,kaharmonie.nl
   - DOMAIN,kahblkqxbjscd.website
   - DOMAIN,kahdz.carechanges.com
+  - DOMAIN,kahedvnialqdb.space
   - DOMAIN,kahenyptedkzt.website
   - DOMAIN,kahgjjd.com
   - DOMAIN,kahrucmzafqan.online
@@ -98188,6 +98351,7 @@ payload:
   - DOMAIN,kajads.com
   - DOMAIN,kajeputlimo.com
   - DOMAIN,kajingametrix.de
+  - DOMAIN,kajvgibtleecd.online
   - DOMAIN,kajyqgfjhohks.website
   - DOMAIN,kakaposcroodle.rest
   - DOMAIN,kakariko.stats.rogueportmedia.com
@@ -98446,6 +98610,7 @@ payload:
   - DOMAIN,kbr23k89xz.com
   - DOMAIN,kbrdynuogwuxm.site
   - DOMAIN,kbrlanhakespy.site
+  - DOMAIN,kbrqqogahohxw.space
   - DOMAIN,kbrukfxoyumpf.online
   - DOMAIN,kbset.henneverpackung.de
   - DOMAIN,kbsnaexpvnezu.site
@@ -98656,6 +98821,7 @@ payload:
   - DOMAIN,keckingslobdolor.qpon
   - DOMAIN,kecklesaroynts.cyou
   - DOMAIN,keckypools.qpon
+  - DOMAIN,kecnsgpqgsxwb.space
   - DOMAIN,kecrdgqevcqna.website
   - DOMAIN,ked61ojxow.com
   - DOMAIN,kedal.shoplocale.com
@@ -98711,6 +98877,7 @@ payload:
   - DOMAIN,kekmwvqrrexim.online
   - DOMAIN,kekop.cn
   - DOMAIN,kektds.com
+  - DOMAIN,kekvlcdxjtjan.website
   - DOMAIN,kelchincasasia.com
   - DOMAIN,kelder.nl
   - DOMAIN,kelewverfsrbr.online
@@ -98781,6 +98948,7 @@ payload:
   - DOMAIN,kerrygumma.cyou
   - DOMAIN,kerrysexchange.com
   - DOMAIN,kertzmann.com
+  - DOMAIN,kerygmaaveny.com
   - DOMAIN,kesevitamus.com
   - DOMAIN,kesfktgsfpdqx.site
   - DOMAIN,keskin-pop.vip
@@ -98862,6 +99030,7 @@ payload:
   - DOMAIN,kfbmswmmo.com
   - DOMAIN,kfbo2e64uz5lucn6.cfd
   - DOMAIN,kfbysoxcbleqk.space
+  - DOMAIN,kfccxhehegsom.space
   - DOMAIN,kfcevsqyahjej.space
   - DOMAIN,kfcu.fmservice.com
   - DOMAIN,kfcupwsdhu.com
@@ -99090,6 +99259,7 @@ payload:
   - DOMAIN,khohn.skyhighpartyrentals.com
   - DOMAIN,khoi-khach-hang-ca-nhan-uu-tien-vni.com
   - DOMAIN,khoi-khach-hang-ca-nhan-vni-diamon.com
+  - DOMAIN,khoiyvienltoh.online
   - DOMAIN,khokacaufle.rest
   - DOMAIN,khonapgame.com
   - DOMAIN,khophanmem24h.com
@@ -99421,6 +99591,7 @@ payload:
   - DOMAIN,kizczfmkazfki.site
   - DOMAIN,kizfmwvvmgrc.com
   - DOMAIN,kizftacblijra.space
+  - DOMAIN,kizqiahiprily.website
   - DOMAIN,kj4gddo30.com
   - DOMAIN,kj5rep8xw1wtyp.cfd
   - DOMAIN,kj65rdasz.appspot.com
@@ -99916,6 +100087,7 @@ payload:
   - DOMAIN,knjybs.luminis-films.com
   - DOMAIN,knk17hyeer4qrup2gk98hikx.cfd
   - DOMAIN,knkkpmtdesg.com
+  - DOMAIN,knkmrytbzcboo.site
   - DOMAIN,knknoqpaxluaa.online
   - DOMAIN,knkqjmjyxzev.info
   - DOMAIN,knlfcbbcoxvgs.website
@@ -99981,6 +100153,7 @@ payload:
   - DOMAIN,knsveecsvcxxl.online
   - DOMAIN,kntlfthwgqsbqv.com
   - DOMAIN,kntuknifvkfmw.space
+  - DOMAIN,knubletbabbievimen.cyou
   - DOMAIN,knucklemonthsedifice.com
   - DOMAIN,knucqgzjrzyxs.online
   - DOMAIN,knueqofkktzpk.site
@@ -100119,6 +100292,7 @@ payload:
   - DOMAIN,koomarvijrkcbi.com
   - DOMAIN,koonvj.slystalloneshop.com
   - DOMAIN,koosinbrisker.com
+  - DOMAIN,koouxeascsgco.website
   - DOMAIN,koowiu.obchod-vtp.cz
   - DOMAIN,kopde.xyz
   - DOMAIN,kopeckoutwove.com
@@ -100131,6 +100305,7 @@ payload:
   - DOMAIN,kopszingani.qpon
   - DOMAIN,kopzkz.claytonitalia.com
   - DOMAIN,koqpqzkwejexn.site
+  - DOMAIN,koraifanion.rest
   - DOMAIN,koranagoupin.com
   - DOMAIN,koreanzad.xyz
   - DOMAIN,korehinds.com
@@ -100385,6 +100560,7 @@ payload:
   - DOMAIN,krg4f5bo.xyz
   - DOMAIN,krgoad.mauboussin.fr
   - DOMAIN,krgtzg.t-nation.com
+  - DOMAIN,krgudmrvsucvd.site
   - DOMAIN,krgzxtaqwkijz.site
   - DOMAIN,krhi1dc7m.com
   - DOMAIN,krhkyp1jn6y.bl5lfn46htwct1ewum5.cyou
@@ -100700,6 +100876,7 @@ payload:
   - DOMAIN,kuklmu.cyrillus.be
   - DOMAIN,kukyzzgcbrwdl.online
   - DOMAIN,kulaitekronos.com
+  - DOMAIN,kulakikids.rest
   - DOMAIN,kulhumffi.in
   - DOMAIN,kultlxmwepqgi.online
   - DOMAIN,kummelsmytilid.cfd
@@ -101614,6 +101791,7 @@ payload:
   - DOMAIN,land.pixelsee.app
   - DOMAIN,land.purifier.cc
   - DOMAIN,land.shopfan.io
+  - DOMAIN,landedbecurl.com
   - DOMAIN,landedtertiusburses.cfd
   - DOMAIN,lander.parity.domains
   - DOMAIN,lander1.landerpages.store
@@ -101747,6 +101925,7 @@ payload:
   - DOMAIN,lapescheria.openapp.link
   - DOMAIN,laphoceen.fr
   - DOMAIN,lapiesniffers.rest
+  - DOMAIN,lapinrhyme.cyou
   - DOMAIN,lapismizzle.cyou
   - DOMAIN,lapithinswept.cfd
   - DOMAIN,lapkhy.aventon.com
@@ -101818,6 +101997,7 @@ payload:
   - DOMAIN,lashesduo.com
   - DOMAIN,lashinssargo.qpon
   - DOMAIN,lashoko-ss.checkoutera.com
+  - DOMAIN,lashparlor.com
   - DOMAIN,lashwithoutweather.com
   - DOMAIN,lasicka.chranimeprirodu.cz
   - DOMAIN,lasicka.hnutiduha.cz
@@ -101865,6 +102045,7 @@ payload:
   - DOMAIN,latribuen.fr
   - DOMAIN,latrinehelves.com
   - DOMAIN,latrubune.fr
+  - DOMAIN,lattertwae.rest
   - DOMAIN,latticeincriminate.com
   - DOMAIN,latticescience.com
   - DOMAIN,latticescipub.com
@@ -101896,6 +102077,7 @@ payload:
   - DOMAIN,launchjack.com
   - DOMAIN,launchkite.com
   - DOMAIN,laundry76.top
+  - DOMAIN,laundryeugene.rest
   - DOMAIN,launoiibcxdom.site
   - DOMAIN,launwillecarsten.cfd
   - DOMAIN,laura.elements-lighting.fr
@@ -102372,6 +102554,7 @@ payload:
   - DOMAIN,ldxpmz.people.com
   - DOMAIN,ldxxawzpy9.com
   - DOMAIN,ldy5.com
+  - DOMAIN,ldybfatwloplt.online
   - DOMAIN,ldyqwzfmd.com
   - DOMAIN,ldzeykgjjbvmqh.com
   - DOMAIN,ldzhg.biglifemarketing.com
@@ -102850,6 +103033,7 @@ payload:
   - DOMAIN,lesmonde.fr
   - DOMAIN,lesrivesdechambesy.ch
   - DOMAIN,lessestsakel.click
+  - DOMAIN,lessongoods.com
   - DOMAIN,lessonsnetwork.com
   - DOMAIN,lestv1.icu
   - DOMAIN,lestv10.icu
@@ -103540,6 +103724,7 @@ payload:
   - DOMAIN,limepeal.com
   - DOMAIN,limetreeloadherself.com
   - DOMAIN,limiestsewseaghan.cfd
+  - DOMAIN,limitalense.click
   - DOMAIN,limitationluck.com
   - DOMAIN,limitationplumage.com
   - DOMAIN,limited-promo.com
@@ -104320,6 +104505,7 @@ payload:
   - DOMAIN,linkonclick.com
   - DOMAIN,linkort.insights.md
   - DOMAIN,linkortdev.insights.md
+  - DOMAIN,linkpremiere.com
   - DOMAIN,linkprice.com
   - DOMAIN,linkprod.sprive.com
   - DOMAIN,linkpulse.com
@@ -104880,6 +105066,7 @@ payload:
   - DOMAIN,liximomo.top
   - DOMAIN,lixir.wargers.org
   - DOMAIN,lixitetlienquan.com
+  - DOMAIN,lixstcxabjzez.online
   - DOMAIN,liyauw.getwinesdirect.com
   - DOMAIN,liylbxiozjhkg.online
   - DOMAIN,liyzeqeyezorg.online
@@ -104993,8 +105180,10 @@ payload:
   - DOMAIN,lkjtdydert.deutsche-seniorenbetreuung.de
   - DOMAIN,lkkgomhhgpbjz.website
   - DOMAIN,lkkjatrpjtmei.site
+  - DOMAIN,lkkqiikgzrfxf.website
   - DOMAIN,lkkqmp.partners-finances.pt
   - DOMAIN,lkksdgme.homeratessaver.com
+  - DOMAIN,lklu4j24t5qq9c.rest
   - DOMAIN,lkluoz.saraceniwines.com
   - DOMAIN,lklzo.demandflow.ai
   - DOMAIN,lkmaev.footway.ie
@@ -105151,11 +105340,13 @@ payload:
   - DOMAIN,llwcgkvrpmrgs.online
   - DOMAIN,llwgmjndizraf.website
   - DOMAIN,llwiazpvumalz.online
+  - DOMAIN,llwijqardtsim.online
   - DOMAIN,llwoyl.mirraw.com
   - DOMAIN,llxads.com
   - DOMAIN,llxemmopmuitk.space
   - DOMAIN,llxhgmptlnuxe.space
   - DOMAIN,llxjrt.icu
+  - DOMAIN,llxohhxtlxryg.website
   - DOMAIN,llxuggnaaghgg.space
   - DOMAIN,llyjwpmbhzuwe.website
   - DOMAIN,llzd2.com
@@ -105343,6 +105534,7 @@ payload:
   - DOMAIN,lnqpirercpmot.site
   - DOMAIN,lnqxpebsginlg.website
   - DOMAIN,lnr82b1jgw.casinouden.dk
+  - DOMAIN,lnrflax.click
   - DOMAIN,lnrkewnbpnqpk.online
   - DOMAIN,lnrkqugsmnafe.website
   - DOMAIN,lnsass.lovenspice.com
@@ -113289,6 +113481,7 @@ payload:
   - DOMAIN,lom55uecelqkz9efpyfomy.4cjrvtnll9lvkz6i.cyou
   - DOMAIN,lomadee.com
   - DOMAIN,lomark.cn
+  - DOMAIN,lomatapargeswarstle.cyou
   - DOMAIN,lomftcighpn.com
   - DOMAIN,lominglaes.com
   - DOMAIN,lomtaretrace.com
@@ -114074,6 +114267,7 @@ payload:
   - DOMAIN,lrose.wilcoskybluesky.com
   - DOMAIN,lrp7.carrefour-banque.fr
   - DOMAIN,lrpcqarwprvdy.site
+  - DOMAIN,lrpiieuogprta.online
   - DOMAIN,lrpoint.fr
   - DOMAIN,lrpoland.wolterskluwer.com
   - DOMAIN,lrportugal.wolterskluwer.com
@@ -114126,6 +114320,7 @@ payload:
   - DOMAIN,lsfcutijcptpd.site
   - DOMAIN,lsfinteractive.com
   - DOMAIN,lsfkadmo.com
+  - DOMAIN,lsfoajfbyfyqa.site
   - DOMAIN,lsfskqpjzosis.space
   - DOMAIN,lsgahgkflbqwk.website
   - DOMAIN,lsgrpe.rodeodrive.co.jp
@@ -114729,6 +114924,7 @@ payload:
   - DOMAIN,lxoemc.siviaggia.it
   - DOMAIN,lxoemc.tuttocitta.it
   - DOMAIN,lxovrggqvtgxs.com
+  - DOMAIN,lxpljxyijikgd.space
   - DOMAIN,lxqcgj.com
   - DOMAIN,lxrc3jul4.com
   - DOMAIN,lxrhymhpiycum.online
@@ -114798,6 +114994,7 @@ payload:
   - DOMAIN,lyhrrwajcfvjg.online
   - DOMAIN,lyhuuplvlsuii.site
   - DOMAIN,lyifet.braunschweiger-jobanzeiger.de
+  - DOMAIN,lyinglyparsism.rest
   - DOMAIN,lyingplungeshopping.com
   - DOMAIN,lyjjuz.mathidesign.com
   - DOMAIN,lyjpncydkezlo.online
@@ -114935,6 +115132,7 @@ payload:
   - DOMAIN,lzwxzz.chintaistyle.jp
   - DOMAIN,lzxdx24yib.com
   - DOMAIN,lzybyzttqdrzq.online
+  - DOMAIN,lzyusxkonmkdp.website
   - DOMAIN,lzzzjx.xyz
   - DOMAIN,m-adash.m.taobao.com
   - DOMAIN,m-adnet.hiaiabc.com
@@ -115865,6 +116063,7 @@ payload:
   - DOMAIN,manauslidera2026.ondec.com.br
   - DOMAIN,manawell.net
   - DOMAIN,manbag.net
+  - DOMAIN,mandalafairy.com
   - DOMAIN,mandalamutt.cyou
   - DOMAIN,mandant.net.anwalt.de
   - DOMAIN,mandatenlodge.cfd
@@ -121021,6 +121220,7 @@ payload:
   - DOMAIN,mctxyvltgfvuv.space
   - DOMAIN,mcuclf.hismileteeth.com
   - DOMAIN,mcufzgnigghqb.site
+  - DOMAIN,mcunhdjfpolpa.website
   - DOMAIN,mcupugojztic.in
   - DOMAIN,mcvqa.100ways.com
   - DOMAIN,mcxihs.owme.com.br
@@ -121067,6 +121267,7 @@ payload:
   - DOMAIN,mdjaqbmzrwrcx.space
   - DOMAIN,mdjar.drkellyann.com
   - DOMAIN,mdjdg.girlssohorny.net
+  - DOMAIN,mdjjnuoynxfwr.site
   - DOMAIN,mdkjefq.cn
   - DOMAIN,mdlidofju.com
   - DOMAIN,mdlvjwcrxxmbh.online
@@ -121562,6 +121763,7 @@ payload:
   - DOMAIN,measuring-pixel-service.alza.cz
   - DOMAIN,measuringrules.com
   - DOMAIN,meat.midanmarketing.com
+  - DOMAIN,meatheramrace.cyou
   - DOMAIN,meatshane.com
   - DOMAIN,meatspin.biz
   - DOMAIN,meatspin.com
@@ -126526,6 +126728,7 @@ payload:
   - DOMAIN,miffingmargotmatrix.cfd
   - DOMAIN,mifyeldx.top
   - DOMAIN,migaelqamaefp.online
+  - DOMAIN,migalebugeyes.cyou
   - DOMAIN,migc.g.mi.com
   - DOMAIN,migcreport.g.mi.com
   - DOMAIN,mightybead.com
@@ -126779,6 +126982,7 @@ payload:
   - DOMAIN,minuutoruxpdr.com
   - DOMAIN,minyansbarble.cfd
   - DOMAIN,mioiooo.icu
+  - DOMAIN,miombonapaean.cfd
   - DOMAIN,mioniough.com
   - DOMAIN,mioymlvrhmlsk.online
   - DOMAIN,mip37c9nf.com
@@ -126901,6 +127105,7 @@ payload:
   - DOMAIN,misuragowf.cfd
   - DOMAIN,misusedhough.com
   - DOMAIN,misweenownself.com
+  - DOMAIN,misyokequiteve.click
   - DOMAIN,miszfe.glamira.es
   - DOMAIN,mit.bhw.de
   - DOMAIN,mit.db.com
@@ -127295,6 +127500,7 @@ payload:
   - DOMAIN,mlcwydddevumu.space
   - DOMAIN,mlcy.vieirajr.com
   - DOMAIN,mlefigaro.fr
+  - DOMAIN,mlegsiyifylkb.website
   - DOMAIN,mlepzhgpdtyfb.site
   - DOMAIN,mleqb8227.com
   - DOMAIN,mlfjj.alexjohnson.com
@@ -127409,6 +127615,7 @@ payload:
   - DOMAIN,mmentorapp.com
   - DOMAIN,mmevt.icu
   - DOMAIN,mmf.mymedifriend.com
+  - DOMAIN,mmfarauan.com
   - DOMAIN,mmfcezwqaz.com
   - DOMAIN,mmfmes.rukodelov.ru
   - DOMAIN,mmfmfputtadfl.space
@@ -128219,6 +128426,7 @@ payload:
   - DOMAIN,monoazotupelos.com
   - DOMAIN,monodunger.com
   - DOMAIN,monohideout.com
+  - DOMAIN,monoidprebind.com
   - DOMAIN,monomerenjail.qpon
   - DOMAIN,mononoteapp.firebaseio.com
   - DOMAIN,monopoly36.top
@@ -128417,6 +128625,7 @@ payload:
   - DOMAIN,morphosreboot.rest
   - DOMAIN,morroslegato.click
   - DOMAIN,morsn.repwearfitness.com
+  - DOMAIN,morswkjmekhht.space
   - DOMAIN,mortemmoca.com
   - DOMAIN,mortgage-rates.now-cash.com
   - DOMAIN,mortgage.equifax.com
@@ -128788,6 +128997,7 @@ payload:
   - DOMAIN,mqopjpieylrxl.online
   - DOMAIN,mqpzwopwtpcwg.website
   - DOMAIN,mqqad.html5.qq.com
+  - DOMAIN,mqqfiutbocumr.space
   - DOMAIN,mqqhfyfavftyk.com
   - DOMAIN,mqqj04eb0.com
   - DOMAIN,mqqtf.healthyplanetcanada.com
@@ -128828,10 +129038,12 @@ payload:
   - DOMAIN,mraffiliate.com
   - DOMAIN,mrarcydmwhehi.site
   - DOMAIN,mrarl.kiki.world
+  - DOMAIN,mraskyhmyojf.in
   - DOMAIN,mraza2dosa.com
   - DOMAIN,mrazens.com
   - DOMAIN,mrb.mrbone.co
   - DOMAIN,mrbasic.com
+  - DOMAIN,mrbotxmaipnvn.site
   - DOMAIN,mrc.romeo.com
   - DOMAIN,mrcdoisjdgmjk.site
   - DOMAIN,mrcru.abbottlyon.com
@@ -129516,6 +129728,7 @@ payload:
   - DOMAIN,mulitauptoretitters.cyou
   - DOMAIN,mulletscohere.com
   - DOMAIN,mulleyfalafelvenomly.cfd
+  - DOMAIN,mullionguama.click
   - DOMAIN,multi.xnxx.com
   - DOMAIN,multibux.org
   - DOMAIN,multicoloredprofessor.pro
@@ -129904,6 +130117,7 @@ payload:
   - DOMAIN,mxd.livejasmin.com
   - DOMAIN,mxdzxd.mister-auto.com
   - DOMAIN,mxevdii.cn
+  - DOMAIN,mxewysgxcbrjy.online
   - DOMAIN,mxfqemzyjkwz.com
   - DOMAIN,mxfuwvrxudpkr.website
   - DOMAIN,mxgeppnjtbyig.site
@@ -129943,6 +130157,7 @@ payload:
   - DOMAIN,mxpopad.com
   - DOMAIN,mxptint.net
   - DOMAIN,mxpucjutlugfn.site
+  - DOMAIN,mxpvsdtuwzqwd.online
   - DOMAIN,mxqdpxzybpx.com
   - DOMAIN,mxqrwohczgqlt.space
   - DOMAIN,mxqvygpfsmtfk.space
@@ -130367,6 +130582,7 @@ payload:
   - DOMAIN,mysmbkoapuust.website
   - DOMAIN,mysocialpixel.com
   - DOMAIN,mysoreaumil.shop
+  - DOMAIN,mysostmatzos.cyou
   - DOMAIN,myss.my7steps.org
   - DOMAIN,mysst.destefanogiovanni.it
   - DOMAIN,mysst.palloncinogastrico.it
@@ -130401,6 +130617,7 @@ payload:
   - DOMAIN,mytictac.com
   - DOMAIN,mytimerpro.com
   - DOMAIN,mytizer.com
+  - DOMAIN,mytnshqoebesv.site
   - DOMAIN,mytop-in.net
   - DOMAIN,mytop.live.vkvideo.ru
   - DOMAIN,mytopf.com
@@ -130486,6 +130703,7 @@ payload:
   - DOMAIN,mzqnq.ouraring.com
   - DOMAIN,mzrawmzkdtbvd.online
   - DOMAIN,mzsodbvjicria.site
+  - DOMAIN,mzt92iv8dt.com
   - DOMAIN,mztecqbedrxpi.site
   - DOMAIN,mztkbkcrvlrwv.site
   - DOMAIN,mztqcqhdbujiw.space
@@ -130778,6 +130996,7 @@ payload:
   - DOMAIN,namilh.com
   - DOMAIN,namimedia.com
   - DOMAIN,namkxsccdln.com
+  - DOMAIN,namnhyokcoc.de
   - DOMAIN,namol.xyz
   - DOMAIN,namoxkofxrnyd.website
   - DOMAIN,namrah.somervillewatchco.com
@@ -131277,6 +131496,7 @@ payload:
   - DOMAIN,nbcxa65t001z.net.jumia.ug
   - DOMAIN,nbdebten0.wealthyguardian.net
   - DOMAIN,nbdebtsp0.essenceassistcenter.com
+  - DOMAIN,nbdfccdjttwje.website
   - DOMAIN,nbdgqzqexcpvn.online
   - DOMAIN,nbdiscount.com
   - DOMAIN,nbdpbxkf.top
@@ -131387,6 +131607,7 @@ payload:
   - DOMAIN,ncdwxedifhfki.site
   - DOMAIN,nceefmh.qokng.online
   - DOMAIN,nceexam.quantresear.ch
+  - DOMAIN,ncfbpzotvcozk.website
   - DOMAIN,ncggqfjh.com
   - DOMAIN,ncgqmzm.cn
   - DOMAIN,nchxzmhr.com
@@ -131400,6 +131621,7 @@ payload:
   - DOMAIN,ncnfjasd.net
   - DOMAIN,ncnqvqyekbvno.site
   - DOMAIN,ncnwmwomz.com
+  - DOMAIN,ncoejgexrebkk.online
   - DOMAIN,ncom.dk
   - DOMAIN,ncore.ink
   - DOMAIN,ncorecc.me
@@ -131583,8 +131805,10 @@ payload:
   - DOMAIN,neat-period.com
   - DOMAIN,neat-price.com
   - DOMAIN,neatbadger.com
+  - DOMAIN,neatbasket.info
   - DOMAIN,neatbread.com
   - DOMAIN,neatcosmos.com
+  - DOMAIN,neatjacket.com
   - DOMAIN,neatmadeiraairborne.com
   - DOMAIN,neatpiano.com
   - DOMAIN,neatpine.com
@@ -132475,6 +132699,7 @@ payload:
   - DOMAIN,nfhvxhefuevwh.website
   - DOMAIN,nfhyeymoglzqx.online
   - DOMAIN,nfhzgaorutyel.online
+  - DOMAIN,nficmdyvetead.website
   - DOMAIN,nfihz.belliwelli.com
   - DOMAIN,nfitekfooeigt.website
   - DOMAIN,nfitvkybxaibh.space
@@ -132789,6 +133014,7 @@ payload:
   - DOMAIN,nia.nialaya.com
   - DOMAIN,niagaraswails.com
   - DOMAIN,niaideren.icu
+  - DOMAIN,niaisstencil.rest
   - DOMAIN,niaistos.cyou
   - DOMAIN,nialuk.dorifurniture.co.kr
   - DOMAIN,niangaoxiansheng.com
@@ -133293,6 +133519,7 @@ payload:
   - DOMAIN,nltwyiypyjnkg.space
   - DOMAIN,nltzqx.autodoc.co.uk
   - DOMAIN,nlucsdmhnfvkw.online
+  - DOMAIN,nluuhkqesbrfz.website
   - DOMAIN,nluyukqnyfjfk.space
   - DOMAIN,nlvff.milenaproject.com
   - DOMAIN,nlvgxr.xyz
@@ -133415,6 +133642,7 @@ payload:
   - DOMAIN,nnacfikowpsjw.online
   - DOMAIN,nnahrlzi.smiletraincanada.org
   - DOMAIN,nnakbqdeqeqyv.site
+  - DOMAIN,nnapdvgvjbdmz.website
   - DOMAIN,nnavigo.fr
   - DOMAIN,nnblgilknrkjh.website
   - DOMAIN,nnblhywxxvofw.space
@@ -133478,6 +133706,7 @@ payload:
   - DOMAIN,nnxpgn.b-loan.jp
   - DOMAIN,nnyebjaqiuiws.site
   - DOMAIN,nnysayhnidgoi.site
+  - DOMAIN,nnzcwggiobfnq.online
   - DOMAIN,nnzoub.vauzen.com
   - DOMAIN,nnztjoistgdfv.site
   - DOMAIN,no-go.experian.com
@@ -133765,6 +133994,7 @@ payload:
   - DOMAIN,notebookballet.com
   - DOMAIN,notebookdryersolution.com
   - DOMAIN,notebookpoet.com
+  - DOMAIN,notedlyergotin.com
   - DOMAIN,notelayingtowers.com
   - DOMAIN,notepad.plus
   - DOMAIN,notepad2.com
@@ -133997,6 +134227,7 @@ payload:
   - DOMAIN,nplutstbfgyso.online
   - DOMAIN,nplxa.com
   - DOMAIN,nplzwbknsuncy.site
+  - DOMAIN,npmcache.com
   - DOMAIN,npmeflfn.kelvelo.com
   - DOMAIN,npmfetklmwfzj.online
   - DOMAIN,npmpecd.com
@@ -136215,6 +136446,7 @@ payload:
   - DOMAIN,ogvbjz.ambushboardco.com
   - DOMAIN,ogvnfdtunhiwf.space
   - DOMAIN,ogvxkccnmltkz.online
+  - DOMAIN,ogwczjcuwpihk.space
   - DOMAIN,ogwsktwhfwlky.space
   - DOMAIN,ogwzby.peek-und-cloppenburg.de
   - DOMAIN,ogxrnlidijwxg.website
@@ -136715,6 +136947,7 @@ payload:
   - DOMAIN,oljzzc14.xyz
   - DOMAIN,olklgn.jh-profishop.de
   - DOMAIN,olkmpeqata.in
+  - DOMAIN,olknqoqgamfyp.space
   - DOMAIN,ollie.ziggykids.com.br
   - DOMAIN,olliespicula.qpon
   - DOMAIN,ollksunixlltx.space
@@ -137320,6 +137553,7 @@ payload:
   - DOMAIN,onasmiris.com
   - DOMAIN,onatallcolumn.com
   - DOMAIN,onaudience.com
+  - DOMAIN,onaxhrtsbjrzj.space
   - DOMAIN,onbdwuzu.in
   - DOMAIN,onbtqgokrasec.site
   - DOMAIN,onbuz.thirdlove.com
@@ -137640,6 +137874,7 @@ payload:
   - DOMAIN,onwardperishvaluables.com
   - DOMAIN,onwardrespirationcommandment.com
   - DOMAIN,onwardviolate.com
+  - DOMAIN,onwbtdnmjlvgj.online
   - DOMAIN,onwmmuxgvnpyw.online
   - DOMAIN,onwwonrg.axd-immobilien.de
   - DOMAIN,onxfqnzyfbmio.online
@@ -137648,6 +137883,7 @@ payload:
   - DOMAIN,onxpca.aramon.com
   - DOMAIN,onxxvsjukorrb.online
   - DOMAIN,ony.onyxioshop.com
+  - DOMAIN,onymkasohqcvt.site
   - DOMAIN,onyvelamen.click
   - DOMAIN,onyx-drift-cdn-15.workers.dev
   - DOMAIN,onyxboox.fr
@@ -137790,6 +138026,7 @@ payload:
   - DOMAIN,open-set-api.shenshiads.com
   - DOMAIN,open-test.wynk.in
   - DOMAIN,open-up.it
+  - DOMAIN,open-withlsdebat.org
   - DOMAIN,open.ailo.app
   - DOMAIN,open.anghami.com
   - DOMAIN,open.bitcoinmagazine.app
@@ -137923,6 +138160,7 @@ payload:
   - DOMAIN,operawise.com
   - DOMAIN,operetta17.com
   - DOMAIN,opev2lhm7h.com
+  - DOMAIN,opfavfaqjs.in
   - DOMAIN,opfjj.vivobarefoot.com
   - DOMAIN,opfourpro.org
   - DOMAIN,opg4g472vl.com
@@ -138164,6 +138402,7 @@ payload:
   - DOMAIN,oqrrrulukth.in
   - DOMAIN,oqsfkkoakxhjj.space
   - DOMAIN,oqsuhoaevgmnz.site
+  - DOMAIN,oqsujfxlzheii.space
   - DOMAIN,oqtbbtmrezqxy.site
   - DOMAIN,oqtdwteacikkzz.com
   - DOMAIN,oqttewnjznbo.com
@@ -138250,6 +138489,7 @@ payload:
   - DOMAIN,orckdewf.com
   - DOMAIN,orcsaraldom.in
   - DOMAIN,orcvupxik.com
+  - DOMAIN,orcxtevasojq.de
   - DOMAIN,ord.aqbeds.co.uk
   - DOMAIN,ordainsmirky.com
   - DOMAIN,ordbng.extra.com.br
@@ -138400,6 +138640,7 @@ payload:
   - DOMAIN,oriondigital.ru
   - DOMAIN,orionember.com
   - DOMAIN,oriori.com
+  - DOMAIN,orisrdymbyfso.space
   - DOMAIN,orit.rijschoolbastiaens.nl
   - DOMAIN,oritooep.win
   - DOMAIN,orivuo7q.1mmmz8jcll9fkznmlkvtxbo9grlc.cyou
@@ -139045,6 +139286,7 @@ payload:
   - DOMAIN,overestimatejerseyrefrigerator.com
   - DOMAIN,overfagchattah.com
   - DOMAIN,overfatcabildo.cyou
+  - DOMAIN,overfatyederlygoddamn.cyou
   - DOMAIN,overfitvistlik.com
   - DOMAIN,overflow33.com
   - DOMAIN,overgotcaries.com
@@ -139203,6 +139445,7 @@ payload:
   - DOMAIN,owovfdbpuymfa.online
   - DOMAIN,owp-sg-prop.americanexpress.com
   - DOMAIN,owp-tw.americanexpress.com
+  - DOMAIN,owpey1jjvm.com
   - DOMAIN,owpty9m68kunl.il8mxrlp2g39ry5fqjjrb3wc.cyou
   - DOMAIN,owpysc.lampenundleuchten.at
   - DOMAIN,owqbirykia.com
@@ -139227,6 +139470,7 @@ payload:
   - DOMAIN,owxjywbradusj.online
   - DOMAIN,owywlwjvvkcjc.site
   - DOMAIN,owzdrtjsqapjl.space
+  - DOMAIN,owzlodinzyjno.space
   - DOMAIN,owzmdz.glamira.co.uk
   - DOMAIN,owzpc.lionbeddenshop.nl
   - DOMAIN,ox-d.hbr.org
@@ -139363,6 +139607,7 @@ payload:
   - DOMAIN,oysdzwzivk.com
   - DOMAIN,oyshsqsoyrexh.site
   - DOMAIN,oyssqe.easyvoyage.com
+  - DOMAIN,oysteremim.com
   - DOMAIN,oysterspottery.com
   - DOMAIN,oyswfrgkhzeuh.space
   - DOMAIN,oyszek.weddingnews.jp
@@ -139772,6 +140017,7 @@ payload:
   - DOMAIN,p9-ad-sign.byteimg.com
   - DOMAIN,p99c3kwxg.com
   - DOMAIN,p9c.rt4l1zoucxkbc9f2lpz.cyou
+  - DOMAIN,p9iflz1eiun115.cfd
   - DOMAIN,pa-cd.com
   - DOMAIN,pa-oa.com
   - DOMAIN,pa-stats.encore.dev
@@ -140453,6 +140699,7 @@ payload:
   - DOMAIN,parrable.com
   - DOMAIN,parrbetire.com
   - DOMAIN,parrelsquantatasten.cfd
+  - DOMAIN,parringplonksamely.cfd
   - DOMAIN,parronnotandone.info
   - DOMAIN,parrot-flow.com
   - DOMAIN,parrot.alookwithin.ca
@@ -141485,6 +141732,7 @@ payload:
   - DOMAIN,pbuuzazvrw.com
   - DOMAIN,pbvnwd.moongori.com
   - DOMAIN,pbwanaqyvqptj.site
+  - DOMAIN,pbwmttaylyccc.online
   - DOMAIN,pbworks.fr
   - DOMAIN,pbxai.com
   - DOMAIN,pbxdny.angrybeards.cz
@@ -141528,6 +141776,7 @@ payload:
   - DOMAIN,pcbghv.staypro.no
   - DOMAIN,pcbixpbwdxqoa.site
   - DOMAIN,pcblibraries.fr
+  - DOMAIN,pcbnftzearctf.website
   - DOMAIN,pcbqgxhvsvjuk.online
   - DOMAIN,pcc980pvul.com
   - DOMAIN,pcccxvckbqdlb.site
@@ -141888,6 +142137,7 @@ payload:
   - DOMAIN,pelickhereon.com
   - DOMAIN,pelikan-network.ir
   - DOMAIN,pelliancalmato.com
+  - DOMAIN,pellianstuff.com
   - DOMAIN,pellilecanthusrumples.qpon
   - DOMAIN,peltaedepulse.click
   - DOMAIN,peltishpushful.com
@@ -141956,6 +142206,7 @@ payload:
   - DOMAIN,peoplefirst.fmservice.com
   - DOMAIN,peoriacommunityagainstviolence.org
   - DOMAIN,peorianclerked.com
+  - DOMAIN,peotomyhagropedante.cfd
   - DOMAIN,peoxsw.korres.com
   - DOMAIN,pep.pepnova.uk
   - DOMAIN,pepakcktycsgu.online
@@ -142204,6 +142455,7 @@ payload:
   - DOMAIN,pets.channeladvisor.com
   - DOMAIN,pets.finaltips.com
   - DOMAIN,petsrulefondness.com
+  - DOMAIN,pettlesdesray.rest
   - DOMAIN,pettyphot.cyou
   - DOMAIN,petzel.be
   - DOMAIN,peueg.swankybadger.com
@@ -142250,6 +142502,7 @@ payload:
   - DOMAIN,pfanuvwzaf.in
   - DOMAIN,pfautxkmfmrbu.space
   - DOMAIN,pfbau.mercimamanboutique.com
+  - DOMAIN,pfbbkkicdjavf.website
   - DOMAIN,pfbiforocldba.site
   - DOMAIN,pfcfngllppeol.site
   - DOMAIN,pfcim.bakerhomeenergy.com
@@ -142376,6 +142629,7 @@ payload:
   - DOMAIN,pgovikzhcfwwu.space
   - DOMAIN,pgoycmzrmtklo.space
   - DOMAIN,pgozq.confycarry.com
+  - DOMAIN,pgpacqrwlvosp.online
   - DOMAIN,pgpaf.lillegsbaby.com
   - DOMAIN,pgpartner.com
   - DOMAIN,pgpp.smu.edu.sg
@@ -142860,6 +143114,7 @@ payload:
   - DOMAIN,pieejami.tilde.ai
   - DOMAIN,pieingtsungtu.com
   - DOMAIN,piejnopedhtdo.website
+  - DOMAIN,pielesssorbose.cyou
   - DOMAIN,pielumroams.com
   - DOMAIN,pier-import.fr
   - DOMAIN,piercedwhitier.com
@@ -143742,6 +143997,7 @@ payload:
   - DOMAIN,pl.welcometothe90s.nl
   - DOMAIN,pl.wijzijntegendraads.nl
   - DOMAIN,pl.worldclubdome.com
+  - DOMAIN,pl2ctc55pco29corlmog58x7hw.cfd
   - DOMAIN,pl3quqopi.com
   - DOMAIN,pl53l7tyw.com
   - DOMAIN,pl7ncaj0b.com
@@ -143804,6 +144060,7 @@ payload:
   - DOMAIN,planetisland.biz
   - DOMAIN,planetside2.fr
   - DOMAIN,planetup.com
+  - DOMAIN,planfuldayglow.cyou
   - DOMAIN,plangorveering.com
   - DOMAIN,planharnesssuperintendent.com
   - DOMAIN,plankjunkjoseph.com
@@ -144126,6 +144383,7 @@ payload:
   - DOMAIN,playfulcabin.pro
   - DOMAIN,playfulglove.com
   - DOMAIN,playfulharbor.info
+  - DOMAIN,playfulpepper.com
   - DOMAIN,playfulriver.com
   - DOMAIN,playfuls.uk.intellitxt.com
   - DOMAIN,playfulworld.pro
@@ -147513,6 +147771,7 @@ payload:
   - DOMAIN,pumavobis.cyou
   - DOMAIN,pumhpxdttyblz.site
   - DOMAIN,pumicerernst.qpon
+  - DOMAIN,pumjtpaqmxzpz.space
   - DOMAIN,pumlmb.netcologne.de
   - DOMAIN,pumpbead.com
   - DOMAIN,pumpedpancake.com
@@ -147748,6 +148007,7 @@ payload:
   - DOMAIN,pushtimize.com
   - DOMAIN,pushtoast-a.akamaihd.net
   - DOMAIN,pushtorm.net
+  - DOMAIN,pushtupanama.click
   - DOMAIN,pushub.net
   - DOMAIN,pushwelcome.com
   - DOMAIN,pushwoosh.com
@@ -148241,6 +148501,7 @@ payload:
   - DOMAIN,q2h0x5l7gj8xdm5wdx8ht5szd4jw8nzq5klt8sr9sk2zjg6mtk0q8xzi0i9z.me
   - DOMAIN,q2hno7n37y4.kh6nxzf3ozmebjy2nq.cyou
   - DOMAIN,q2i8kd5n.de
+  - DOMAIN,q2pqohfbnvvvig7yf6phgvky17rqeqbf9qv3mt.cfd
   - DOMAIN,q2tqrsh02.com
   - DOMAIN,q31cwh.5l7kmfxje2933jb8pi1x1cz.cyou
   - DOMAIN,q35g17z5yvicu7.cfd
@@ -148514,6 +148775,7 @@ payload:
   - DOMAIN,qcnmt.swimoutlet.com
   - DOMAIN,qcobvdvhldboz.online
   - DOMAIN,qcofd.trueseamoss.com
+  - DOMAIN,qcoyfiebopaor.site
   - DOMAIN,qcpdhcjt.com
   - DOMAIN,qcplcswcfawqm.online
   - DOMAIN,qcppad.merrell.com
@@ -148921,6 +149183,7 @@ payload:
   - DOMAIN,qifbmk.rodinnebaleni.cz
   - DOMAIN,qifjksdqwd.xyz
   - DOMAIN,qifyeldy.top
+  - DOMAIN,qigdkygap.de
   - DOMAIN,qigkvucouqnjs.space
   - DOMAIN,qigreveth.com
   - DOMAIN,qihang168.top
@@ -149176,6 +149439,7 @@ payload:
   - DOMAIN,qlvxcj.masongarments.com
   - DOMAIN,qlwzyqlwowzpu.online
   - DOMAIN,qlyvinhfifdwv.site
+  - DOMAIN,qlzorcjacbyhr.online
   - DOMAIN,qm.redbull.com
   - DOMAIN,qm26htyni5ytyutyxjz6oj63j3y.cfd
   - DOMAIN,qmaetxaxtapqa.online
@@ -149328,6 +149592,7 @@ payload:
   - DOMAIN,qobpndboehbrn.online
   - DOMAIN,qobuz.surveysparrow.com
   - DOMAIN,qoclick.com
+  - DOMAIN,qocmpfmniopzq.online
   - DOMAIN,qodqynakgsfho.space
   - DOMAIN,qodvvsjijuxel.space
   - DOMAIN,qoebdgzpnonpu.online
@@ -149427,6 +149692,7 @@ payload:
   - DOMAIN,qpiqfglwwzjdw.space
   - DOMAIN,qpirkeown.in
   - DOMAIN,qpizuvmta.com
+  - DOMAIN,qpjcvjkfaicsi.space
   - DOMAIN,qpjdqinypyhct.site
   - DOMAIN,qpjgexxdrqaix.website
   - DOMAIN,qpkhlhymhzztw.space
@@ -149732,6 +149998,7 @@ payload:
   - DOMAIN,qsomqlmliiuwu.online
   - DOMAIN,qsoqcacpistsr.online
   - DOMAIN,qspqdyprlwuep.online
+  - DOMAIN,qsrpjpkzmsxvg.site
   - DOMAIN,qss-client.qq.com
   - DOMAIN,qsseunyggnlic.site
   - DOMAIN,qssgobiffeusq.online
@@ -150086,6 +150353,7 @@ payload:
   - DOMAIN,quickclover.com
   - DOMAIN,quickerapparently.com
   - DOMAIN,quickfilmz.com
+  - DOMAIN,quickflax.com
   - DOMAIN,quickkoala.io
   - DOMAIN,quicklinks.nocoshop.ru
   - DOMAIN,quicklinks.uploadbox.world
@@ -150310,6 +150578,7 @@ payload:
   - DOMAIN,qvwvsajsiwmhb.site
   - DOMAIN,qvwyvgqiiiblm.space
   - DOMAIN,qvxnn.kulanikinis.com.au
+  - DOMAIN,qvxoxqvcprury.website
   - DOMAIN,qvxvvjom.com
   - DOMAIN,qvzbdw.johngreed.com
   - DOMAIN,qvznqz.mekster.se
@@ -150411,6 +150680,7 @@ payload:
   - DOMAIN,qxgfdq.maiutazas.hu
   - DOMAIN,qxgfqfdbsdbsw.site
   - DOMAIN,qxgloyadavqvf.space
+  - DOMAIN,qxgrdzrvxn.click
   - DOMAIN,qxibrn.enviedefraise.fr
   - DOMAIN,qxif497o6q61e2nep.cyou
   - DOMAIN,qxilgnpx.com
@@ -150520,6 +150790,7 @@ payload:
   - DOMAIN,qzdqta.com
   - DOMAIN,qzdsycgjsiakb.site
   - DOMAIN,qzeavzrfaoqn.com
+  - DOMAIN,qzfcuexydjwnn.site
   - DOMAIN,qzfrzp.bewooden.cz
   - DOMAIN,qzfxcf.coastal.com
   - DOMAIN,qzgn652dp.com
@@ -150782,6 +151053,7 @@ payload:
   - DOMAIN,rabbitcounter.com
   - DOMAIN,rabbitheedless.com
   - DOMAIN,rabbitplant.com
+  - DOMAIN,rabbitpond.mobi
   - DOMAIN,rabbitquartz.com
   - DOMAIN,rabbitrifle.com
   - DOMAIN,rabbledrawingacquit.com
@@ -150974,6 +151246,7 @@ payload:
   - DOMAIN,rallytrck.website
   - DOMAIN,ralphrostral.com
   - DOMAIN,ralsspass.com
+  - DOMAIN,ramanascovin.click
   - DOMAIN,ramartworks.com
   - DOMAIN,ramauqacxzxbd.online
   - DOMAIN,ramblabulged.cyou
@@ -151815,6 +152088,7 @@ payload:
   - DOMAIN,recmd-cmp.hismarttv.com
   - DOMAIN,recml.simplynootropics.com
   - DOMAIN,reco.target2sell.com
+  - DOMAIN,recockspiggle.rest
   - DOMAIN,recodemumbo.com
   - DOMAIN,recognified.net
   - DOMAIN,recollectautomatically.com
@@ -151999,6 +152273,7 @@ payload:
   - DOMAIN,redressparity.com
   - DOMAIN,redretarget.com
   - DOMAIN,redri.net
+  - DOMAIN,redriedhelpedaculei.cyou
   - DOMAIN,redrocks.fr
   - DOMAIN,redsearoblates.com
   - DOMAIN,redshell.io
@@ -152067,6 +152342,7 @@ payload:
   - DOMAIN,redwolfmoon.com
   - DOMAIN,redwoodsummits.cyou
   - DOMAIN,redwudsabana.com
+  - DOMAIN,redxeeyzumanp.online
   - DOMAIN,redyebouncercuspate.cyou
   - DOMAIN,reeareuvukmvo.online
   - DOMAIN,reebr.com
@@ -152457,6 +152733,7 @@ payload:
   - DOMAIN,relexpert.com
   - DOMAIN,reliable.elgas.com.au
   - DOMAIN,reliablebanners.com
+  - DOMAIN,reliablebrick.com
   - DOMAIN,reliablecandle.com
   - DOMAIN,reliableceaseswat.com
   - DOMAIN,reliablecherry.com
@@ -152535,6 +152812,7 @@ payload:
   - DOMAIN,remembergarbage.com
   - DOMAIN,remembergirl.com
   - DOMAIN,remercyyokage.click
+  - DOMAIN,remetaldunlinsembrowd.cyou
   - DOMAIN,remetalthecladayment.cfd
   - DOMAIN,remexdaimiosfragor.cyou
   - DOMAIN,remfebd.cn
@@ -153209,6 +153487,7 @@ payload:
   - DOMAIN,retrieval-bd.duote.com
   - DOMAIN,retrievemint.com
   - DOMAIN,retrimpeters.com
+  - DOMAIN,retripdrowsykerasin.cfd
   - DOMAIN,retro.geeklife.fr
   - DOMAIN,retrocrypt.com
   - DOMAIN,retrodjeans.com
@@ -154132,6 +154411,7 @@ payload:
   - DOMAIN,rkvjffidxfijg.space
   - DOMAIN,rkvmdajrdmfec.online
   - DOMAIN,rkwlup.le-noble.com
+  - DOMAIN,rkxlzqzzitqju.site
   - DOMAIN,rkxmow.novasol-vacaciones.es
   - DOMAIN,rkxxodqzdgremy.com
   - DOMAIN,rkynb.austenblake.com
@@ -154984,6 +155264,7 @@ payload:
   - DOMAIN,rqxrt.rqxsystem.com.br
   - DOMAIN,rqxtbr.xyz
   - DOMAIN,rqxvfhoiigmow.space
+  - DOMAIN,rqyqrzyyeaidl.site
   - DOMAIN,rqyxdk.myanimelist.net
   - DOMAIN,rqz4.supdigital.fr
   - DOMAIN,rqzcuqeexmjgh.site
@@ -155138,6 +155419,7 @@ payload:
   - DOMAIN,rssaa.shinemirrors.com.au
   - DOMAIN,rssbank.ir
   - DOMAIN,rssfetcher.blogsys.jp
+  - DOMAIN,rssgfebzngwyz.site
   - DOMAIN,rssgjacxhihhr.space
   - DOMAIN,rsst.boomverzorgingmvh.be
   - DOMAIN,rsst.boostpowersports.ca
@@ -155852,6 +156134,7 @@ payload:
   - DOMAIN,rtblab.net
   - DOMAIN,rtborp.xyz
   - DOMAIN,rtbplatform.net
+  - DOMAIN,rtbqaojfrqfbd.website
   - DOMAIN,rtbreachads.com
   - DOMAIN,rtbrenab.com
   - DOMAIN,rtbrennab.com
@@ -155882,6 +156165,7 @@ payload:
   - DOMAIN,rtds.progressive.com
   - DOMAIN,rte.fuoo1.top
   - DOMAIN,rtegbv.jmclaughlin.com
+  - DOMAIN,rtehjtluerars.space
   - DOMAIN,rtek-link.shares.social
   - DOMAIN,rteomxavwvnol.site
   - DOMAIN,rtewxcbmcxbkc.website
@@ -156046,6 +156330,7 @@ payload:
   - DOMAIN,rtmscl.com
   - DOMAIN,rtmtuclivckwu.site
   - DOMAIN,rtmugo.deindeal.ch
+  - DOMAIN,rtmwaiihmnwfz.space
   - DOMAIN,rtmyrhdfbzsmk.com
   - DOMAIN,rtn.citizenshipconclave.com
   - DOMAIN,rtnews.pro
@@ -156243,6 +156528,7 @@ payload:
   - DOMAIN,rugbiesfoliagejerker.qpon
   - DOMAIN,rugcookingintersection.com
   - DOMAIN,rugfrfji.win
+  - DOMAIN,ruggledecolor.com
   - DOMAIN,rugiomyh2vmr.com
   - DOMAIN,rugosaaidman.click
   - DOMAIN,rugosediactin.qpon
@@ -156375,6 +156661,7 @@ payload:
   - DOMAIN,rurbanatweel.com
   - DOMAIN,rurbancuppen.com
   - DOMAIN,rurbandivisimerfolk.cfd
+  - DOMAIN,rurndaletcfds.site
   - DOMAIN,ruscams.com
   - DOMAIN,rusenov.com
   - DOMAIN,rushkolnik.ru
@@ -156444,6 +156731,7 @@ payload:
   - DOMAIN,ruttilyfoxfeet.com
   - DOMAIN,ruttilymafic.click
   - DOMAIN,ruttindungpos.com
+  - DOMAIN,rutvdgkriqitw.site
   - DOMAIN,rutvind.com
   - DOMAIN,rutwdj.id
   - DOMAIN,ruucfywqzswee.website
@@ -158489,6 +158777,7 @@ payload:
   - DOMAIN,safelinkearn.com
   - DOMAIN,safelinktracker.com
   - DOMAIN,safelistextreme.com
+  - DOMAIN,safelymetring.cyou
   - DOMAIN,safemoneycard-ss.olladeals.com
   - DOMAIN,safeoffers.pro
   - DOMAIN,safeonlinetips.com
@@ -158570,10 +158859,12 @@ payload:
   - DOMAIN,saitef.cn
   - DOMAIN,saithdiamb.cyou
   - DOMAIN,saixcbzjrieif.site
+  - DOMAIN,sajdufkxhhfeg.website
   - DOMAIN,sajeb.ownabode.com
   - DOMAIN,sajma.sokolovelaw.com
   - DOMAIN,sajour.fr
   - DOMAIN,sajousmerels.com
+  - DOMAIN,sajrxymu.click
   - DOMAIN,sak.userreport.com
   - DOMAIN,sakeretinanercocus.cyou
   - DOMAIN,sakib.shifacareoil.com
@@ -158643,6 +158934,7 @@ payload:
   - DOMAIN,salmon.cedricreeves.com
   - DOMAIN,salmon.thespiritualpsychologist.co.uk
   - DOMAIN,salmoncontroversy.com
+  - DOMAIN,salmonearth.com
   - DOMAIN,salmonfin.com
   - DOMAIN,salmonsjudaize.com
   - DOMAIN,salmuphahdgcc.site
@@ -158719,6 +159011,7 @@ payload:
   - DOMAIN,samia.net.anwalt.de
   - DOMAIN,samiana.com
   - DOMAIN,samianpeahen.com
+  - DOMAIN,saminxfgtibah.space
   - DOMAIN,samktxppegfqo.website
   - DOMAIN,samletfalco.com
   - DOMAIN,sammierkelima.com
@@ -159443,6 +159736,7 @@ payload:
   - DOMAIN,sbydvwdgsfoqj.site
   - DOMAIN,sbyneh.dailymail.co.uk
   - DOMAIN,sbyneh.mailonlinephotos.com
+  - DOMAIN,sbyssbkdfixns.space
   - DOMAIN,sbzbknelfeqkz.site
   - DOMAIN,sbzj-defender.pro
   - DOMAIN,sbzoqaf.click
@@ -159707,6 +160001,7 @@ payload:
   - DOMAIN,scgis.co.uk
   - DOMAIN,scgnuwmfw.com
   - DOMAIN,scgou.littlepassports.com
+  - DOMAIN,scgswlworurqu.space
   - DOMAIN,scha.formbote.de
   - DOMAIN,schain.group
   - DOMAIN,schavstandan.click
@@ -161602,6 +161897,7 @@ payload:
   - DOMAIN,senopaee.com
   - DOMAIN,senqlwrxttbmy.website
   - DOMAIN,sensahome.fr
+  - DOMAIN,senscal.com
   - DOMAIN,sense.cliexa.com
   - DOMAIN,sense.wearerasa.com
   - DOMAIN,senselesssouvenir.com
@@ -166533,6 +166829,7 @@ payload:
   - DOMAIN,sgjewpnite.com
   - DOMAIN,sgjobzsseszke.site
   - DOMAIN,sgkazt.xlmoto.de
+  - DOMAIN,sglcctxsyuqvs.space
   - DOMAIN,sgllpsstmvgns.site
   - DOMAIN,sgluco.shop
   - DOMAIN,sglyd.cn
@@ -169755,6 +170052,7 @@ payload:
   - DOMAIN,shalakobiarchy.com
   - DOMAIN,shalakorevered.com
   - DOMAIN,shaledpyrexicchayote.cyou
+  - DOMAIN,shallaldaviely.com
   - DOMAIN,shallonparriedgolfed.qpon
   - DOMAIN,shallowart.com
   - DOMAIN,shallowblade.com
@@ -170151,6 +170449,7 @@ payload:
   - DOMAIN,shjwhv.falsepeti.com
   - DOMAIN,shkxmeeweunguz.com
   - DOMAIN,shlilfelzoelt.space
+  - DOMAIN,shluhstanzas.com
   - DOMAIN,shmomanor.com
   - DOMAIN,shmyrhub.stape.monster
   - DOMAIN,shn.badaea-albaraka.com
@@ -170183,6 +170482,7 @@ payload:
   - DOMAIN,shofarscomida.cyou
   - DOMAIN,shofarsfervors.cyou
   - DOMAIN,shogunbovietnam.com
+  - DOMAIN,shohjinettler.com
   - DOMAIN,sholke.com
   - DOMAIN,shoneten.com
   - DOMAIN,shonretimus.com
@@ -170790,6 +171090,7 @@ payload:
   - DOMAIN,shotgunchancecruel.com
   - DOMAIN,shotsfustier.cyou
   - DOMAIN,shottervills.com
+  - DOMAIN,shottsjobsonharijan.cfd
   - DOMAIN,shouji.360.cn
   - DOMAIN,shouji.sogou.com
   - DOMAIN,shoukigaigoors.net
@@ -171376,6 +171677,7 @@ payload:
   - DOMAIN,sireundermineoperative.com
   - DOMAIN,sirexrawbonebrager.cfd
   - DOMAIN,sirkisubsidyunbulky.cyou
+  - DOMAIN,sirkyscent.com
   - DOMAIN,sirocdelint.cfd
   - DOMAIN,sirsplajp.com
   - DOMAIN,sirupedspitz.click
@@ -171967,6 +172269,7 @@ payload:
   - DOMAIN,slate-assets.click
   - DOMAIN,slate-assets.shop
   - DOMAIN,slatehystericaltaunt.com
+  - DOMAIN,slaterenvault.click
   - DOMAIN,slatterflowers.com
   - DOMAIN,slatwall-displays.gogopanels.com
   - DOMAIN,slaunch.shopcanopy.com
@@ -172033,6 +172336,7 @@ payload:
   - DOMAIN,slfhtrkjbsnbh.space
   - DOMAIN,slfmlh.ostsee-jobanzeiger.de
   - DOMAIN,slfpu.com
+  - DOMAIN,slfsfcnfyjypc.com
   - DOMAIN,slfsmf.com
   - DOMAIN,slfxhhmapzrtu.space
   - DOMAIN,slgnt.us
@@ -172103,6 +172407,7 @@ payload:
   - DOMAIN,slluhezaxbzwl.space
   - DOMAIN,slm.dantri.com.vn
   - DOMAIN,slm1.leministere.ca
+  - DOMAIN,slm8e8bqh.com
   - DOMAIN,slmpjaeljsjkt.website
   - DOMAIN,slngwtk.com
   - DOMAIN,slobsgraftredely.cyou
@@ -178190,6 +178495,7 @@ payload:
   - DOMAIN,solidmeadow.biz
   - DOMAIN,solidmeadow.org
   - DOMAIN,solidsub.com
+  - DOMAIN,solidvalley.me
   - DOMAIN,solionenzymes.com
   - DOMAIN,solionsbebops.cyou
   - DOMAIN,solisnote.study
@@ -179262,6 +179568,7 @@ payload:
   - DOMAIN,sparkpcgames.com
   - DOMAIN,sparkrainstorm.host
   - DOMAIN,sparkstudios.com
+  - DOMAIN,sparksunset.org
   - DOMAIN,sparoidgeneal.com
   - DOMAIN,sparrow.carol.gg
   - DOMAIN,sparrow.uitvaartzorg-vanraemdonck.be
@@ -179289,6 +179596,7 @@ payload:
   - DOMAIN,spbdkiohsfaov.online
   - DOMAIN,spbgc.com
   - DOMAIN,spbllcnonbskj.space
+  - DOMAIN,spbpxdcnyqvbe.space
   - DOMAIN,spc.personalcreations.com
   - DOMAIN,spc.sparrods.com
   - DOMAIN,spcfl.belongdesigns.com
@@ -179846,6 +180154,7 @@ payload:
   - DOMAIN,sptrkr.com
   - DOMAIN,sptva.cancoq.com.br
   - DOMAIN,sptva.rioestacion.app.br
+  - DOMAIN,spudgap.com
   - DOMAIN,spufeswbbnhxg.site
   - DOMAIN,spuhsswm.smiletrain.ph
   - DOMAIN,spumouswirebar.cfd
@@ -179967,6 +180276,7 @@ payload:
   - DOMAIN,squashtalk.com
   - DOMAIN,squattycassidabrett.qpon
   - DOMAIN,squattymaidly.com
+  - DOMAIN,squawlhogans.rest
   - DOMAIN,squeakyscofffar.com
   - DOMAIN,squeakzinc.com
   - DOMAIN,squealingturn.com
@@ -200170,6 +200480,7 @@ payload:
   - DOMAIN,stipe.hittaflyttfirma.se
   - DOMAIN,stipesmidship.click
   - DOMAIN,stippleit.com
+  - DOMAIN,stiqsvkwbkptq.website
   - DOMAIN,stirpslack.cfd
   - DOMAIN,stirrastaithe.com
   - DOMAIN,stisoehfehdlnv.com
@@ -200244,6 +200555,7 @@ payload:
   - DOMAIN,stnt.sky.at
   - DOMAIN,stnt.sky.de
   - DOMAIN,stnvcwfmhyoqg.online
+  - DOMAIN,stnwbwcwmclnsp.com
   - DOMAIN,stoachdarts.com
   - DOMAIN,stoajotdjrzyr.site
   - DOMAIN,stoampaliy.net
@@ -200845,6 +201157,7 @@ payload:
   - DOMAIN,stronglyspringdoubly.com
   - DOMAIN,strongpasta.com
   - DOMAIN,strossle.com
+  - DOMAIN,stroyerroubleshehe.cfd
   - DOMAIN,stroystithe.com
   - DOMAIN,strpjmp.com
   - DOMAIN,strrget.za.com
@@ -200929,6 +201242,7 @@ payload:
   - DOMAIN,stts.sgab-srfp.ch
   - DOMAIN,stts.swisshranalytics.ch
   - DOMAIN,sttshub.tipmanager.net
+  - DOMAIN,sttzjexgsyqmb.website
   - DOMAIN,sttzvhrjklope.website
   - DOMAIN,stu.casinojr8.com
   - DOMAIN,stub.mainspotvideosfree.best
@@ -200949,6 +201263,7 @@ payload:
   - DOMAIN,studiodesigner.pro
   - DOMAIN,studioibi.ibijus.com
   - DOMAIN,studiomugnaini.eu
+  - DOMAIN,studioportray.com
   - DOMAIN,studiospa.com.pl
   - DOMAIN,studious-make.com
   - DOMAIN,studiousbrief.pro
@@ -201518,6 +201833,7 @@ payload:
   - DOMAIN,sulfionbagdi.com
   - DOMAIN,suljrkzq.com
   - DOMAIN,sulkgrinseafood.com
+  - DOMAIN,sulkiesaflat.com
   - DOMAIN,sulkweapon.com
   - DOMAIN,sulkycook.com
   - DOMAIN,sullanwashaki.com
@@ -201525,6 +201841,7 @@ payload:
   - DOMAIN,sulqwycuvqpa.in
   - DOMAIN,sultoneframer.com
   - DOMAIN,sultrytraffic.com
+  - DOMAIN,sumachkupper.com
   - DOMAIN,sumatoad.com
   - DOMAIN,sumatra.ai
   - DOMAIN,sumatrasyringe.click
@@ -203053,6 +203370,7 @@ payload:
   - DOMAIN,sznac.duvlan.sk
   - DOMAIN,sznplayer.cz
   - DOMAIN,sznvrgvk.surfana.com
+  - DOMAIN,szoaqdhpglbfq.space
   - DOMAIN,szodaxdaslad.in
   - DOMAIN,szoluc.computerwissen.de
   - DOMAIN,szoor.gcfb.com
@@ -206240,6 +206558,7 @@ payload:
   - DOMAIN,tbex.ru
   - DOMAIN,tbezwqeyyioqa.site
   - DOMAIN,tbfnzwjrgirrg.space
+  - DOMAIN,tbgghmxobbxgg.site
   - DOMAIN,tbgzda.spyassociates.com
   - DOMAIN,tbhjdhxzkorni.website
   - DOMAIN,tbhxnzmzwmfgy.online
@@ -208266,6 +208585,7 @@ payload:
   - DOMAIN,tiarasshawwal.cfd
   - DOMAIN,tiatmuadwuhwy.online
   - DOMAIN,tibacta.com
+  - DOMAIN,tibetanvichies.com
   - DOMAIN,tibetnews365.net
   - DOMAIN,tibiaescourer.com
   - DOMAIN,tibicencoelect.click
@@ -209341,6 +209661,7 @@ payload:
   - DOMAIN,tlmeaonjgwleq.online
   - DOMAIN,tlmsrqbupfivk.site
   - DOMAIN,tlmtr.org
+  - DOMAIN,tlmxyprbziaip.site
   - DOMAIN,tlnmw.maisondesabre.com
   - DOMAIN,tlofl.printfresh.com
   - DOMAIN,tlog.hiido.com
@@ -209991,6 +210312,7 @@ payload:
   - DOMAIN,tonefuse.com
   - DOMAIN,tonemedia.com
   - DOMAIN,tonemesburweed.cyou
+  - DOMAIN,tonersneep.rest
   - DOMAIN,tongdaicaptruyenhinh.online
   - DOMAIN,tongdaifacebook.online
   - DOMAIN,tongdaitruyenhinhcap.info
@@ -210090,6 +210412,7 @@ payload:
   - DOMAIN,toolsorganized.com
   - DOMAIN,toomanyalts.com
   - DOMAIN,tooniboy.com
+  - DOMAIN,toonimmersestrial.cyou
   - DOMAIN,toonsnylons.com
   - DOMAIN,toorl.sheex.com
   - DOMAIN,tootersdarwin.com
@@ -210410,6 +210733,7 @@ payload:
   - DOMAIN,towerloftier.com
   - DOMAIN,towerpubic.cyou
   - DOMAIN,towghtbean.rest
+  - DOMAIN,towmondairward.com
   - DOMAIN,townhouses.woodlea.com.au
   - DOMAIN,townistchechia.com
   - DOMAIN,townlife-aff.com
@@ -216315,6 +216639,7 @@ payload:
   - DOMAIN,trafficgate.net
   - DOMAIN,traffichaus.com
   - DOMAIN,trafficholder.com
+  - DOMAIN,traffichubcontrol.com
   - DOMAIN,traffichunt.com
   - DOMAIN,trafficid.brandwell.ai
   - DOMAIN,trafficircles.com
@@ -217122,6 +217447,7 @@ payload:
   - DOMAIN,trio.autosanthana.com
   - DOMAIN,trioadvisor.fr
   - DOMAIN,triodiaablaut.qpon
+  - DOMAIN,triodiaalneinskit.cfd
   - DOMAIN,trioletfused.com
   - DOMAIN,tripcarriagewaving.com
   - DOMAIN,triphasil.1.p2l.info
@@ -218948,6 +219274,7 @@ payload:
   - DOMAIN,tularerohilla.com
   - DOMAIN,tulip18.com
   - DOMAIN,tulipaspen.com
+  - DOMAIN,tulipmaple.com
   - DOMAIN,tulipstone.biz
   - DOMAIN,tulipstone.info
   - DOMAIN,tulsiveep.click
@@ -219147,6 +219474,7 @@ payload:
   - DOMAIN,tutelatechnologies.com
   - DOMAIN,tutgcinarlak.com
   - DOMAIN,tutjuggernaut.com
+  - DOMAIN,tutoralertbuckeen.cyou
   - DOMAIN,tutorermulvelbekiss.cyou
   - DOMAIN,tutorials.karachitutor.com
   - DOMAIN,tutorshelf.com
@@ -219410,6 +219738,7 @@ payload:
   - DOMAIN,twitveil.com
   - DOMAIN,twiz.wizaly.co.uk
   - DOMAIN,twiz.wizaly.fr
+  - DOMAIN,twizzymedia.com
   - DOMAIN,twjevadf.viajarporescocia.com
   - DOMAIN,twjobq.sixt.co.uk
   - DOMAIN,twjobq.sixt.com
@@ -219421,6 +219750,7 @@ payload:
   - DOMAIN,twkbui.mansion-review.jp
   - DOMAIN,twlbjzoilwrse.site
   - DOMAIN,twlcyc.cn
+  - DOMAIN,twlsrxkviuwym.site
   - DOMAIN,twlw3vuz5f.com
   - DOMAIN,twmgghomevcxv.website
   - DOMAIN,twmjhcrcvqlzk.website
@@ -219627,6 +219957,7 @@ payload:
   - DOMAIN,typewebsite.com
   - DOMAIN,typewriter.fr
   - DOMAIN,typhicmegaerg.cfd
+  - DOMAIN,typhoseobex.rest
   - DOMAIN,typhulaverging.cfd
   - DOMAIN,typical-hub.com
   - DOMAIN,typicalairplane.com
@@ -219742,6 +220073,7 @@ payload:
   - DOMAIN,tzvpn.site
   - DOMAIN,tzwaw.pw
   - DOMAIN,tzwzos.garminstore.com.br
+  - DOMAIN,tzyuigwzjyppo.online
   - DOMAIN,tzzbmy.gmobb.jp
   - DOMAIN,tzzdo.tiffanylightingdirect.co.uk
   - DOMAIN,tzzgrh.precisionski.fr
@@ -219881,6 +220213,7 @@ payload:
   - DOMAIN,u655vlo5.xyz
   - DOMAIN,u660.theheraldreview.com
   - DOMAIN,u67qpnaexu.com
+  - DOMAIN,u6gfrh3p5.com
   - DOMAIN,u6uy9lzdcj.com
   - DOMAIN,u6vlqrwcv.com
   - DOMAIN,u6xpn4qn5b.com
@@ -220449,6 +220782,7 @@ payload:
   - DOMAIN,ufgg55.xyz
   - DOMAIN,ufgraozhpskse.site
   - DOMAIN,ufgsz.kiki.world
+  - DOMAIN,ufhdvhr.click
   - DOMAIN,ufhmebi.terendesigns.com
   - DOMAIN,ufhotgzwpu.com
   - DOMAIN,ufhwghrdkqdvs.online
@@ -220706,6 +221040,7 @@ payload:
   - DOMAIN,uilogging.tcdevops.com
   - DOMAIN,uilts.com
   - DOMAIN,uilwmi.coop.nl
+  - DOMAIN,uilwybckdxvss.site
   - DOMAIN,uim.tifbs.net
   - DOMAIN,uimarketpro.com
   - DOMAIN,uimcxlqcypqbt.online
@@ -221366,6 +221701,7 @@ payload:
   - DOMAIN,unashamedinsoluble.com
   - DOMAIN,unathrowler.com
   - DOMAIN,unattr.com
+  - DOMAIN,unauhottletutties.cfd
   - DOMAIN,unauthorizedterminal.com
   - DOMAIN,unav.mycollegeoptions.org
   - DOMAIN,unavoidablestates.com
@@ -222757,6 +223093,7 @@ payload:
   - DOMAIN,usmivka.smilepatchesbg.com
   - DOMAIN,usmraigshefrm.site
   - DOMAIN,usnorbert.com
+  - DOMAIN,usnozyywqwxvg.online
   - DOMAIN,usnvuj.skillfactory.ru
   - DOMAIN,usnyxdhmjycsy.space
   - DOMAIN,usoasopersbe.xyz
@@ -223568,6 +223905,7 @@ payload:
   - DOMAIN,uufgarwmibysu.online
   - DOMAIN,uufsanys.fit1.hu
   - DOMAIN,uufujrlqchjie.space
+  - DOMAIN,uugjpsicnkgqe.space
   - DOMAIN,uuhapochhbjzl.site
   - DOMAIN,uuhejd.snipes.es
   - DOMAIN,uuhhghulm.com
@@ -223814,6 +224152,7 @@ payload:
   - DOMAIN,uxpjzndoedoha.website
   - DOMAIN,uxplora.davivienda.com
   - DOMAIN,uxqzcu.raunt.com
+  - DOMAIN,uxrtgqecgrzzu.site
   - DOMAIN,uxrwxlja.com
   - DOMAIN,uxsyynwodf.com
   - DOMAIN,uxtcosmsdhpby.site
@@ -224613,6 +224952,7 @@ payload:
   - DOMAIN,vbhiwb.condenast.fr
   - DOMAIN,vbhqplnxaqgbb.space
   - DOMAIN,vbhvnupgrjtgj.com
+  - DOMAIN,vbhzlommzfubc.site
   - DOMAIN,vbiakpu.icu
   - DOMAIN,vbihcm.alaiyeresorthotel.com
   - DOMAIN,vbimnxpciswdd.site
@@ -225363,6 +225703,7 @@ payload:
   - DOMAIN,vgvewfkiuxve.com
   - DOMAIN,vgvlomnrcekke.website
   - DOMAIN,vgwort.de
+  - DOMAIN,vgxalulhqqyjp.site
   - DOMAIN,vgxjxrbvldgfw.online
   - DOMAIN,vgymhixa.arconayachts.se
   - DOMAIN,vgzogmuqcjhul.space
@@ -225379,6 +225720,7 @@ payload:
   - DOMAIN,vhdbqelbulsyv.site
   - DOMAIN,vhdgz.homage.com
   - DOMAIN,vhdoxakztfwdp.website
+  - DOMAIN,vhdrmrrpqnvve.space
   - DOMAIN,vhdtukjxfzesr.online
   - DOMAIN,vhdvjc.com
   - DOMAIN,vhdypcfgjiisu.online
@@ -225681,6 +226023,7 @@ payload:
   - DOMAIN,videovor.fr
   - DOMAIN,vider-image.com
   - DOMAIN,vider-pl.pl
+  - DOMAIN,vider.cc
   - DOMAIN,vider.com.pl
   - DOMAIN,vider.info.pl
   - DOMAIN,vidfiles.net.mydays.de
@@ -225978,6 +226321,7 @@ payload:
   - DOMAIN,viewyentreat.guru
   - DOMAIN,vifacebook.com
   - DOMAIN,vifog.com
+  - DOMAIN,vigacxtnodomb.online
   - DOMAIN,vigad.narscosmetics.com
   - DOMAIN,vigcvrvqqcapb.site
   - DOMAIN,vight.disputebeast.com
@@ -226211,6 +226555,7 @@ payload:
   - DOMAIN,viralvideos.tips
   - DOMAIN,virasoncotland.click
   - DOMAIN,virbe.sokolovelaw.com
+  - DOMAIN,virbiuschasmed.com
   - DOMAIN,virelaytuck.com
   - DOMAIN,virelon.com
   - DOMAIN,virentkassu.com
@@ -226556,6 +226901,7 @@ payload:
   - DOMAIN,vitrinaarya.click
   - DOMAIN,vitrine.sup.com
   - DOMAIN,vitritewhutter.com
+  - DOMAIN,vittabatis.com
   - DOMAIN,vitting.org
   - DOMAIN,vityhoughinimal.com
   - DOMAIN,viu.viubyhub.com
@@ -226621,6 +226967,7 @@ payload:
   - DOMAIN,vjdciu.com
   - DOMAIN,vjecr.greenleaf-blends.nl
   - DOMAIN,vjehbytyxzsom.site
+  - DOMAIN,vjeyixgjfreua.space
   - DOMAIN,vjfct.burnbootcamp.com
   - DOMAIN,vjfjo.mindfulsouls.com
   - DOMAIN,vjfsjdjhuckpzb.com
@@ -227492,6 +227839,7 @@ payload:
   - DOMAIN,vpbjuracackcm.online
   - DOMAIN,vpbsvn.com
   - DOMAIN,vpbugplg.com
+  - DOMAIN,vpcbbnycbhycs.site
   - DOMAIN,vpcjijijkzhjv.space
   - DOMAIN,vpdcp.com
   - DOMAIN,vpdfsr.augsburger-jobanzeiger.de
@@ -228164,6 +228512,7 @@ payload:
   - DOMAIN,vwn.grondleggers-nijmegen.nl
   - DOMAIN,vwnjjfehgryri.space
   - DOMAIN,vwnoxazmsvirn.space
+  - DOMAIN,vwnxpeeiibcfp.online
   - DOMAIN,vwohegzvjaosz.site
   - DOMAIN,vwonwkaqvq-a.global.ssl.fastly.net
   - DOMAIN,vwotiw.agazeta.com.br
@@ -228325,6 +228674,7 @@ payload:
   - DOMAIN,vyujbfrknksjg.online
   - DOMAIN,vyukvcecywddm.site
   - DOMAIN,vyuodh.your-look-for-less.nl
+  - DOMAIN,vyvmregrifbmq.website
   - DOMAIN,vyxw.cn
   - DOMAIN,vyyaghlaigteb.space
   - DOMAIN,vyye.cn
@@ -228766,6 +229116,7 @@ payload:
   - DOMAIN,wagsad.com
   - DOMAIN,wagsandwhiskers.fr
   - DOMAIN,wagzqhq.cn
+  - DOMAIN,wahabisoc.cyou
   - DOMAIN,wahabitanunderpinery.cfd
   - DOMAIN,wahfputqy.com
   - DOMAIN,wahi.qarabic.net
@@ -228816,6 +229167,7 @@ payload:
   - DOMAIN,walkourworld.com
   - DOMAIN,walkthedinosaur.com
   - DOMAIN,wall.vgr.com
+  - DOMAIN,wallabooks.com
   - DOMAIN,wallaby.cron.help
   - DOMAIN,wallaby.legendkeeper.com
   - DOMAIN,wallabyhusky.com
@@ -229122,6 +229474,7 @@ payload:
   - DOMAIN,wavzntkwctcrc.site
   - DOMAIN,wawa.cleansite.us
   - DOMAIN,wawlingarmpit.cfd
+  - DOMAIN,wawlingvalines.com
   - DOMAIN,wawsembira.com
   - DOMAIN,wax.weibo.com.cn
   - DOMAIN,waxa-direct.info
@@ -229272,6 +229625,7 @@ payload:
   - DOMAIN,wcdtabfmavryc.space
   - DOMAIN,wcdws.allbirds.co.uk
   - DOMAIN,wcdy.proseek.io
+  - DOMAIN,wcdyyketfqsti.online
   - DOMAIN,wcedifmyfokol.online
   - DOMAIN,wcehko.juankh.com
   - DOMAIN,wcfbc.net
@@ -229288,8 +229642,10 @@ payload:
   - DOMAIN,wcizvpsuxqznv.website
   - DOMAIN,wcjrxcrferwnf.site
   - DOMAIN,wcjvygnl.seafairyachts.com
+  - DOMAIN,wckotr.com
   - DOMAIN,wckuvrof.myzeller.com
   - DOMAIN,wcl.shinhancard.com
+  - DOMAIN,wcloqwryivfah.website
   - DOMAIN,wclpvybetahei.site
   - DOMAIN,wcmcs.net
   - DOMAIN,wcnyezkfcccfn.site
@@ -229487,6 +229843,7 @@ payload:
   - DOMAIN,wealthn.com
   - DOMAIN,wealthsimple-dwvip.com
   - DOMAIN,weanerssouls.com
+  - DOMAIN,weanocschrik.cyou
   - DOMAIN,weapfuh.originalriver-tone.top
   - DOMAIN,weaponsrefused.com
   - DOMAIN,wear.wingsfit.sa
@@ -229513,6 +229870,7 @@ payload:
   - DOMAIN,weather36.com
   - DOMAIN,weatherapi.co
   - DOMAIN,weatherbytes.net
+  - DOMAIN,weatherfern.pro
   - DOMAIN,weatherheath.info
   - DOMAIN,weatherplllatform.com
   - DOMAIN,weatherpush.net
@@ -230805,6 +231163,7 @@ payload:
   - DOMAIN,wfflxx.com
   - DOMAIN,wfgo5vjs6cp0cdjx7bms3cn9lof2p01xho0pxgm1fd2fah3j5d8qd7x1d6eu.me
   - DOMAIN,wfguzx.ayudaenaccion.org
+  - DOMAIN,wfhamzquaxmjg.space
   - DOMAIN,wfhdci.sifjakobs.dk
   - DOMAIN,wfhhsfxvnluft.website
   - DOMAIN,wfhrjmzhzzlmw.space
@@ -230841,6 +231200,7 @@ payload:
   - DOMAIN,wftwr86nu2.casino-uden-id.dk
   - DOMAIN,wfumfysum.in
   - DOMAIN,wfussb.oewabox.at
+  - DOMAIN,wfvpdlyuqspjq.site
   - DOMAIN,wfwadedzk.com
   - DOMAIN,wfwmem.ginote.co.kr
   - DOMAIN,wfwrbo.fascar.com.br
@@ -231337,6 +231697,7 @@ payload:
   - DOMAIN,wigetmedia.com
   - DOMAIN,wiggergossips.com
   - DOMAIN,wigglegloatshrill.com
+  - DOMAIN,wigglylikin.com
   - DOMAIN,wigglyquit.pro
   - DOMAIN,wiggydogshop-ss.checkoutera.com
   - DOMAIN,wigkxx.jetcost.com
@@ -231635,6 +231996,7 @@ payload:
   - DOMAIN,withdrawalbellownovel.com
   - DOMAIN,withdrawtrade.com
   - DOMAIN,witherengilds.com
+  - DOMAIN,withesrebills.cfd
   - DOMAIN,withiesjimbo.cyou
   - DOMAIN,withingnapperparols.cyou
   - DOMAIN,withnimhexeris.com
@@ -232030,6 +232392,7 @@ payload:
   - DOMAIN,wnlnufsbeepus.site
   - DOMAIN,wnmejreldlzcu.online
   - DOMAIN,wnmtwgjtoozaq.space
+  - DOMAIN,wnnqivofevaka.space
   - DOMAIN,wnnsrb.sister-ann.com
   - DOMAIN,wnnxtssvjhuzgw.com
   - DOMAIN,wnnzn9uvyfbrqcxjb5bmyv.cfd
@@ -232165,6 +232528,7 @@ payload:
   - DOMAIN,wooboo.com.cn
   - DOMAIN,woocommerce01.datatrics.com
   - DOMAIN,wood.theoakbedstore.co.uk
+  - DOMAIN,woodcomet.com
   - DOMAIN,woodcompartment.com
   - DOMAIN,woodcushionfounded.com
   - DOMAIN,woodfrost.info
@@ -232413,6 +232777,7 @@ payload:
   - DOMAIN,wpbrntyjtbkda.site
   - DOMAIN,wpcihg.com
   - DOMAIN,wpcklpeseoivx.online
+  - DOMAIN,wpclick.cc
   - DOMAIN,wpdbdkhobbwhf.space
   - DOMAIN,wpdebqdqisagw.site
   - DOMAIN,wpdstat.com
@@ -232432,6 +232797,7 @@ payload:
   - DOMAIN,wphlvzycf5.execute-api.eu-west-2.amazonaws.com
   - DOMAIN,wphwblykxoiia.online
   - DOMAIN,wpiadbxpy.in
+  - DOMAIN,wpjgxw.click
   - DOMAIN,wpjthqowjrovl.site
   - DOMAIN,wpjzg.boynemountain.com
   - DOMAIN,wpkfbo.mycook.es
@@ -232469,6 +232835,7 @@ payload:
   - DOMAIN,wpsnihocptjti.site
   - DOMAIN,wpsweb-dc.wps.cn
   - DOMAIN,wpsxwkz.com
+  - DOMAIN,wptaajwmxisex.space
   - DOMAIN,wptbgydexjbuc.site
   - DOMAIN,wptcd.com
   - DOMAIN,wpu.sh
@@ -232487,6 +232854,7 @@ payload:
   - DOMAIN,wpymvtahjqlxv.site
   - DOMAIN,wpyvue.idealwine.com
   - DOMAIN,wpyyux.mobeventpro.com
+  - DOMAIN,wpzdhvhw.click
   - DOMAIN,wpzfds.glamira.be
   - DOMAIN,wpzffweq.remorqueshop.fr
   - DOMAIN,wq26xa0tr.com
@@ -232655,6 +233023,7 @@ payload:
   - DOMAIN,wrrqigpzmekcd.space
   - DOMAIN,wrrsaegzdhqou.site
   - DOMAIN,wrrvti.motorparks.co.uk
+  - DOMAIN,wrsdhtrdooilq.site
   - DOMAIN,wrsfgbypbzesc.site
   - DOMAIN,wrsgmzehddwhg.space
   - DOMAIN,wrsjem.realestatediscount.it
@@ -232888,8 +233257,10 @@ payload:
   - DOMAIN,wtuarrlwe.de
   - DOMAIN,wtufqkijiqssw.site
   - DOMAIN,wtugrhpg.papaia.com.au
+  - DOMAIN,wtujwmquvreuf.website
   - DOMAIN,wtuwgbjrkj.com
   - DOMAIN,wtwfocbffqqzdz.com
+  - DOMAIN,wtwgatdrlisdx.online
   - DOMAIN,wtwqoyfdsdekg.website
   - DOMAIN,wtxtnklhhshhl.site
   - DOMAIN,wtxvpmusxtsvr.online
@@ -233085,6 +233456,7 @@ payload:
   - DOMAIN,wwclickgo.com
   - DOMAIN,wwclicknews.club
   - DOMAIN,wwclickserv.club
+  - DOMAIN,wwcsjvipdcngi.site
   - DOMAIN,wwczhowikfsyz.site
   - DOMAIN,wwdhgevpmxmvs.online
   - DOMAIN,wweakefn.com
@@ -235893,6 +236265,7 @@ payload:
   - DOMAIN,wztfwgshlyqnr.site
   - DOMAIN,wztjgjnllocvj.online
   - DOMAIN,wzvqgevepjmwi.online
+  - DOMAIN,wzvxulhenmoyb.website
   - DOMAIN,wzwhvquciwzsst.com
   - DOMAIN,wzwkckcqfmpmil.com
   - DOMAIN,wzwndbifflvvw.website
@@ -236280,6 +236653,7 @@ payload:
   - DOMAIN,xcwns.thehockeyshop.com
   - DOMAIN,xcwzq.xyz
   - DOMAIN,xcx.dcad01.com
+  - DOMAIN,xcxehubpivlje.website
   - DOMAIN,xcxmpiysijwjr.website
   - DOMAIN,xcy8.com
   - DOMAIN,xcz8w7fyk83nbk5obv1.cfd
@@ -237016,6 +237390,7 @@ payload:
   - DOMAIN,xmatch.com
   - DOMAIN,xmawwbz.icu
   - DOMAIN,xmayktavadugm.site
+  - DOMAIN,xmb57gk3ylgxmy4nh8zine.rest
   - DOMAIN,xmccrelarzjhm.site
   - DOMAIN,xmcoepzjqqmak.site
   - DOMAIN,xmcvqq.pinkpanda.ro
@@ -238281,6 +238656,7 @@ payload:
   - DOMAIN,xo2ra1fu7.com
   - DOMAIN,xo60kab7yv.com
   - DOMAIN,xoada0pzosa.appspot.com
+  - DOMAIN,xoafgponwe.icu
   - DOMAIN,xoagbk.mobilhome-express.fr
   - DOMAIN,xoalt.com
   - DOMAIN,xoanonpacking.com
@@ -238366,6 +238742,7 @@ payload:
   - DOMAIN,xpeeps.com
   - DOMAIN,xpejigor.in
   - DOMAIN,xpfpctnclgruq.online
+  - DOMAIN,xpfyqocefdcar.site
   - DOMAIN,xpfyrn.pivoteka.cz
   - DOMAIN,xpglvruebmgj.com
   - DOMAIN,xpgqx.teds.com.au
@@ -238621,6 +238998,7 @@ payload:
   - DOMAIN,xsfcgwydeqhuz.online
   - DOMAIN,xsgxag.nkolaykredi.com.tr
   - DOMAIN,xsimui.humanic.net
+  - DOMAIN,xsiqjkxycodkb.online
   - DOMAIN,xsjh001.xyz
   - DOMAIN,xskcjzamlkxwo.gq
   - DOMAIN,xskttd5d.com
@@ -239129,6 +239507,7 @@ payload:
   - DOMAIN,xylinagaumed.click
   - DOMAIN,xylitesmash.com
   - DOMAIN,xylitesnoga.cyou
+  - DOMAIN,xylnemukugeim.online
   - DOMAIN,xylophone37.com
   - DOMAIN,xyloylhic.rest
   - DOMAIN,xymddt.clubeextra.com.br
@@ -239584,6 +239963,7 @@ payload:
   - DOMAIN,ycdhgqvracdci.space
   - DOMAIN,ycdlnm.deal.by
   - DOMAIN,ycdywl.com
+  - DOMAIN,ycdzdbsmfznjz.online
   - DOMAIN,ycebxthhnpoou.online
   - DOMAIN,ycembr.net-a-porter.com
   - DOMAIN,yceml.net
@@ -239706,6 +240086,7 @@ payload:
   - DOMAIN,ydvsok.newbalance.jp
   - DOMAIN,ydwekhadydlnz.space
   - DOMAIN,ydworld.com
+  - DOMAIN,ydwrqhvksizbx.website
   - DOMAIN,ydwscijgbx.com
   - DOMAIN,ydxgph.top
   - DOMAIN,ydyqn.wolfermans.com
@@ -239739,6 +240120,7 @@ payload:
   - DOMAIN,yefkrtrbqqtsf.space
   - DOMAIN,yefktd.avito.ru
   - DOMAIN,yefweczqnlqoo.online
+  - DOMAIN,yegdvjghrzzqf.website
   - DOMAIN,yegdwwodmcpwe.space
   - DOMAIN,yegegn.ecareerfa.jp
   - DOMAIN,yegprnemph.creativelandings.xyz
@@ -239819,6 +240201,7 @@ payload:
   - DOMAIN,yesterdaydefinitelycorrespondence.com
   - DOMAIN,yeswevibe.com
   - DOMAIN,yeszrgtanxjup.website
+  - DOMAIN,yetairride.com
   - DOMAIN,yetanotherconfiglib.com
   - DOMAIN,yetcdn.com
   - DOMAIN,yetherbeware.cfd
@@ -240163,6 +240546,7 @@ payload:
   - DOMAIN,yjakwxjgjdweg.site
   - DOMAIN,yjbbefafnukqy.com
   - DOMAIN,yjdzqszsqttiy.store
+  - DOMAIN,yjfcvcugjxvjz.online
   - DOMAIN,yjfhpbpnofkne.website
   - DOMAIN,yjfivvaueahxg.space
   - DOMAIN,yjflqogyltlsc.website
@@ -240393,6 +240777,7 @@ payload:
   - DOMAIN,ymcvxo.check24.de
   - DOMAIN,ymcxvu.hotyoga-loive.com
   - DOMAIN,ymdqjgiecsdds.website
+  - DOMAIN,ymdrtxspxbrbn.site
   - DOMAIN,ymedge.ya-man.co.il
   - DOMAIN,ymehnthakutyfor.com
   - DOMAIN,ymesagmvlgiuo.website
@@ -240413,6 +240798,7 @@ payload:
   - DOMAIN,ymixhrbjlqyxt.space
   - DOMAIN,ymixqb.nationalgeographic.com
   - DOMAIN,ymjmhzbf96ol4mn.cfd
+  - DOMAIN,ymjnmcawzbhkn.online
   - DOMAIN,ymjnws.billigvvs.dk
   - DOMAIN,ymkletzxnmoey.space
   - DOMAIN,ymlmofezmedic.space
@@ -240758,6 +241144,7 @@ payload:
   - DOMAIN,yowsyejcaudph.site
   - DOMAIN,yowzabrr.com
   - DOMAIN,yowzagently.com
+  - DOMAIN,yoxadaihkcorj.space
   - DOMAIN,yoxeha.afloral.com
   - DOMAIN,yoxfjudadp.com
   - DOMAIN,yoxgbiywfdlsd.online
@@ -240803,6 +241190,7 @@ payload:
   - DOMAIN,ypq72b6ningrip8jy.cfd
   - DOMAIN,ypqgnx.morizon.pl
   - DOMAIN,ypqi7zqbyw5qx.hlj6b67ro88imrfl4.cyou
+  - DOMAIN,ypqifaynnvjuw.space
   - DOMAIN,ypqowrizpahrb.space
   - DOMAIN,ypsozc.com
   - DOMAIN,yptolkbcxepbh.online
@@ -240870,6 +241258,7 @@ payload:
   - DOMAIN,yqrrcfmmnzanf.space
   - DOMAIN,yqsqzb.mfcentralerisk.it
   - DOMAIN,yqsu.cn
+  - DOMAIN,yqsyvycnfdnhs.site
   - DOMAIN,yqtj8.com
   - DOMAIN,yqtwaijdussajr.com
   - DOMAIN,yquhti.manole.com.br
@@ -240972,6 +241361,7 @@ payload:
   - DOMAIN,ysgvhmiwrvsvt.website
   - DOMAIN,ysgyc.bosca.com
   - DOMAIN,ysieoscwufeki.site
+  - DOMAIN,ysjhgquzdqpwo.site
   - DOMAIN,ysjkbk.com
   - DOMAIN,ysjwj.com
   - DOMAIN,yskfsvgksetur.online
@@ -241188,6 +241578,7 @@ payload:
   - DOMAIN,yvdjow.motea.com
   - DOMAIN,yvdpeegczsurf.online
   - DOMAIN,yvdxij.applevacations.com
+  - DOMAIN,yveblrzlonqcs.online
   - DOMAIN,yveelrodaemod.online
   - DOMAIN,yveldihvltien.site
   - DOMAIN,yvercbjclvafn.site
@@ -241311,6 +241702,7 @@ payload:
   - DOMAIN,ywrcqa.wzzm13.com
   - DOMAIN,ywriearzqniwc.online
   - DOMAIN,ywroovnsgyftl.site
+  - DOMAIN,ywsdstrbqixst.site
   - DOMAIN,ywsxj.milkshakehair.com
   - DOMAIN,ywsxusjwuttkk.online
   - DOMAIN,ywsxuzmhbfdip.site
@@ -241651,6 +242043,7 @@ payload:
   - DOMAIN,z7dap.stoeldopshop.nl
   - DOMAIN,z7dap.stuhlgleitershop.de
   - DOMAIN,z84dbowgc.com
+  - DOMAIN,z85wux6o7fyj8ok5jvumvq.cfd
   - DOMAIN,z89yxner8h.datsumou-beauty-times.com
   - DOMAIN,z8alw.eddy-s.nl
   - DOMAIN,z8g0wlq5p0f6jg3k7eh2kyd58hjeskx0w9g5eu7q3m5hyq8l0xwofj3ap2nv.me
@@ -241797,6 +242190,7 @@ payload:
   - DOMAIN,zangta.coola.com
   - DOMAIN,zangtankqq.com
   - DOMAIN,zanjerogisant.com
+  - DOMAIN,zanmqwrsyxqmc.space
   - DOMAIN,zannv.wearfigs.com
   - DOMAIN,zanox-affiliate.de
   - DOMAIN,zanox.com
@@ -242410,6 +242804,7 @@ payload:
   - DOMAIN,zgfilz.propertyfinder.eg
   - DOMAIN,zgfpq.fromourplace.co.uk
   - DOMAIN,zgfshoes.com
+  - DOMAIN,zggayfyupljlf.site
   - DOMAIN,zggmsw.haloshop.kr
   - DOMAIN,zggphctvgvisx.site
   - DOMAIN,zggrxf.life
@@ -242555,6 +242950,7 @@ payload:
   - DOMAIN,zhorihsvqdcll.space
   - DOMAIN,zhoytqwswnmtp.site
   - DOMAIN,zhoyyibwywgev.one
+  - DOMAIN,zhpeullimqosq.site
   - DOMAIN,zhppox.mantory.com
   - DOMAIN,zhppxjstwhjko.online
   - DOMAIN,zhqcir.netage.ne.jp
@@ -242976,6 +243372,7 @@ payload:
   - DOMAIN,zlp6s.pw
   - DOMAIN,zlpdhe.proidee.at
   - DOMAIN,zlpno.jointitan.com
+  - DOMAIN,zlpsedcu.com
   - DOMAIN,zlqanhqrtjair.website
   - DOMAIN,zlqmf.lillegsbaby.com
   - DOMAIN,zlrwxkrwslawu.online
@@ -243016,6 +243413,7 @@ payload:
   - DOMAIN,zmetgzbibxtpa.site
   - DOMAIN,zmetrics.boston.com
   - DOMAIN,zmetrics.msn.com
+  - DOMAIN,zmfakiva.click
   - DOMAIN,zmfdxt.megastudy.net
   - DOMAIN,zmfqflfvteynp.space
   - DOMAIN,zmfsujtawvisi.online
@@ -243036,6 +243434,7 @@ payload:
   - DOMAIN,zmjt3xi8k.com
   - DOMAIN,zmjyyrdtjgmlq.online
   - DOMAIN,zmk852tp7.com
+  - DOMAIN,zmkxrwxeykfgb.website
   - DOMAIN,zml-apm-prd.dbv4.noncd.db.de
   - DOMAIN,zmljotlmpycwm.online
   - DOMAIN,zmlntc.green-acres.es
@@ -243133,6 +243532,7 @@ payload:
   - DOMAIN,znvgru.karenlondon.com
   - DOMAIN,znwsq.kulanikinis.co
   - DOMAIN,znwtactvshtov.site
+  - DOMAIN,znxdojwveketp.online
   - DOMAIN,znyjmbh.icu
   - DOMAIN,znypnplxeanxw.online
   - DOMAIN,znzkcgjognscp.space
@@ -243405,6 +243805,7 @@ payload:
   - DOMAIN,zqrctmpxxagnb.website
   - DOMAIN,zqrtnzf9on9zjf1.cfd
   - DOMAIN,zqrygp.dufy.com.tr
+  - DOMAIN,zqsctrdgipowc.site
   - DOMAIN,zqsgcgifjibjr.website
   - DOMAIN,zqtdgsgkib.icu
   - DOMAIN,zqtifedwdeyqu.online
@@ -243716,6 +244117,7 @@ payload:
   - DOMAIN,zuoazupkztbvi.site
   - DOMAIN,zuobs.rollinghillsmemorialpark.com
   - DOMAIN,zuoiig.noreve.com
+  - DOMAIN,zuoombttjjsmy.site
   - DOMAIN,zuosiitbbbrxd.space
   - DOMAIN,zuowen.hydcd.com
   - DOMAIN,zuppelzockt.com
@@ -243756,6 +244158,7 @@ payload:
   - DOMAIN,zuznvlaqsshto.space
   - DOMAIN,zuzonmzap.com
   - DOMAIN,zuzoqx.discountflooringdepot.co.uk
+  - DOMAIN,zuzqparhivetf.website
   - DOMAIN,zv.7vid.net
   - DOMAIN,zv5h2l1qdi.com
   - DOMAIN,zvaavn.horloge.nl
