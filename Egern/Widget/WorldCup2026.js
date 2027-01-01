@@ -1,6 +1,6 @@
 /**
  * ==========================================
- * 📌 2026世界杯赛程 (WorldCup2026) 小组件
+ * 2026 世界杯赛程 （WorldCup2026） 小组件
  *
  * 【功能说明】
  * • 尺寸自适应：全面支持小号(紧凑型)、中号(今明两日赛程)、大号(昨今明三日赛程)的三种独立布局。
@@ -8,7 +8,7 @@
  * • 赛事引擎：实时调用 ESPN API 获取赛事日程及比分，网络异常提供容错。
  * • 汉化字典：内置百余个国家队中英汉化与国旗字典库，智能翻转主客队国旗以保持视觉完美对称。
  *
- * 🔗 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/WorldCup2026.js
+ * 🔗 引用：https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/WorldCup2026.js
  * ⏱️ 更新时间: 2026.07.01 23:23
  * ==========================================
  */

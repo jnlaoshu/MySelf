@@ -1,7 +1,7 @@
 /**
  * ==========================================
- * 🌐 网络信息 (Network Info) 小组件
- * * ✨ 【功能概览】
+ * 网络信息 （Network Info） 小组件
+ * * 【功能概览】
  * • 三尺寸自适应统一规范：
  * - 小号：无测速极简版，正文11px、标题12px对标黄历小号。标题左对齐，优化并拉大行间距。
  * - 中号：经典双列展示，左侧标签定宽 52，经典黄历风格。
@@ -10,7 +10,7 @@
  * • 测速模块：双向实时网速测试；双轨测速胶囊底座 (仅中/大号启用)。
  * • 稳健防护：3.5秒全局超时熔断机制，杜绝假死白屏。
  *
- * 🔗 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/NetworkInfo.js
+ * 🔗 引用：https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/NetworkInfo.js
  * ⏱️ 更新时间: 2026.03.30 10:00
  * ==========================================
  */

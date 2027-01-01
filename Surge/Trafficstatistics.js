@@ -1,6 +1,7 @@
-// 流量统计𝐔𝐑𝐋： https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Surge/Trafficstatistics.js
-// 𝐅𝐫𝐨𝐦：https://raw.githubusercontent.com/fishingworld/something/main/PanelScripts/trafficstatistics.js
-// 𝐔𝐩𝐝𝐚𝐭𝐞：2022.05.27 14:00
+// 流量统计
+// 引用： https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Surge/Trafficstatistics.js
+// 来源：https://raw.githubusercontent.com/fishingworld/something/main/PanelScripts/trafficstatistics.js
+// 更新：2022-05-27
 
 /*
 [Script]

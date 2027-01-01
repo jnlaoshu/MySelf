@@ -1,8 +1,8 @@
 /**
  * ==========================================
- * 📌 服务器监控 (Server Monitor) 小组件
+ * 服务器监控 （Server Monitor） 小组件
  *
- * ✨ 主要功能：
+ * 主要功能：
  * • 多尺寸自适应：支持小号（4列极简）、中号（2×2经典）、大号（2×2增强）三种屏幕布局。
  * • 实时硬件监控：通过 SSH 协议硬件直连，获取 CPU、内存、磁盘、网络吞吐、温度及系统负载。
  * • 容器状态监控：大中号面板额外集成 Docker 活跃容器数量（🐳）实时追踪。
@@ -11,7 +11,7 @@
  * • 容灾容错引擎：内置连接失败异常捕获、指数退避重试与请求防抖机制。
  * • 物理级 UI 对齐：采用底层定高容器与弹性占位隔离方案，实现跨端渲染的像素级防错位对齐。
  *
- * 🔗 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/ServerMonitor.js
+ * 🔗 引用：https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/ServerMonitor.js
  * ⏱️ 更新时间: 2026.03.31 10:00
  * ==========================================
  */

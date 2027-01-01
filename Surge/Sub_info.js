@@ -1,7 +1,7 @@
  // 𝐒𝐮𝐫𝐠𝐞𝐏𝐫𝐨 机场信息
- // 𝐔𝐑𝐋： https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Surge/Sub_info.js
- // 𝐅𝐫𝐨𝐦：https://raw.githubusercontent.com/mieqq/mieqq/master/sub_info.js
- // 𝐔𝐩𝐝𝐚𝐭𝐞：2022.06.13 09:10
+ // 引用： https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Surge/Sub_info.js
+ // 来源：https://raw.githubusercontent.com/mieqq/mieqq/master/sub_info.js
+ // 更新：2022-06-13
  
 /*
 Surge配置参考注释,感谢@congcong.

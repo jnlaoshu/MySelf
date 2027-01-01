@@ -1,7 +1,7 @@
 /*
- * 今日黄历&节假日倒数（含成都义教段学校特定日期）
- * URL： https://raw.githubusercontent.com/jnlaoshu/MySelf/refs/heads/main/Script/Almanac.js
- * 更新：2026.03.12 15:42
+ * 今日黄历与节假日倒数（含成都义教段学校特定日期）
+ * 引用：https://raw.githubusercontent.com/jnlaoshu/MySelf/refs/heads/main/Script/Almanac.js
+ * 更新：2026-03-12
  */
 
 (async () => {

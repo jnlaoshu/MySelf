@@ -1,6 +1,7 @@
-// Surge启动时长面板𝐔𝐑𝐋：https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Surge/StartTime.js
-// 𝐅𝐫𝐨𝐦：https://github.com/smartmimi/conf/blob/master/surge/functionstatus.js
-// 𝐔𝐩𝐝𝐚𝐭𝐞：2023.05.06 09:00
+// Surge 启动时长面板
+// 引用：https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Surge/StartTime.js
+// 来源：https://github.com/smartmimi/conf/blob/master/surge/functionstatus.js
+// 更新：2023-05-06
 
 /*
 [Script]

@@ -1,8 +1,8 @@
 /**
  * ==========================================
- * 🌐 网络雷达 (NetRadar) 小组件
+ * 网络雷达 （NetRadar） 小组件
  * 
- * ✨ 【功能概览】
+ * 【功能概览】
  * • 三尺寸自适应独立排版：
  *   - 小号：极简美学布局。标题单行自适应防换行；底部独创极简版媒体与 AI 解锁状态（简称+国旗）。
  *   - 中号：清爽参数面板。时间指示器置顶右侧；完美拉大行间距提升呼吸感；精准呈现流媒体与 AI 解锁状况。
@@ -11,7 +11,7 @@
  * • 智能解析：突破代理工具嵌套层级，精准获取节点协议；引入专属策略地图（POLICY_REGION）智能映射解锁国旗。
  * • 稳健防护：针对 Fallback 策略组深度调优 AI 并发熔断机制，显著提升 ChatGPT 探测成功率。
  *
- * 🔗 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/NetRadar.js
+ * 🔗 引用：https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/NetRadar.js
  * ⏱️ 更新时间: 2026.12.19 12:32
  * ==========================================
  */

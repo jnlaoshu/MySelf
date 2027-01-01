@@ -1,7 +1,7 @@
 # ==========================================
-# 📌 模块名称: 服务器监控 (Server Monitor) 单组件配置
-# ✨ 主要功能: 提供服务器监控面板的可视化配置。支持配置多达 5 台服务器的 SSH 硬件直连，可控制轮播频率、断开重试容错等高级设定。
-# 🔗 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/ServerMonitor.yaml
+# 名称：服务器监控 （Server Monitor） 单组件配置
+# 功能：提供服务器监控面板的可视化配置。支持配置多达 5 台服务器的 SSH 硬件直连，可控制轮播频率、断开重试容错等高级设定。
+# 🔗 引用：https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/ServerMonitor.yaml
 # ⏱️ 更新时间: 2026.03.31 10:00
 # ==========================================
 
@@ -35,7 +35,7 @@ env_schema:
     name: 🏷️ 服务器 1 名称
     default_value: "Oracle"
   SSH_SERVER_1_HOST:
-    name: 🌐 服务器 1 IP/域名
+    name: 服务器 1 IP/域名
     default_value: ""
   SSH_SERVER_1_PORT:
     name: 🔌 服务器 1 端口
@@ -57,7 +57,7 @@ env_schema:
     description: "留空则不启用该节点"
     default_value: ""
   SSH_SERVER_2_HOST:
-    name: 🌐 服务器 2 IP/域名
+    name: 服务器 2 IP/域名
     default_value: ""
   SSH_SERVER_2_PORT:
     name: 🔌 服务器 2 端口

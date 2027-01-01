@@ -1,7 +1,7 @@
  // 节假日信息
- // 𝐔𝐑𝐋： https://raw.githubusercontent.com/jnlaoshu/MySelf/refs/heads/main/Script/TimeCard.js
- // 𝐅𝐫𝐨𝐦：https://raw.githubusercontent.com/smartmimi/conf/master/surge/timecard.js
- // 𝐔𝐩𝐝𝐚𝐭𝐞：2025.10.09 11:00
+ // 引用： https://raw.githubusercontent.com/jnlaoshu/MySelf/refs/heads/main/Script/TimeCard.js
+ // 来源：https://raw.githubusercontent.com/smartmimi/conf/master/surge/timecard.js
+ // 更新：2025-10-09
 
 var tlist = {
   1: ["元旦节", "2026-01-01", "新年到来万象新，愿君福寿常在心。事业腾飞皆如意，家和万事喜盈门。"],

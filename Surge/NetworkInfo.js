@@ -1,7 +1,7 @@
 // 𝐒𝐮𝐫𝐠𝐞𝐏𝐫𝐨 网络信息详情面板
- // 𝐔𝐑𝐋： https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Surge/NetworkInfo.js
- // 𝐅𝐫𝐨𝐦：https://github.com/Nebulosa-Cat/Surge/blob/main/Panel/Network-Info/net-info-panel.js
- // 𝐔𝐩𝐝𝐚𝐭𝐞：2025.02.15 18:15
+ // 引用： https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Surge/NetworkInfo.js
+ // 来源：https://github.com/Nebulosa-Cat/Surge/blob/main/Panel/Network-Info/net-info-panel.js
+ // 更新：2025-02-15
  
 /*
 [Script]

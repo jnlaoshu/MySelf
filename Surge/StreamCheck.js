@@ -1,6 +1,7 @@
-// 流媒体解锁检测 𝐔𝐑𝐋： https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Surge/StreamCheck.js
-// 𝐅𝐫𝐨𝐦： https://raw.githubusercontent.com/LucaLin233/Luca_Conf/main/Surge/JS/stream-all.js
-// 𝐔𝐩𝐝𝐚𝐭𝐞：2022.05.30 15:30
+// 流媒体可用性检测
+// 引用： https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Surge/StreamCheck.js
+// 来源： https://raw.githubusercontent.com/LucaLin233/Luca_Conf/main/Surge/JS/stream-all.js
+// 更新：2022-05-30
 
 /*
 [Script]

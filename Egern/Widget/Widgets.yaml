@@ -1,8 +1,8 @@
 # ==========================================
-# 📌 模块名称: Egern 桌面小组件合集
-# ✨ 主要功能: 提供全套小组件的全局可视化配置入口。完美适配最新版底层 JS 的各项高阶能力，包含黄历定制、时光倒数（防调休）、专属纪念日、全国油价定位及高可用多节点 SSH 服务器监控。
-# 🔗 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/Widgets.yaml
-# ⏱️ 更新时间: 2026.12.19 12:31
+# 名称：Egern 桌面小组件合集
+# 功能：全套小组件的统一配置入口，含黄历、时光倒数、专属纪念日、全国油价与多节点 SSH 服务器监控。
+# 引用：https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/Widgets.yaml
+# 更新：2026-12-19
 # ==========================================
 
 name: "Egern 桌面小组件合集"
@@ -39,7 +39,7 @@ env_schema:
 
   # ── [时光倒数] 节假日控制区 ──────────────────────────────────────────────
   PINNED_HOLIDAY:
-    name: ✨ [倒数] 始终置顶节假日
+    name: [倒数] 始终置顶节假日
     description: "高亮置顶的节日名称，多个用英文逗号分隔"
     default_value: "高考"
 

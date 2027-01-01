@@ -1,7 +1,7 @@
-/*流媒体解锁检测
- * 𝐔𝐑𝐋： https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Script/Stream.js
+/* 流媒体可用性检测
+ * 引用： https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Script/Stream.js
 
- * 由@LucaLin233编写
+ * 作者：LucaLin233
  * 原脚本地址：https://raw.githubusercontent.com/LucaLin233/Luca_Conf/main/Surge/JS/stream-all.js
  * 由@Rabbit-Spec修改:https://github.com/Rabbit-Spec/Surge/blob/Master/Module/Panel/Stream-All/Moore/Stream-All.js
  * 更新日期：2024.06.01

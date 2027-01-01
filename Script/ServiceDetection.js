@@ -1,7 +1,7 @@
 /* =========================================================
- * 流媒体&AI服务解锁检测
- * 修改自： https://github.com/ByteValley/NetTool/blob/main/Scripts/Panel/network_info.js
- * 2025.12.15 12:30
+ * 流媒体与 AI 服务可用性检测
+ * 修改自：https://github.com/ByteValley/NetTool/blob/main/Scripts/Panel/network_info.js
+ * 2025-12-15
  * ========================================================= */
 
 const CONSTS = Object.freeze({
@@ -14,7 +14,7 @@ const CONSTS = Object.freeze({
 // --- I18n & Resources ---
 const SD_STR = {
   "zh-Hans": {
-    panelTitle: "流媒体&AI服务解锁检测",
+    panelTitle: "流媒体与 AI 服务可用性检测",
     policy: "节点策略",
     unlocked: "已解锁",
     partialUnlocked: "部分解锁",

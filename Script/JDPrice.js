@@ -1,8 +1,8 @@
 /*
  * 京东比价
  
-* 源自：https://raw.githubusercontent.com/wf021325/qx/master/js/jd_price.js
-* 🔗 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/refs/heads/main/Script/JDPrice.js
+* 来源：https://raw.githubusercontent.com/wf021325/qx/master/js/jd_price.js
+* 引用：https://raw.githubusercontent.com/jnlaoshu/MySelf/refs/heads/main/Script/JDPrice.js
 * ⏱️ 更新时间: 2026.08.10 09:15
  
 * 首次使用请打开【慢慢买】APP，点击【我的】，提示【获取ck成功🎉】方可正常比价

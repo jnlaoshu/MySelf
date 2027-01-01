@@ -1,7 +1,7 @@
- // 中国电信Telecom流量信息
- // 𝐔𝐑𝐋： https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Script/Telecom.js
- // 𝐅𝐫𝐨𝐦：https://github.com/mieqq/mieqq/blob/master/telecom.js
- // 𝐔𝐩𝐝𝐚𝐭𝐞：2024.05.09 16:10
+ // 中国电信流量信息
+ // 引用： https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Script/Telecom.js
+ // 来源：https://github.com/mieqq/mieqq/blob/master/telecom.js
+ // 更新：2024-05-09
 
 /*
 #先从网页登陆一下：e.189.cn
