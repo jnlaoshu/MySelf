@@ -1,18 +1,12 @@
 # 规则名称: Netflix
-# 规则统计: 1157
-# 规则来源: blackmatrix7/ios_rule_script
+# 规则统计: 1149
+# 规则来源: v2fly/domain-list-community（域名）, blackmatrix7 冻结 IP 段
 # 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Netflix.yaml
-# 更新时间: 2026-08-15 12:15:05
+# 更新时间: 2027-01-01 19:51:56
 
 no_resolve: true
-domain_set:
-- e13252.dscg.akamaiedge.net
-- h-netflix.online-metrix.net
-- netflix.com.edgesuite.net
 domain_suffix_set:
-- cookielaw.org
 - fast.com
-- flxvpn.net
 - netflix.ca
 - netflix.com
 - netflix.com.au
@@ -38,13 +32,11 @@ domain_suffix_set:
 - nflxsearch.net
 - nflxso.net
 - nflxvideo.net
-- onetrust.com
-- us-west-2.amazonaws.com
-domain_keyword_set:
-- apiproxy-device-prod-nlb-
-- dualstack.apiproxy-
-- dualstack.ichnaea-web-
-- netflixdnstest
+domain_regex_set:
+- (^|\.)apiproxy-device-prod-nlb-.+\.amazonaws\.com$
+- (^|\.)apiproxy-website-nlb-prod-.+\.amazonaws\.com$
+- (^|\.)dualstack\.apiproxy-.+\.amazonaws\.com$
+- (^|\.)dualstack\.ichnaea-web-.+\.amazonaws\.com$
 ip_cidr_set:
 - 103.87.204.0/22
 - 107.23.255.0/26
@@ -1166,5 +1158,3 @@ ip_cidr6_set:
 - 2620:10c:7000::/44
 - 2a00:86c0::/32
 - 2a03:5640::/32
-user_agent_set:
-- Argo*
