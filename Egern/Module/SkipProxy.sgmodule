@@ -1,0 +1,11 @@
+#!name=跳过代理与真实IP列表
+#!desc=银行/银联/微信/PT外站/Oracle 绕过隧道，登录类域名返回真实 IP。2027-01-02 自建，合并 mieqq skip-proxy-lists。
+#!author=laoshu
+#!homepage=https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Module/SkipProxy.sgmodule
+
+[Rule]
+DOMAIN,msmp.abchina.com.cn,REJECT
+
+[General]
+skip-proxy = %APPEND% *.cmbc.com.cn,*.psbc.com,*.cgbchina.com.cn,*.cmbchina.com,*.citicbank.com,*.ecitic.com,*.cib.com.cn,*.bocd.com.cn,*.abchina.com.cn,*.icbc.com.cn,*.pingan.com,*.spdb.com.cn,*.ccb.com,*.boc.cn,*.bankcomm.com,*.snccb.com,*.unionpay.com,*.unionpayintl.com,*.unionpaysecure.com,*.95516.com,*.95516.net,*.abchina.com,*.cebbank.com,*.cmbimg.com,*.cmbimg.cn,*.cmbt.cn,*.bankofchina.com,*.icbc-ltd.com,*.qpic.cn,*.gtimg.cn,*.gtimg.com,*.qlogo.cn,*.tc.qq.com,*.wx.qq.com,*.wechat.com,*.weixin.com,*.video.qq.com,*.hdbits.org,*.broadcasthe.net,*.passthepopcorn.me,*.byr.pt,*.oracle.com,*.oraclecloud.com,*.cybersource.com,*.online-metrix.net,www.baidu.com,yunbusiness.ccb.com,wxh.wo.cn,gate.lagou.com,www.shanbay.com,id6.me,www.163.com
+always-real-ip = %APPEND% easy-login.10099.com.cn,*-update.xoyocdn.com,id6.me,open.e.189.cn,*.lan,*.local,*.home.arpa,*.tailscale.net,*.apple-dns.net,*.safebrowsing.apple,setup.icloud.com,*.push.apple.com,ocsp.apple.com,ocsp2.apple.com,find.synology.com,*.synology.me,*.myqcloud.com,*.myqnapcloud.com,*.routerlogin.net,*.unifi.ui.com,*.gl-inet.com,router.asus.com,*.battle.net,*.blzstatic.cn,*.battlenet.com,*.battlenet.com.cn,*.xboxlive.com,xbox.*.microsoft.com,*.stun.playstation.net,*.srv.nintendo.net,*.msftncsi.com,*.msftconnecttest.com,*.epicgames.com,*.riotgames.com,*.steampowered.com,*.steamcommunity.com,*.steamstatic.com,*.nvidia.com,*.oracle.com,*.oraclecloud.com,*.cybersource.com,*.online-metrix.net,*.hdbits.org,*.broadcasthe.net,*.passthepopcorn.me,*.byr.pt,*.cmbc.com.cn,*.psbc.com,*.cgbchina.com.cn,*.cmbchina.com,*.citicbank.com,*.ecitic.com,*.cib.com.cn,*.bocd.com.cn,*.abchina.com.cn,*.icbc.com.cn,*.pingan.com,*.spdb.com.cn,*.ccb.com,*.boc.cn,*.bankcomm.com,*.snccb.com,*.unionpay.com,*.unionpayintl.com,*.unionpaysecure.com,*.95516.com,*.95516.net,*.abchina.com,*.cebbank.com,*.cmbimg.com,*.cmbimg.cn,*.cmbt.cn,*.bankofchina.com,*.icbc-ltd.com,*.qpic.cn,*.gtimg.cn,*.gtimg.com,*.qlogo.cn,*.qq.com,*.servicewechat.com,*.tenpay.com,*.wechat.com,*.weixin.com
