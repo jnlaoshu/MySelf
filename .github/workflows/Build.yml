@@ -1,6 +1,8 @@
 # =============================================================================
 # 工作流：Egern 规则自动构建
 # 更新：2026.12.19（actions 版本统一 checkout v5 / setup-python v6）
+# 注意：上游 blackmatrix7/ios_rule_script 已于 2026-11-28 归档冻结（最后提交 2026-10-27），
+#       本工作流仍可拉取但内容不再更新，替代上游迁移待定（2027.01.01 核查）。
 #
 # 主要功能：
 #   - 合并 AdGuard DNS Filter + AdRules + AWAvenue 生成 AdBlock.yaml
