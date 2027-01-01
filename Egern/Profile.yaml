@@ -21,7 +21,6 @@ vif_only: true
 block_quic: true
 close_connections_on_policy_change: true
 bypass_tunnel_proxy:
-- '*.cebank.com'
 - '*.cmbc.com.cn'
 - '*.psbc.com'
 - '*.cgbchina.com.cn'
@@ -442,7 +441,6 @@ real_ip_domains:
 - '*.broadcasthe.net'
 - '*.passthepopcorn.me'
 - '*.byr.pt'
-- '*.cebank.com'
 - '*.cmbc.com.cn'
 - '*.psbc.com'
 - '*.cgbchina.com.cn'
@@ -741,7 +739,6 @@ rules:
     policy: DIRECT
 
 - domain_suffix:
-    match: cebank.com
     policy: DIRECT
 - domain_suffix:
     match: cmbc.com.cn
@@ -1069,7 +1066,6 @@ mitm:
     - '*.passthepopcorn.me'
     - '*.byr.pt'
 
-    - '*.cebank.com'
     - '*.cmbc.com.cn'
     - '*.psbc.com'
     - '*.cgbchina.com.cn'
