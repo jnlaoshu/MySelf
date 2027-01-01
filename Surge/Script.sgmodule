@@ -56,9 +56,6 @@ DOMAIN,adshows.21cn.com,REJECT
 URL-REGEX,^https?:\/\/api\.(pinduoduo|yangkeduo)\.com\/api\/cappuccino\/splash,REJECT
 
 [Script]
-# > Nicegram会员 restore-access.indream.app
-# [2027-01-01 已停用：仓库无此脚本文件] Nicegram会员 = type=http-request,pattern=^https?:\/\/restore-access\.indream\.app\/restoreAccess\?id=\w+$,requires-body=0,max-size=0,script-path=https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Script/Nicegram.js,script-update-interval=0
-
 # > notability notability.com,
 notability = type=http-response ^https:\/\/notability\.com\/subscriptions script-path=https://raw.githubusercontent.com/PoetryU/Scientist/master/Scripts/notabilityvip.js, tag=notability,request-body=true
 
@@ -78,14 +75,8 @@ Revenuecat = type=http-response,pattern=https:\/\/api\.revenuecat\.com,requires-
 # > 京东App 历史价格 api.m.jd.com,
 京东历史价格 = type=http-response,requires-body=1,pattern=^https?://api\.m\.jd\.com/client\.action\?functionId=(wareBusiness|serverConfig|basicConfig),script-path=https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Script/JDPrice.js
 
-# > 美图秀秀 api.xiuxiu.meitu.com, h5.xiuxiu.meitu.com,
-# [2027-01-01 已停用：仓库无此脚本文件] 美图秀秀 = type=http-response,requires-body=1,max-size=0,pattern=^https?://(api|h5).xiuxiu.meitu.com/(?!(v\d/feed/|v\d/search/|v\d/channel/)),script-path=https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Script/MeiTuXiuXiu.js
-
 # > 美团外卖去开屏广告 by blackmatrix7
 美团外卖去开屏广告 = type=http-response,requires-body=1,max-size=0,pattern=^https?:\/\/wmapi\.meituan\.com\/api\/v\d+\/loadInfo?,script-path=https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/script/startup/startup.js
-
-# > 扫描全能王高级会员 ap*.intsig.net,
-# [2027-01-01 已停用：仓库无此脚本文件] 扫描全能王高级会员 = requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Script/CamScanner.js,type=http-response,pattern=https:\/\/(api|api-cs)\.intsig\.net\/purchase\/cs\/query_property\?,script-update-interval=0
 
 # > 微信去广告
 http-response ^https?:\/\/mp\.weixin\.qq\.com\/mp\/getappmsgad requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/NobyDa/Script/master/QuantumultX/File/Wechat.js
@@ -103,4 +94,4 @@ http-response ^https?:\/\/mp\.weixin\.qq\.com\/mp\/getappmsgad requires-body=1,m
 有道云笔记VIP = type=http-response,  https://note.youdao.com/yws/(mapi/payment|api/self) script-path=https://raw.githubusercontent.com/Alex0510/Eric/master/surge/Script/ydybj.js, requires-body=true, timeout=10, tag=有道云笔记VIP
 
 [MITM]
-hostname =  %INSERT% mbd.baidu.com,*.ximalaya.com,gab.122.gov.cn, api.m.jd.com,ms.jr.jd.com, wallet.95516.com, api-access.pangolin-sdk-toutiao.com,dm.toutiao.com,*.oray.com,*.orayimg.com, api.pinduoduo.com,*.meituan.net, *.meituan.com, restore-access.indream.app,notability.com,api.vuevideo.net,vsco.co, api.revenuecat.com, boxer.baidu.com, api.m.jd.com,h5.xiuxiu.meitu.com, api.xiuxiu.meitu.com,wmapi.meituan.com,ap*.intsig.net, mp.weixin.qq.com, security.wechat.com, weixin110.qq.com,note.youdao.com
+hostname =  %INSERT% mbd.baidu.com,*.ximalaya.com,gab.122.gov.cn, api.m.jd.com,ms.jr.jd.com, wallet.95516.com, api-access.pangolin-sdk-toutiao.com,dm.toutiao.com,*.oray.com,*.orayimg.com, api.pinduoduo.com,*.meituan.net, *.meituan.com, notability.com,api.vuevideo.net,vsco.co, api.revenuecat.com, boxer.baidu.com, api.m.jd.com,wmapi.meituan.com,mp.weixin.qq.com, security.wechat.com, weixin110.qq.com,note.youdao.com

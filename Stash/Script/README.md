@@ -19,10 +19,6 @@
 
 * [YouTube去广告]https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Stash/Script/YouTubeAdblock.stoverride
 
-* [酷我音乐] https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Stash/Script/KuWoMusic.stoverride
-
-* [全能扫描王] https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Stash/Script/CamScanner.stoverride
-
 * [有道云笔记VIP] https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Stash/Script/Youdao.stoverride
 
 * [iRingo for Apple Weather] https://raw.githubusercontent.com/VirgilClyne/iRingo/main/stoverride/Weather.stoverride
