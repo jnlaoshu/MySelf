@@ -62,6 +62,7 @@ bypass_tunnel_proxy:
 - '*.hdbits.org'
 - '*.broadcasthe.net'
 - '*.passthepopcorn.me'
+- '*.byr.pt'  # 校园网 IPv6 直连：绕过隧道走系统路由（见规则处注释）
 hijack_dns:
 - '*:53'
 
@@ -440,6 +441,7 @@ real_ip_domains:
 - '*.hdbits.org'
 - '*.broadcasthe.net'
 - '*.passthepopcorn.me'
+- '*.byr.pt'
 - '*.cebank.com'
 - '*.cmbc.com.cn'
 - '*.psbc.com'
@@ -709,9 +711,13 @@ policy_groups:
 
 # 五、分流规则（自上而下首个命中生效）
 rules:
+# byr.pt 只有 AAAA 无 A，用户本意校园网 IPv6 直连：DIRECT+bypass+real_ip+MITM excludes 四件套，
+# hosts 钉 AAAA。主配置 ipv6:false（官方文档仅述「是否启用 IPv6」，未述 DIRECT 例外），
+# 靠 bypass 绕过隧道走系统 IPv6 路由；若校园网仍不通，最小改动是临时改 ipv6:true 再测
+# （v11 曾开 ipv6 实测不行，但当时规则走 Proxy，与本次直连组合不同，需重新真机验证）。
 - domain_suffix:
     match: byr.pt
-    policy: Proxy
+    policy: DIRECT
 - domain_suffix:
     match: hdbits.org
     policy: DIRECT
@@ -1061,6 +1067,7 @@ mitm:
     - '*.hdbits.org'
     - '*.broadcasthe.net'
     - '*.passthepopcorn.me'
+    - '*.byr.pt'
 
     - '*.cebank.com'
     - '*.cmbc.com.cn'
