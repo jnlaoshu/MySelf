@@ -1,18 +1,20 @@
 # =============================================================================
 # 工作流：Egern 规则自动构建
-# 更新：2026.12.19（actions 版本统一 checkout v5 / setup-python v6）
-# 注意：上游 blackmatrix7/ios_rule_script 已于 2026-11-28 归档冻结（最后提交 2026-10-27）。
-#       2027.01.01 起分三批迁至 v2fly/domain-list-community（+Loyalsoldier geoip/Sukka）：
-#       三批迁移完成：14 组 + AIGC 换源已切 v2fly 多源；Direct/Apple/WeChat/BlockHttpDNS/YouTubeMusic 五组口径不同，保留冻结同步待单独评估。
+# 更新：2027-01-01（规则上游三批迁移完成；Actions 版本 checkout v5 / setup-python v6）
+# 上游状态：blackmatrix7/ios_rule_script 已于 2026-11-28 归档冻结（最后提交 2026-10-27）。
+#       14 组规则与 AIGC 已迁至 v2fly/domain-list-community 多源（另加 Loyalsoldier geoip、SukkaW 等）；
+#       Direct、Apple、WeChat、BlockHttpDNS、YouTubeMusic 五组口径不同，保留 blackmatrix7 冻结同步，待单独评估；
+#       Telegram 为 blackmatrix7（冻结）与 SukkaW 合并。
 # 定时：北京时间每天 06:17（cron 17 22 * * * UTC），Convert 随 Build 成功后分发。
 #
 # 主要功能：
 #   - 合并 AdGuard DNS Filter + AdRules + AWAvenue 生成 AdBlock.yaml
-#   - 自动检测 Egern/Rule 目录下现有 YAML（排除 AdBlock / AIGC / Telegram），
-#     隐式认领并同步 blackmatrix7 对应规则
-#   - 多源合并 AIGC / Telegram
-#   - 支持 Manual/*.txt 手动追加规则，Manual/*.exclude.txt 排除规则
-#     （Manual/AdBlock.txt 只接受 DOMAIN,，其余类型直接报错）
+#   - 已切组从 v2fly/domain-list-community 生成（Lan、Twitter 另加 Loyalsoldier geoip；
+#     Netflix 只换域名，IP 段保留 blackmatrix7 冻结版）
+#   - 未切五组隐式认领并同步 blackmatrix7 冻结版对应规则
+#   - 多源合并 AdBlock、AIGC、Telegram
+#   - 支持 Egern/Rule/Manual/*.txt 手动追加规则、*.exclude.txt 排除规则
+#     （Manual/AdBlock.txt 只接受 DOMAIN, 开头的行，其余类型直接报错）
 #   - 支持 Surge classical / payload YAML / Egern grouped Rule Set YAML
 #   - 输出符合 Egern Rule Set 格式的分组 YAML
 #   - 正确处理 no_resolve（含一致性检测；GEOIP 与其他 IP 类型统一清洗）
@@ -1195,25 +1197,25 @@ jobs:
           BRANCH = os.environ.get("GITHUB_REF_NAME", "main")
 
           SOURCE_MAP = {
-              "AdBlock": "AdGuard DNS Filter, AdRules, AWAvenue",
-              "AIGC": "v2fly/domain-list-community, ConnersHua, Repcz, SukkaW",
-              "Telegram": "blackmatrix7, SukkaW",
+              "AdBlock": "AdGuard DNS Filter、AdRules、AWAvenue",
+              "AIGC": "v2fly/domain-list-community、ConnersHua、Repcz、SukkaW",
+              "Telegram": "blackmatrix7（冻结）、SukkaW",
               "Bing": "v2fly/domain-list-community",
               "Disney": "v2fly/domain-list-community",
               "GitHub": "v2fly/domain-list-community",
               "HBO": "v2fly/domain-list-community",
               "Instagram": "v2fly/domain-list-community",
-              "Lan": "v2fly/domain-list-community, Loyalsoldier geoip",
+              "Lan": "v2fly/domain-list-community、Loyalsoldier geoip",
               "PayPal": "v2fly/domain-list-community",
               "Spotify": "v2fly/domain-list-community",
               "TikTok": "v2fly/domain-list-community",
-              "Twitter": "v2fly/domain-list-community, Loyalsoldier geoip",
+              "Twitter": "v2fly/domain-list-community、Loyalsoldier geoip",
               "YouTube": "v2fly/domain-list-community",
               "Google": "v2fly/domain-list-community",
               "Microsoft": "v2fly/domain-list-community",
-              "Netflix": "v2fly/domain-list-community（域名）, blackmatrix7 冻结 IP 段",
+              "Netflix": "v2fly/domain-list-community（域名）；blackmatrix7 冻结 IP 段",
           }
-          DEFAULT_SOURCE = "blackmatrix7/ios_rule_script"
+          DEFAULT_SOURCE = "blackmatrix7/ios_rule_script（已归档冻结）"
 
           HEADER_PREFIXES = (
               "# 规则名称:", "# 规则统计:", "# 规则来源:",
