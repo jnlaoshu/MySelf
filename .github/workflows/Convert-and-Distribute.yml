@@ -2,7 +2,7 @@
 # 工作流：规则转换与多平台分发
 # 更新：2026.12.19（改为 Build 成功后触发分发；依赖钉版本）
 # 注意：blackmatrix7 已于 2026-11-28 归档冻结。2027.01.01 起分三批迁 v2fly：
-#       已切组由 Egern 版转换分发，未切组仍下载 blackmatrix7 原生列表。
+#       已切组（第一批 11 组 + Google/Microsoft/Netflix）由 Egern 版转换分发，未切组仍下载冻结版。
 #
 # 功能：
 #   - 已切 v2fly 组与 AdBlock、AIGC、Telegram 由 Egern 版转换分发到各平台
@@ -94,13 +94,17 @@ jobs:
               "TikTok": "v2fly/domain-list-community",
               "Twitter": "v2fly/domain-list-community, Loyalsoldier geoip",
               "YouTube": "v2fly/domain-list-community",
+              "Google": "v2fly/domain-list-community",
+              "Microsoft": "v2fly/domain-list-community",
+              "Netflix": "v2fly/domain-list-community（域名）, blackmatrix7 冻结 IP 段",
           }
           DEFAULT_SOURCE = "blackmatrix7/ios_rule_script"
 
           # 仅以下规则进行转换，其余规则直接下载 blackmatrix7 原生列表
           CONVERT_RULES = {"AdBlock", "AIGC", "Telegram",
                            "Bing", "Disney", "GitHub", "HBO", "Instagram", "Lan",
-                           "PayPal", "Spotify", "TikTok", "Twitter", "YouTube"}
+                           "PayPal", "Spotify", "TikTok", "Twitter", "YouTube",
+                           "Google", "Microsoft", "Netflix"}
 
           PLATFORM_PREFIX_MAP = {
               "Surge": {
@@ -500,6 +504,9 @@ jobs:
               "TikTok": "v2fly/domain-list-community",
               "Twitter": "v2fly/domain-list-community, Loyalsoldier geoip",
               "YouTube": "v2fly/domain-list-community",
+              "Google": "v2fly/domain-list-community",
+              "Microsoft": "v2fly/domain-list-community",
+              "Netflix": "v2fly/domain-list-community（域名）, blackmatrix7 冻结 IP 段",
           }
           DEFAULT_SOURCE = "blackmatrix7/ios_rule_script"
 

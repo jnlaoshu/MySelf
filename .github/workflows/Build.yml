@@ -3,7 +3,7 @@
 # 更新：2026.12.19（actions 版本统一 checkout v5 / setup-python v6）
 # 注意：上游 blackmatrix7/ios_rule_script 已于 2026-11-28 归档冻结（最后提交 2026-10-27）。
 #       2027.01.01 起分三批迁至 v2fly/domain-list-community（+Loyalsoldier geoip/Sukka）：
-#       第一批低风险 11 组已切 v2fly；未切组仍同步 blackmatrix7 冻结版。
+#       第一批 11 组、第二批 Google/Microsoft/Netflix 已切 v2fly；未切组仍同步冻结版。
 #
 # 主要功能：
 #   - 合并 AdGuard DNS Filter + AdRules + AWAvenue 生成 AdBlock.yaml
@@ -162,6 +162,10 @@ jobs:
               "TikTok": {"lists": ["tiktok"]},
               "Twitter": {"lists": ["twitter"], "geoip": "twitter"},
               "YouTube": {"lists": ["youtube"]},
+              # 第二批：Google 排除 youtube 列表（两组分开）；Netflix 只换域名，IP 段保留冻结
+              "Google": {"lists": ["google"], "exclude_lists": ["youtube"]},
+              "Microsoft": {"lists": ["microsoft"]},
+              "Netflix": {"lists": ["netflix"], "keep_ip_from_existing": True},
           }
 
           CLASSIFIED_PREFIX_MAP = {
@@ -860,6 +864,18 @@ jobs:
                       for cidr in geoip[cfg["geoip"]]:
                           prefix = "IP-CIDR6" if ":" in cidr else "IP-CIDR"
                           rules.append(f"{prefix},{cidr},no-resolve")
+                  if cfg.get("keep_ip_from_existing"):
+                      # Netflix：geoip 无等价替代，IP 段保留现行冻结版（自持延续，不再更新）
+                      existing_path = RULE_DIR / f"{name}.yaml"
+                      existing = yaml.safe_load(existing_path.read_text(encoding="utf-8-sig"))
+                      kept = 0
+                      for key, prefix in (("ip_cidr_set", "IP-CIDR"), ("ip_cidr6_set", "IP-CIDR6")):
+                          for cidr in (existing or {}).get(key) or []:
+                              rules.append(f"{prefix},{cidr},no-resolve")
+                              kept += 1
+                      print(f"  {name}: kept {kept:,} frozen IP CIDR from existing file")
+                      if kept == 0:
+                          raise RuntimeError(f"{name}: keep_ip_from_existing but no IP in existing file")
                   rules.extend(load_manual_additions(name))
                   rules = apply_exclusions(name, rules)
                   if not rules:
@@ -1183,6 +1199,9 @@ jobs:
               "TikTok": "v2fly/domain-list-community",
               "Twitter": "v2fly/domain-list-community, Loyalsoldier geoip",
               "YouTube": "v2fly/domain-list-community",
+              "Google": "v2fly/domain-list-community",
+              "Microsoft": "v2fly/domain-list-community",
+              "Netflix": "v2fly/domain-list-community（域名）, blackmatrix7 冻结 IP 段",
           }
           DEFAULT_SOURCE = "blackmatrix7/ios_rule_script"
 
