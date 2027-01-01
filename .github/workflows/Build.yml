@@ -1,8 +1,9 @@
 # =============================================================================
 # 工作流：Egern 规则自动构建
 # 更新：2026.12.19（actions 版本统一 checkout v5 / setup-python v6）
-# 注意：上游 blackmatrix7/ios_rule_script 已于 2026-11-28 归档冻结（最后提交 2026-10-27），
-#       本工作流仍可拉取但内容不再更新，替代上游迁移待定（2027.01.01 核查）。
+# 注意：上游 blackmatrix7/ios_rule_script 已于 2026-11-28 归档冻结（最后提交 2026-10-27）。
+#       2027.01.01 起分三批迁至 v2fly/domain-list-community（+Loyalsoldier geoip/Sukka）：
+#       第一批低风险 11 组已切 v2fly；未切组仍同步 blackmatrix7 冻结版。
 #
 # 主要功能：
 #   - 合并 AdGuard DNS Filter + AdRules + AWAvenue 生成 AdBlock.yaml
@@ -75,7 +76,7 @@ jobs:
           GITHUB_EVENT_NAME: ${{ github.event_name }}
         run: |
           set -euo pipefail
-          mkdir -p Egern/Rule .build .cache/sources Manual
+          mkdir -p Egern/Rule .build .cache/sources Egern/Rule/Manual
 
           python3 <<'PY'
           from __future__ import annotations
@@ -100,7 +101,7 @@ jobs:
           # Constants
           # ------------------------------------------------------------------
           RULE_DIR = Path("Egern/Rule")
-          MANUAL_DIR = Path("Manual")
+          MANUAL_DIR = Path("Egern/Rule/Manual")
           CACHE_DIR = Path(".cache/sources")
           REQUEST_TIMEOUT = 45
           USER_AGENT = "Egern-Rule-Builder/3.3"
@@ -143,6 +144,24 @@ jobs:
                   "blackmatrix7|https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Telegram/Telegram.list",
                   "SukkaW|https://ruleset.skk.moe/List/ip/telegram.conf",
               ],
+          }
+
+          # v2fly 迁移（C 方案）：已切组不再同步 blackmatrix7
+          DLC_URL = "https://github.com/v2fly/domain-list-community/releases/latest/download/dlc.dat_plain.yml"
+          GEOIP_URL = "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/geoip.dat"
+          # name -> {"lists": [dlc 列表名], "exclude_lists": [...], "geoip": 分类名或 None}
+          V2FLY_GROUPS = {
+              "Bing": {"lists": ["bing"]},
+              "Disney": {"lists": ["disney"]},
+              "GitHub": {"lists": ["github"]},
+              "HBO": {"lists": ["hbo"]},
+              "Instagram": {"lists": ["instagram"]},
+              "Lan": {"lists": ["private"], "geoip": "private"},
+              "PayPal": {"lists": ["paypal"]},
+              "Spotify": {"lists": ["spotify"]},
+              "TikTok": {"lists": ["tiktok"]},
+              "Twitter": {"lists": ["twitter"], "geoip": "twitter"},
+              "YouTube": {"lists": ["youtube"]},
           }
 
           CLASSIFIED_PREFIX_MAP = {
@@ -721,11 +740,138 @@ jobs:
               print(f"\nAdBlock: {len(merged):,} domains → {state}")
 
           # ------------------------------------------------------------------
+          # 1b. v2fly/domain-list-community 同步（C 方案已切组）
+          # ------------------------------------------------------------------
+          def download_bytes(url: str, use_cache: bool = True) -> bytes:
+              print(f"Downloading: {url}")
+              cp = cache_path(url).with_suffix(".bin")
+              if use_cache and cp.exists() and cp.stat().st_size > 0:
+                  print(f"  Cache hit ({cp.stat().st_size:,} bytes)")
+                  return cp.read_bytes()
+              response = SESSION.get(url, timeout=120)
+              response.raise_for_status()
+              content = response.content
+              if not content:
+                  raise RuntimeError(f"Empty content: {url}")
+              if use_cache:
+                  cp.parent.mkdir(parents=True, exist_ok=True)
+                  cp.write_bytes(content)
+              return content
+
+          def load_dlc_lists() -> dict[str, list[str]]:
+              content = download(DLC_URL, use_cache=USE_CACHE)
+              data = yaml.safe_load(content)
+              if not isinstance(data, dict) or not isinstance(data.get("lists"), list):
+                  raise RuntimeError("dlc.dat_plain.yml structure invalid")
+              lists = {x["name"]: x.get("rules") or [] for x in data["lists"]}
+              if len(lists) < 1000:
+                  raise RuntimeError(f"dlc lists too few: {len(lists)}")
+              print(f"  dlc lists: {len(lists):,}")
+              return lists
+
+          def dlc_rules(cfg: dict, lists: dict[str, list[str]]) -> list[str]:
+              # 属性全部保留（含 @cn/@ads），与原 blackmatrix7 口径一致
+              excluded: set[str] = set()
+              for n in cfg.get("exclude_lists", []):
+                  if n not in lists:
+                      raise RuntimeError(f"dlc exclude list missing: {n}")
+                  for entry in lists[n]:
+                      excluded.add(entry.partition(":@")[0].lower())
+              rules: list[str] = []
+              for n in cfg["lists"]:
+                  if n not in lists:
+                      raise RuntimeError(f"dlc list missing: {n}")
+                  for entry in lists[n]:
+                      main = entry.partition(":@")[0].strip()
+                      if not main or main.lower() in excluded:
+                          continue
+                      if main.startswith("full:"):
+                          rules.append(f"DOMAIN,{main[5:].lower()}")
+                      elif main.startswith("domain:"):
+                          rules.append(f"DOMAIN-SUFFIX,{main[7:].lower()}")
+                      elif main.startswith("keyword:"):
+                          rules.append(f"DOMAIN-KEYWORD,{main[8:].lower()}")
+                      elif main.startswith("regexp:"):
+                          rules.append(f"DOMAIN-REGEX,{main[7:]}")
+                      else:
+                          rules.append(f"DOMAIN-SUFFIX,{main.lower()}")
+              return rules
+
+          def load_geoip_categories(wanted: set[str]) -> dict[str, list[str]]:
+              # Loyalsoldier geoip.dat（V2Ray protobuf 格式）最小解析，只取需要的分类
+              data = download_bytes(GEOIP_URL, use_cache=USE_CACHE)
+              def varint(b: bytes, i: int) -> tuple[int, int]:
+                  shift = val = 0
+                  while True:
+                      x = b[i]; i += 1; val |= (x & 0x7F) << shift
+                      if not x & 0x80:
+                          return val, i
+                      shift += 7
+              def fields(b: bytes):
+                  i = 0
+                  while i < len(b):
+                      tag, i = varint(b, i)
+                      num, wt = tag >> 3, tag & 7
+                      if wt == 0:
+                          v, i = varint(b, i); yield num, v
+                      elif wt == 2:
+                          ln, i = varint(b, i); yield num, b[i:i + ln]; i += ln
+                      else:
+                          raise RuntimeError(f"geoip protobuf wire type {wt}")
+              result: dict[str, list[str]] = {}
+              for _num, entry in fields(data):
+                  code = None
+                  cidrs: list[str] = []
+                  for n2, v2 in fields(entry):
+                      if n2 == 1:
+                          code = v2.decode()
+                          if code.lower() not in wanted:
+                              break
+                      elif n2 == 2:
+                          ip = prefix = None
+                          for n3, v3 in fields(v2):
+                              if n3 == 1:
+                                  ip = v3
+                              elif n3 == 2:
+                                  prefix = v3
+                          if ip is not None and prefix is not None:
+                              cidrs.append(str(ipaddress.ip_network((ip, prefix), strict=False)))
+                  if code and code.lower() in wanted:
+                      result[code.lower()] = cidrs
+              missing = wanted - set(result)
+              if missing:
+                  raise RuntimeError(f"geoip categories missing: {sorted(missing)}")
+              for k, v in sorted(result.items()):
+                  print(f"  geoip:{k}: {len(v):,} CIDR")
+              return result
+
+          def build_v2fly() -> None:
+              if not V2FLY_GROUPS:
+                  return
+              print("\n" + "=" * 72)
+              print("Building v2fly groups (C 方案已切组)")
+              print("=" * 72)
+              lists = load_dlc_lists()
+              wanted = {c["geoip"] for c in V2FLY_GROUPS.values() if c.get("geoip")}
+              geoip = load_geoip_categories(wanted) if wanted else {}
+              for name, cfg in V2FLY_GROUPS.items():
+                  rules = dlc_rules(cfg, lists)
+                  if cfg.get("geoip"):
+                      for cidr in geoip[cfg["geoip"]]:
+                          prefix = "IP-CIDR6" if ":" in cidr else "IP-CIDR"
+                          rules.append(f"{prefix},{cidr},no-resolve")
+                  rules.extend(load_manual_additions(name))
+                  rules = apply_exclusions(name, rules)
+                  if not rules:
+                      raise RuntimeError(f"{name}: zero rules after manual processing")
+                  count = write_egern_yaml(RULE_DIR / f"{name}.yaml", rules)
+                  print(f"  {name}: {count:,} rules (v2fly {cfg['lists']})")
+          # ------------------------------------------------------------------
           # 2. blackmatrix7 自动同步（隐式认领）
           # ------------------------------------------------------------------
           def build_blackmatrix7() -> None:
               merge_names = set(MERGE_SOURCES)
-              excluded = merge_names | {"AdBlock"}
+              excluded = merge_names | {"AdBlock"} | set(V2FLY_GROUPS)
               existing = sorted(
                   p.stem for p in RULE_DIR.glob("*.yaml") if p.stem not in excluded
               )
@@ -832,6 +978,7 @@ jobs:
               print("=" * 72)
 
               build_adblock()
+              build_v2fly()
               build_blackmatrix7()
               for name, sources in MERGE_SOURCES.items():
                   build_merged(name, sources)
@@ -1025,6 +1172,17 @@ jobs:
               "AdBlock": "AdGuard DNS Filter, AdRules, AWAvenue",
               "AIGC": "blackmatrix7, ConnersHua, Repcz",
               "Telegram": "blackmatrix7, SukkaW",
+              "Bing": "v2fly/domain-list-community",
+              "Disney": "v2fly/domain-list-community",
+              "GitHub": "v2fly/domain-list-community",
+              "HBO": "v2fly/domain-list-community",
+              "Instagram": "v2fly/domain-list-community",
+              "Lan": "v2fly/domain-list-community, Loyalsoldier geoip",
+              "PayPal": "v2fly/domain-list-community",
+              "Spotify": "v2fly/domain-list-community",
+              "TikTok": "v2fly/domain-list-community",
+              "Twitter": "v2fly/domain-list-community, Loyalsoldier geoip",
+              "YouTube": "v2fly/domain-list-community",
           }
           DEFAULT_SOURCE = "blackmatrix7/ios_rule_script"
 

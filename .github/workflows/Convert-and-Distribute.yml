@@ -1,12 +1,13 @@
 # =============================================================================
 # 工作流：规则转换与多平台分发
 # 更新：2026.12.19（改为 Build 成功后触发分发；依赖钉版本）
-# 注意：上游 blackmatrix7/ios_rule_script 已于 2026-11-28 归档冻结（最后提交 2026-10-27），
-#       本工作流仍可拉取但内容不再更新，替代上游迁移待定（2027.01.01 核查）。
+# 注意：blackmatrix7 已于 2026-11-28 归档冻结。2027.01.01 起分三批迁 v2fly：
+#       已切组由 Egern 版转换分发，未切组仍下载 blackmatrix7 原生列表。
 #
 # 功能：
-#   - 仅对 Egern/Rule 下的 AdBlock、AIGC、Telegram 多源合并规则进行转换，转换后分发到各平台对应目录
-#   - 其他规则直接从 blackmatrix7 各平台原生列表下载更新
+#   - 已切 v2fly 组与 AdBlock、AIGC、Telegram 由 Egern 版转换分发到各平台
+#   - 未切组直接从 blackmatrix7 各平台原生列表下载更新（冻结版）
+#   - DOMAIN-REGEX 仅 Surge/Loon/Mihomo/Shadowrocket 输出，Clash/Stash/QuantumultX 剔除
 #   - Clash（Dreamacro/clash 原版内核）和 Mihomo（Meta 内核） 均从 blackmatrix7 的 Clash 目录下载
 #   - 支持的平台：Clash、Surge、Stash、Loon、Mihomo、Shadowrocket、QuantumultX
 #   - 清理、去重、排序、校验规则
@@ -80,14 +81,26 @@ jobs:
 
           SOURCE_MAP = {
               "AdBlock": "AdGuard DNS Filter, AdRules, AWAvenue",
-              "Lan": "blackmatrix7, Repcz",
               "AIGC": "blackmatrix7, ConnersHua, Repcz",
               "Telegram": "blackmatrix7, SukkaW",
+              "Bing": "v2fly/domain-list-community",
+              "Disney": "v2fly/domain-list-community",
+              "GitHub": "v2fly/domain-list-community",
+              "HBO": "v2fly/domain-list-community",
+              "Instagram": "v2fly/domain-list-community",
+              "Lan": "v2fly/domain-list-community, Loyalsoldier geoip",
+              "PayPal": "v2fly/domain-list-community",
+              "Spotify": "v2fly/domain-list-community",
+              "TikTok": "v2fly/domain-list-community",
+              "Twitter": "v2fly/domain-list-community, Loyalsoldier geoip",
+              "YouTube": "v2fly/domain-list-community",
           }
           DEFAULT_SOURCE = "blackmatrix7/ios_rule_script"
 
           # 仅以下规则进行转换，其余规则直接下载 blackmatrix7 原生列表
-          CONVERT_RULES = {"AdBlock", "AIGC", "Telegram"}
+          CONVERT_RULES = {"AdBlock", "AIGC", "Telegram",
+                           "Bing", "Disney", "GitHub", "HBO", "Instagram", "Lan",
+                           "PayPal", "Spotify", "TikTok", "Twitter", "YouTube"}
 
           PLATFORM_PREFIX_MAP = {
               "Surge": {
@@ -187,14 +200,18 @@ jobs:
               },
           }
 
+          # DOMAIN-REGEX：Surge/Loon/Mihomo/Shadowrocket 支持，Clash/Stash/QuantumultX 不输出
+          for _p in ("Surge", "Loon", "Mihomo", "Shadowrocket"):
+              PLATFORM_PREFIX_MAP[_p]["domain_regex_set"] = "DOMAIN-REGEX"
+
           PLATFORM_UNSUPPORTED = {
               "Surge": set(),
-              "Stash": {"URL-REGEX", "USER-AGENT", "PROCESS-NAME", "AND", "OR", "NOT"},
+              "Stash": {"URL-REGEX", "USER-AGENT", "PROCESS-NAME", "AND", "OR", "NOT", "DOMAIN-REGEX"},
               "Loon": {"PROCESS-NAME", "AND", "OR", "NOT"},
               "Mihomo": {"URL-REGEX", "USER-AGENT"},
-              "Clash": {"URL-REGEX", "USER-AGENT"},
+              "Clash": {"URL-REGEX", "USER-AGENT", "DOMAIN-REGEX"},
               "Shadowrocket": {"PROCESS-NAME", "AND", "OR", "NOT"},
-              "QuantumultX": {"PROCESS-NAME", "AND", "OR", "NOT"},
+              "QuantumultX": {"PROCESS-NAME", "AND", "OR", "NOT", "DOMAIN-REGEX"},
           }
 
           IP_TYPES = {"IP-CIDR", "IP-CIDR6", "IP-ASN", "GEOIP"}
@@ -460,19 +477,29 @@ jobs:
           }
 
           EXTRA_REMOVE = {
-              "Stash": ["USER-AGENT", "URL-REGEX", "PROCESS-NAME", "AND", "OR", "NOT"],
+              "Stash": ["USER-AGENT", "URL-REGEX", "PROCESS-NAME", "AND", "OR", "NOT", "DOMAIN-REGEX"],
               "Loon": ["PROCESS-NAME", "AND", "OR", "NOT"],
               "Mihomo": ["USER-AGENT", "URL-REGEX"],
-              "Clash": ["USER-AGENT", "URL-REGEX"],
+              "Clash": ["USER-AGENT", "URL-REGEX", "DOMAIN-REGEX"],
               "Shadowrocket": ["PROCESS-NAME", "AND", "OR", "NOT"],
-              "QuantumultX": ["PROCESS-NAME", "AND", "OR", "NOT"],
+              "QuantumultX": ["PROCESS-NAME", "AND", "OR", "NOT", "DOMAIN-REGEX"],
           }
 
           SOURCE_MAP = {
               "AdBlock": "AdGuard DNS Filter, AdRules, AWAvenue",
-              "Lan": "blackmatrix7, Repcz",
               "AIGC": "blackmatrix7, ConnersHua, Repcz",
               "Telegram": "blackmatrix7, SukkaW",
+              "Bing": "v2fly/domain-list-community",
+              "Disney": "v2fly/domain-list-community",
+              "GitHub": "v2fly/domain-list-community",
+              "HBO": "v2fly/domain-list-community",
+              "Instagram": "v2fly/domain-list-community",
+              "Lan": "v2fly/domain-list-community, Loyalsoldier geoip",
+              "PayPal": "v2fly/domain-list-community",
+              "Spotify": "v2fly/domain-list-community",
+              "TikTok": "v2fly/domain-list-community",
+              "Twitter": "v2fly/domain-list-community, Loyalsoldier geoip",
+              "YouTube": "v2fly/domain-list-community",
           }
           DEFAULT_SOURCE = "blackmatrix7/ios_rule_script"
 
