@@ -2,7 +2,7 @@
 # 规则统计: 1149
 # 规则来源: v2fly/domain-list-community（域名）, blackmatrix7 冻结 IP 段
 # 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Shadowrocket/Rule/Netflix.list
-# 更新时间: 2027-01-01 19:52:37
+# 更新时间: 2027-01-01 19:55:12
 
 DOMAIN-REGEX,(^|\.)apiproxy-device-prod-nlb-.+\.amazonaws\.com$
 DOMAIN-REGEX,(^|\.)apiproxy-website-nlb-prod-.+\.amazonaws\.com$

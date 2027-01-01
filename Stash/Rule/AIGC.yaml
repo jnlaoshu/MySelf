@@ -1,22 +1,31 @@
 # 规则名称: AIGC
-# 规则统计: 148
-# 规则来源: blackmatrix7, ConnersHua, Repcz
+# 规则统计: 1045
+# 规则来源: v2fly/domain-list-community, ConnersHua, Repcz, SukkaW
 # 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Stash/Rule/AIGC.yaml
-# 更新时间: 2027-01-01 19:52:30
+# 更新时间: 2027-01-01 19:55:05
 
 payload:
   - DOMAIN,ai.google.dev
+  - DOMAIN,aicode.clients.google.com
+  - DOMAIN,aicode.clients6.google.com
   - DOMAIN,aicode.googleapis.com
   - DOMAIN,aida.googleapis.com
   - DOMAIN,aisandbox-pa.googleapis.com
   - DOMAIN,aistudio.google.com
+  - DOMAIN,alkalicore-pa.clients.google.com
   - DOMAIN,alkalicore-pa.clients6.google.com
+  - DOMAIN,alkalimakersuite-pa.clients.google.com
   - DOMAIN,alkalimakersuite-pa.clients6.google.com
+  - DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
+  - DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
   - DOMAIN,anthropic-com.ghost.io
   - DOMAIN,anthropic.auth0.com
   - DOMAIN,anthropic.com.cdn.cloudflare.net
+  - DOMAIN,antigravity-pa.googleapis.com
   - DOMAIN,antigravity-unleash.goog
   - DOMAIN,antigravity.google
+  - DOMAIN,antigravity.googleapis.com
+  - DOMAIN,antigravity.static.usercontent.goog
   - DOMAIN,api-iam.intercom.io
   - DOMAIN,api.github.com
   - DOMAIN,api.jetbrains.ai
@@ -24,63 +33,84 @@ payload:
   - DOMAIN,apple-relay.apple.com
   - DOMAIN,apple-relay.cloudflare.com
   - DOMAIN,apple-relay.fastly-edge.com
+  - DOMAIN,appsgenaiserver-pa.clients.google.com
+  - DOMAIN,appsgenaiserver-pa.clients6.google.com
+  - DOMAIN,appsgenaiserver-pa.googleapis.com
   - DOMAIN,bard.google.com
   - DOMAIN,bridge.claudeusercontent.com
   - DOMAIN,browser-intake-datadoghq.com
-  - DOMAIN,cdn.usefathom.com
-  - DOMAIN,chat.openai.com.cdn.cloudflare.net
   - DOMAIN,claude.site
   - DOMAIN,cloud.zed.dev
+  - DOMAIN,cloudaicompanion.googleapis.com
+  - DOMAIN,cloudcode-pa.googleapis.com
   - DOMAIN,copilot.microsoft.com
   - DOMAIN,cp4.cloudflare.com
   - DOMAIN,daily-cloudcode-pa.googleapis.com
   - DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
   - DOMAIN,file.oaiusercontent.com
   - DOMAIN,gateway.ai.cloudflare.com
+  - DOMAIN,geller-pa.googleapis.com
   - DOMAIN,gemini.google.com
+  - DOMAIN,geminiweb-pa.clients.google.com
   - DOMAIN,geminiweb-pa.clients6.google.com
+  - DOMAIN,generativelanguage.googleapis.com
   - DOMAIN,graph.facebook.com
   - DOMAIN,gspe1-ssl.ls.apple.com
   - DOMAIN,guzzoni.apple.com
+  - DOMAIN,http-intake.logs.us5.datadoghq.com
   - DOMAIN,imagine.meta.com
   - DOMAIN,jules.google.com
-  - DOMAIN,makersuite.google.com
+  - DOMAIN,labstailwind.pa.googleapis.com
+  - DOMAIN,notebooklm-pa.googleapis.com
+  - DOMAIN,notebooklm.googleapis.com
+  - DOMAIN,o1158394.ingest.us.sentry.io
+  - DOMAIN,o207216.ingest.sentry.io
+  - DOMAIN,o207216.ingest.us.sentry.io
   - DOMAIN,o33249.ingest.sentry.io
-  - DOMAIN,openai-api.arkoselabs.com
+  - DOMAIN,o33249.ingest.us.sentry.io
+  - DOMAIN,openai.qualtrics.com
   - DOMAIN,openaiapi-site.azureedge.net
+  - DOMAIN,openaiassets.blob.core.windows.net
   - DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+  - DOMAIN,openaicom.imgix.net
   - DOMAIN,openaicomproductionae4b.blob.core.windows.net
   - DOMAIN,openrouter.ai
   - DOMAIN,pplx-res.cloudinary.com
+  - DOMAIN,proactivebackend-pa.googleapis.com
   - DOMAIN,production-openaicom-storage.azureedge.net
   - DOMAIN,robinfrontend-pa.googleapis.com
   - DOMAIN,servd-anthropic-website.b-cdn.net
   - DOMAIN,server.codeium.com
   - DOMAIN,server.self-serve.windsurf.com
-  - DOMAIN,static.cloudflareinsights.com
+  - DOMAIN,stitch.googleapis.com
   - DOMAIN,sydney.bing.com
+  - DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
+  - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
   - DOMAIN,www.bing.com
   - DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com
-  - DOMAIN-KEYWORD,colab
-  - DOMAIN-KEYWORD,developerprofiles
   - DOMAIN-KEYWORD,geminiweb-pa.clients
-  - DOMAIN-KEYWORD,generativelanguage
   - DOMAIN-KEYWORD,labs.google
   - DOMAIN-KEYWORD,notebooklm.google
   - DOMAIN-KEYWORD,openai
   - DOMAIN-KEYWORD,openaiapi
   - DOMAIN-KEYWORD,openaicom
   - DOMAIN-SUFFIX,ai.com
+  - DOMAIN-SUFFIX,ai.dev
+  - DOMAIN-SUFFIX,ai.google.dev
+  - DOMAIN-SUFFIX,ai.studio
   - DOMAIN-SUFFIX,aistudio.google.com
-  - DOMAIN-SUFFIX,algolia.net
+  - DOMAIN-SUFFIX,ant.dev
   - DOMAIN-SUFFIX,anthropic.com
-  - DOMAIN-SUFFIX,api.statsig.com
-  - DOMAIN-SUFFIX,apis.google.com
+  - DOMAIN-SUFFIX,anthropic.team
+  - DOMAIN-SUFFIX,antigravity-unleash.goog
+  - DOMAIN-SUFFIX,antigravity.google
+  - DOMAIN-SUFFIX,antigravity.google.com
+  - DOMAIN-SUFFIX,antspace.dev
   - DOMAIN-SUFFIX,apps.mzstatic.com
-  - DOMAIN-SUFFIX,auth0.com
   - DOMAIN-SUFFIX,bard.google.com
   - DOMAIN-SUFFIX,byteoversea.com
   - DOMAIN-SUFFIX,chat.com
+  - DOMAIN-SUFFIX,chatbotclaude.com
   - DOMAIN-SUFFIX,chatgpt.com
   - DOMAIN-SUFFIX,chatgpt.livekit.cloud
   - DOMAIN-SUFFIX,chatgpt.site
@@ -88,13 +118,20 @@ payload:
   - DOMAIN-SUFFIX,ciciai.com
   - DOMAIN-SUFFIX,clau.de
   - DOMAIN-SUFFIX,claude.ai
+  - DOMAIN-SUFFIX,claude.app
   - DOMAIN-SUFFIX,claude.com
+  - DOMAIN-SUFFIX,claude.dev
+  - DOMAIN-SUFFIX,claude.new
+  - DOMAIN-SUFFIX,claude.site
+  - DOMAIN-SUFFIX,claudeacademy.com
   - DOMAIN-SUFFIX,claudemcpclient.com
   - DOMAIN-SUFFIX,claudemcpcontent.com
+  - DOMAIN-SUFFIX,claudepages.dev
+  - DOMAIN-SUFFIX,claudestudio.com
   - DOMAIN-SUFFIX,claudeusercontent.com
-  - DOMAIN-SUFFIX,client-api.arkoselabs.com
   - DOMAIN-SUFFIX,clipdrop.co
   - DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
+  - DOMAIN-SUFFIX,crixet.com
   - DOMAIN-SUFFIX,cursor-cdn.com
   - DOMAIN-SUFFIX,cursor.com
   - DOMAIN-SUFFIX,cursor.sh
@@ -103,37 +140,46 @@ payload:
   - DOMAIN-SUFFIX,deepmind.google
   - DOMAIN-SUFFIX,dify.ai
   - DOMAIN-SUFFIX,dola.com
-  - DOMAIN-SUFFIX,events.statsigapi.net
-  - DOMAIN-SUFFIX,featuregates.org
+  - DOMAIN-SUFFIX,flow.google
+  - DOMAIN-SUFFIX,flow.google.com
   - DOMAIN-SUFFIX,g.ai
   - DOMAIN-SUFFIX,gateway.icloud.com
   - DOMAIN-SUFFIX,geller-pa.googleapis.com
   - DOMAIN-SUFFIX,gemini.google
   - DOMAIN-SUFFIX,gemini.google.com
+  - DOMAIN-SUFFIX,gemini.gstatic.com
+  - DOMAIN-SUFFIX,gemma.ai
   - DOMAIN-SUFFIX,generativeai.google
   - DOMAIN-SUFFIX,generativelanguage.googleapis.com
   - DOMAIN-SUFFIX,githubcopilot.com
+  - DOMAIN-SUFFIX,google.ai
   - DOMAIN-SUFFIX,grazie.ai
   - DOMAIN-SUFFIX,grok.com
   - DOMAIN-SUFFIX,groq.com
   - DOMAIN-SUFFIX,host.livekit.cloud
-  - DOMAIN-SUFFIX,identrust.com
-  - DOMAIN-SUFFIX,intercom.io
-  - DOMAIN-SUFFIX,intercomcdn.com
   - DOMAIN-SUFFIX,jasper.ai
-  - DOMAIN-SUFFIX,launchdarkly.com
+  - DOMAIN-SUFFIX,jules.google
+  - DOMAIN-SUFFIX,jules.google.com
+  - DOMAIN-SUFFIX,labs.google
+  - DOMAIN-SUFFIX,labs.google.com
   - DOMAIN-SUFFIX,livekit.cloud
   - DOMAIN-SUFFIX,makersuite.google.com
   - DOMAIN-SUFFIX,meta.ai
   - DOMAIN-SUFFIX,muse.ai
+  - DOMAIN-SUFFIX,notebook.google
+  - DOMAIN-SUFFIX,notebook.google.com
   - DOMAIN-SUFFIX,notebooklm.google
   - DOMAIN-SUFFIX,notebooklm.google.com
   - DOMAIN-SUFFIX,oaistatic.com
+  - DOMAIN-SUFFIX,oaistatsig.com
   - DOMAIN-SUFFIX,oaiusercontent.com
-  - DOMAIN-SUFFIX,observeit.net
+  - DOMAIN-SUFFIX,opal.google
+  - DOMAIN-SUFFIX,opal.google.com
   - DOMAIN-SUFFIX,openai.com
-  - DOMAIN-SUFFIX,openaiapi-site.azureedge.net
-  - DOMAIN-SUFFIX,openaicom.imgix.net
+  - DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
+  - DOMAIN-SUFFIX,openai.org
+  - DOMAIN-SUFFIX,openaifoundation.org
+  - DOMAIN-SUFFIX,openaimerge.com
   - DOMAIN-SUFFIX,openart.ai
   - DOMAIN-SUFFIX,opencode.ai
   - DOMAIN-SUFFIX,openrouter.ai
@@ -141,15 +187,866 @@ payload:
   - DOMAIN-SUFFIX,poe.com
   - DOMAIN-SUFFIX,pplx.ai
   - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
-  - DOMAIN-SUFFIX,segment.io
-  - DOMAIN-SUFFIX,sentry.io
+  - DOMAIN-SUFFIX,searchgpt.com
   - DOMAIN-SUFFIX,smoot.apple.com
   - DOMAIN-SUFFIX,sora.com
-  - DOMAIN-SUFFIX,stripe.com
+  - DOMAIN-SUFFIX,stitch.google.com
+  - DOMAIN-SUFFIX,stitch.withgoogle.com
   - DOMAIN-SUFFIX,turn.livekit.cloud
   - DOMAIN-SUFFIX,x.ai
   - DOMAIN-SUFFIX,zed.dev
   - DOMAIN-WILDCARD,scontent-*.xx.fbcdn.net
-  - IP-ASN,20473,no-resolve
-  - IP-CIDR,24.199.123.28/32,no-resolve
-  - IP-CIDR,64.23.132.171/32,no-resolve
+  - IP-ASN,399358,no-resolve
+  - IP-CIDR,102.37.57.54/32,no-resolve
+  - IP-CIDR,104.211.223.134/32,no-resolve
+  - IP-CIDR,104.211.77.132/32,no-resolve
+  - IP-CIDR,104.215.182.146/32,no-resolve
+  - IP-CIDR,104.215.185.174/32,no-resolve
+  - IP-CIDR,104.215.78.209/32,no-resolve
+  - IP-CIDR,104.42.155.43/32,no-resolve
+  - IP-CIDR,104.42.63.110/32,no-resolve
+  - IP-CIDR,104.43.215.119/32,no-resolve
+  - IP-CIDR,128.203.193.150/32,no-resolve
+  - IP-CIDR,128.24.72.208/32,no-resolve
+  - IP-CIDR,128.24.89.254/32,no-resolve
+  - IP-CIDR,13.68.255.10/32,no-resolve
+  - IP-CIDR,13.70.126.83/32,no-resolve
+  - IP-CIDR,13.71.25.29/32,no-resolve
+  - IP-CIDR,13.71.93.12/32,no-resolve
+  - IP-CIDR,13.75.193.255/32,no-resolve
+  - IP-CIDR,13.78.136.172/32,no-resolve
+  - IP-CIDR,13.78.146.221/32,no-resolve
+  - IP-CIDR,13.78.149.2/32,no-resolve
+  - IP-CIDR,13.78.198.12/32,no-resolve
+  - IP-CIDR,13.78.35.240/32,no-resolve
+  - IP-CIDR,13.78.40.185/32,no-resolve
+  - IP-CIDR,13.87.67.156/32,no-resolve
+  - IP-CIDR,130.131.193.230/32,no-resolve
+  - IP-CIDR,130.131.206.175/32,no-resolve
+  - IP-CIDR,130.131.217.150/32,no-resolve
+  - IP-CIDR,130.131.242.81/32,no-resolve
+  - IP-CIDR,130.131.63.28/32,no-resolve
+  - IP-CIDR,130.33.52.154/32,no-resolve
+  - IP-CIDR,132.196.3.237/32,no-resolve
+  - IP-CIDR,132.196.88.56/32,no-resolve
+  - IP-CIDR,132.196.9.237/32,no-resolve
+  - IP-CIDR,134.138.40.29/32,no-resolve
+  - IP-CIDR,134.138.48.129/32,no-resolve
+  - IP-CIDR,134.138.48.132/32,no-resolve
+  - IP-CIDR,134.138.48.143/32,no-resolve
+  - IP-CIDR,134.138.48.156/32,no-resolve
+  - IP-CIDR,134.138.48.161/32,no-resolve
+  - IP-CIDR,134.138.48.172/32,no-resolve
+  - IP-CIDR,134.138.48.201/32,no-resolve
+  - IP-CIDR,134.138.48.219/32,no-resolve
+  - IP-CIDR,134.138.48.220/32,no-resolve
+  - IP-CIDR,134.138.48.99/32,no-resolve
+  - IP-CIDR,134.138.49.153/32,no-resolve
+  - IP-CIDR,134.138.49.186/32,no-resolve
+  - IP-CIDR,134.138.49.195/32,no-resolve
+  - IP-CIDR,134.138.49.230/32,no-resolve
+  - IP-CIDR,134.138.49.233/32,no-resolve
+  - IP-CIDR,134.138.50.120/31,no-resolve
+  - IP-CIDR,134.138.50.163/32,no-resolve
+  - IP-CIDR,134.138.50.173/32,no-resolve
+  - IP-CIDR,134.138.50.190/32,no-resolve
+  - IP-CIDR,134.138.50.236/32,no-resolve
+  - IP-CIDR,134.138.50.85/32,no-resolve
+  - IP-CIDR,134.138.52.114/32,no-resolve
+  - IP-CIDR,134.138.52.182/32,no-resolve
+  - IP-CIDR,134.138.52.187/32,no-resolve
+  - IP-CIDR,134.138.52.195/32,no-resolve
+  - IP-CIDR,134.138.52.196/32,no-resolve
+  - IP-CIDR,134.138.52.34/32,no-resolve
+  - IP-CIDR,134.138.52.39/32,no-resolve
+  - IP-CIDR,134.138.53.169/32,no-resolve
+  - IP-CIDR,134.138.54.162/32,no-resolve
+  - IP-CIDR,134.138.56.252/32,no-resolve
+  - IP-CIDR,134.138.58.111/32,no-resolve
+  - IP-CIDR,135.119.54.176/32,no-resolve
+  - IP-CIDR,135.220.40.201/32,no-resolve
+  - IP-CIDR,135.225.27.170/32,no-resolve
+  - IP-CIDR,135.225.30.117/32,no-resolve
+  - IP-CIDR,135.234.25.52/32,no-resolve
+  - IP-CIDR,135.234.31.158/32,no-resolve
+  - IP-CIDR,135.234.31.165/32,no-resolve
+  - IP-CIDR,137.116.45.81/32,no-resolve
+  - IP-CIDR,138.91.12.232/32,no-resolve
+  - IP-CIDR,138.91.23.93/32,no-resolve
+  - IP-CIDR,138.91.5.158/32,no-resolve
+  - IP-CIDR,157.55.172.231/32,no-resolve
+  - IP-CIDR,158.158.101.136/32,no-resolve
+  - IP-CIDR,158.158.101.5/32,no-resolve
+  - IP-CIDR,158.158.104.5/32,no-resolve
+  - IP-CIDR,158.158.124.36/32,no-resolve
+  - IP-CIDR,158.158.35.12/32,no-resolve
+  - IP-CIDR,158.158.35.89/32,no-resolve
+  - IP-CIDR,158.158.43.147/32,no-resolve
+  - IP-CIDR,158.158.43.214/32,no-resolve
+  - IP-CIDR,158.158.44.48/32,no-resolve
+  - IP-CIDR,158.158.47.203/32,no-resolve
+  - IP-CIDR,158.158.50.123/32,no-resolve
+  - IP-CIDR,158.158.54.76/32,no-resolve
+  - IP-CIDR,158.158.7.114/32,no-resolve
+  - IP-CIDR,158.158.7.57/32,no-resolve
+  - IP-CIDR,158.158.72.151/32,no-resolve
+  - IP-CIDR,158.158.72.175/32,no-resolve
+  - IP-CIDR,158.158.72.202/32,no-resolve
+  - IP-CIDR,158.158.96.28/32,no-resolve
+  - IP-CIDR,158.158.97.224/32,no-resolve
+  - IP-CIDR,158.158.98.53/32,no-resolve
+  - IP-CIDR,172.128.34.220/31,no-resolve
+  - IP-CIDR,172.128.34.224/31,no-resolve
+  - IP-CIDR,172.132.24.11/32,no-resolve
+  - IP-CIDR,172.166.108.88/32,no-resolve
+  - IP-CIDR,172.167.99.101/32,no-resolve
+  - IP-CIDR,172.169.250.133/32,no-resolve
+  - IP-CIDR,172.171.96.166/32,no-resolve
+  - IP-CIDR,172.172.179.197/32,no-resolve
+  - IP-CIDR,172.173.107.158/32,no-resolve
+  - IP-CIDR,172.173.112.116/32,no-resolve
+  - IP-CIDR,172.173.91.17/32,no-resolve
+  - IP-CIDR,172.174.28.169/32,no-resolve
+  - IP-CIDR,172.176.115.233/32,no-resolve
+  - IP-CIDR,172.178.132.252/32,no-resolve
+  - IP-CIDR,172.182.194.192/32,no-resolve
+  - IP-CIDR,172.182.200.81/32,no-resolve
+  - IP-CIDR,172.182.215.141/32,no-resolve
+  - IP-CIDR,172.182.218.177/32,no-resolve
+  - IP-CIDR,172.182.234.92/32,no-resolve
+  - IP-CIDR,172.182.242.191/32,no-resolve
+  - IP-CIDR,172.183.195.174/32,no-resolve
+  - IP-CIDR,172.184.108.82/32,no-resolve
+  - IP-CIDR,172.184.136.176/32,no-resolve
+  - IP-CIDR,172.184.143.123/32,no-resolve
+  - IP-CIDR,172.184.169.167/32,no-resolve
+  - IP-CIDR,172.184.171.201/32,no-resolve
+  - IP-CIDR,172.184.99.56/32,no-resolve
+  - IP-CIDR,172.185.40.54/32,no-resolve
+  - IP-CIDR,172.196.32.32/32,no-resolve
+  - IP-CIDR,172.196.33.118/32,no-resolve
+  - IP-CIDR,172.196.33.128/32,no-resolve
+  - IP-CIDR,172.196.34.164/32,no-resolve
+  - IP-CIDR,172.196.35.221/32,no-resolve
+  - IP-CIDR,172.196.41.217/32,no-resolve
+  - IP-CIDR,172.196.43.214/32,no-resolve
+  - IP-CIDR,172.196.43.226/32,no-resolve
+  - IP-CIDR,172.196.43.61/32,no-resolve
+  - IP-CIDR,172.196.43.82/32,no-resolve
+  - IP-CIDR,172.196.50.223/32,no-resolve
+  - IP-CIDR,172.196.51.41/32,no-resolve
+  - IP-CIDR,172.197.201.61/32,no-resolve
+  - IP-CIDR,172.198.138.215/32,no-resolve
+  - IP-CIDR,172.198.138.218/32,no-resolve
+  - IP-CIDR,172.198.140.198/32,no-resolve
+  - IP-CIDR,172.198.141.82/32,no-resolve
+  - IP-CIDR,172.198.153.202/32,no-resolve
+  - IP-CIDR,172.198.68.82/32,no-resolve
+  - IP-CIDR,172.198.75.176/32,no-resolve
+  - IP-CIDR,172.200.47.199/32,no-resolve
+  - IP-CIDR,172.201.49.197/32,no-resolve
+  - IP-CIDR,172.202.13.99/32,no-resolve
+  - IP-CIDR,172.202.168.144/32,no-resolve
+  - IP-CIDR,172.202.169.179/32,no-resolve
+  - IP-CIDR,172.202.198.115/32,no-resolve
+  - IP-CIDR,172.202.198.128/32,no-resolve
+  - IP-CIDR,172.202.200.15/32,no-resolve
+  - IP-CIDR,172.202.23.232/32,no-resolve
+  - IP-CIDR,172.202.37.233/32,no-resolve
+  - IP-CIDR,172.202.74.240/32,no-resolve
+  - IP-CIDR,172.203.39.49/32,no-resolve
+  - IP-CIDR,172.204.17.222/32,no-resolve
+  - IP-CIDR,172.204.24.194/32,no-resolve
+  - IP-CIDR,172.204.25.108/32,no-resolve
+  - IP-CIDR,172.204.26.187/32,no-resolve
+  - IP-CIDR,172.204.26.194/32,no-resolve
+  - IP-CIDR,172.204.27.21/32,no-resolve
+  - IP-CIDR,172.204.27.223/32,no-resolve
+  - IP-CIDR,172.207.173.200/32,no-resolve
+  - IP-CIDR,172.212.162.141/32,no-resolve
+  - IP-CIDR,172.212.177.184/32,no-resolve
+  - IP-CIDR,172.212.183.151/32,no-resolve
+  - IP-CIDR,172.212.186.208/32,no-resolve
+  - IP-CIDR,172.213.138.180/32,no-resolve
+  - IP-CIDR,172.213.16.221/32,no-resolve
+  - IP-CIDR,172.214.226.198/32,no-resolve
+  - IP-CIDR,172.214.254.250/32,no-resolve
+  - IP-CIDR,172.215.136.137/32,no-resolve
+  - IP-CIDR,191.232.190.216/32,no-resolve
+  - IP-CIDR,191.232.196.154/32,no-resolve
+  - IP-CIDR,191.232.198.181/32,no-resolve
+  - IP-CIDR,191.232.233.88/32,no-resolve
+  - IP-CIDR,191.232.51.120/32,no-resolve
+  - IP-CIDR,191.233.251.27/32,no-resolve
+  - IP-CIDR,191.235.237.21/32,no-resolve
+  - IP-CIDR,191.235.98.189/32,no-resolve
+  - IP-CIDR,191.239.243.128/32,no-resolve
+  - IP-CIDR,20.100.176.238/32,no-resolve
+  - IP-CIDR,20.101.89.121/32,no-resolve
+  - IP-CIDR,20.102.200.13/32,no-resolve
+  - IP-CIDR,20.105.251.137/32,no-resolve
+  - IP-CIDR,20.106.100.130/32,no-resolve
+  - IP-CIDR,20.106.124.171/32,no-resolve
+  - IP-CIDR,20.106.18.184/32,no-resolve
+  - IP-CIDR,20.106.75.64/32,no-resolve
+  - IP-CIDR,20.106.91.70/32,no-resolve
+  - IP-CIDR,20.106.95.162/32,no-resolve
+  - IP-CIDR,20.107.200.148/32,no-resolve
+  - IP-CIDR,20.108.12.222/32,no-resolve
+  - IP-CIDR,20.11.154.42/32,no-resolve
+  - IP-CIDR,20.11.208.248/32,no-resolve
+  - IP-CIDR,20.110.168.101/32,no-resolve
+  - IP-CIDR,20.110.74.146/32,no-resolve
+  - IP-CIDR,20.113.192.132/32,no-resolve
+  - IP-CIDR,20.113.195.227/32,no-resolve
+  - IP-CIDR,20.113.196.40/32,no-resolve
+  - IP-CIDR,20.113.199.182/32,no-resolve
+  - IP-CIDR,20.113.199.85/32,no-resolve
+  - IP-CIDR,20.113.202.54/32,no-resolve
+  - IP-CIDR,20.113.204.227/32,no-resolve
+  - IP-CIDR,20.113.205.18/32,no-resolve
+  - IP-CIDR,20.113.206.83/32,no-resolve
+  - IP-CIDR,20.113.206.86/32,no-resolve
+  - IP-CIDR,20.113.207.178/32,no-resolve
+  - IP-CIDR,20.113.209.102/32,no-resolve
+  - IP-CIDR,20.113.210.48/32,no-resolve
+  - IP-CIDR,20.113.211.82/32,no-resolve
+  - IP-CIDR,20.113.212.218/32,no-resolve
+  - IP-CIDR,20.114.171.199/32,no-resolve
+  - IP-CIDR,20.114.238.60/32,no-resolve
+  - IP-CIDR,20.114.70.148/32,no-resolve
+  - IP-CIDR,20.118.174.239/32,no-resolve
+  - IP-CIDR,20.118.175.104/32,no-resolve
+  - IP-CIDR,20.118.213.80/32,no-resolve
+  - IP-CIDR,20.118.36.228/32,no-resolve
+  - IP-CIDR,20.12.176.106/32,no-resolve
+  - IP-CIDR,20.12.189.90/32,no-resolve
+  - IP-CIDR,20.12.192.217/32,no-resolve
+  - IP-CIDR,20.12.207.71/32,no-resolve
+  - IP-CIDR,20.12.214.56/32,no-resolve
+  - IP-CIDR,20.12.234.67/32,no-resolve
+  - IP-CIDR,20.120.83.0/32,no-resolve
+  - IP-CIDR,20.121.2.57/32,no-resolve
+  - IP-CIDR,20.124.184.226/32,no-resolve
+  - IP-CIDR,20.124.193.23/32,no-resolve
+  - IP-CIDR,20.125.113.188/32,no-resolve
+  - IP-CIDR,20.125.120.177/32,no-resolve
+  - IP-CIDR,20.125.122.51/32,no-resolve
+  - IP-CIDR,20.125.126.67/32,no-resolve
+  - IP-CIDR,20.125.138.65/32,no-resolve
+  - IP-CIDR,20.125.96.144/32,no-resolve
+  - IP-CIDR,20.127.120.244/32,no-resolve
+  - IP-CIDR,20.150.138.21/32,no-resolve
+  - IP-CIDR,20.150.145.63/32,no-resolve
+  - IP-CIDR,20.162.96.163/32,no-resolve
+  - IP-CIDR,20.165.148.234/32,no-resolve
+  - IP-CIDR,20.165.155.240/32,no-resolve
+  - IP-CIDR,20.165.158.214/32,no-resolve
+  - IP-CIDR,20.165.168.31/32,no-resolve
+  - IP-CIDR,20.165.191.7/32,no-resolve
+  - IP-CIDR,20.165.41.24/32,no-resolve
+  - IP-CIDR,20.165.42.5/32,no-resolve
+  - IP-CIDR,20.165.49.209/32,no-resolve
+  - IP-CIDR,20.168.155.177/32,no-resolve
+  - IP-CIDR,20.168.16.20/32,no-resolve
+  - IP-CIDR,20.168.16.99/32,no-resolve
+  - IP-CIDR,20.168.32.85/32,no-resolve
+  - IP-CIDR,20.168.48.117/32,no-resolve
+  - IP-CIDR,20.168.50.80/32,no-resolve
+  - IP-CIDR,20.168.65.250/32,no-resolve
+  - IP-CIDR,20.168.72.85/32,no-resolve
+  - IP-CIDR,20.169.19.28/32,no-resolve
+  - IP-CIDR,20.169.22.39/32,no-resolve
+  - IP-CIDR,20.169.33.151/32,no-resolve
+  - IP-CIDR,20.169.33.200/32,no-resolve
+  - IP-CIDR,20.169.43.124/32,no-resolve
+  - IP-CIDR,20.171.138.58/32,no-resolve
+  - IP-CIDR,20.171.252.186/32,no-resolve
+  - IP-CIDR,20.171.68.30/32,no-resolve
+  - IP-CIDR,20.171.73.212/32,no-resolve
+  - IP-CIDR,20.171.97.109/32,no-resolve
+  - IP-CIDR,20.175.112.94/32,no-resolve
+  - IP-CIDR,20.184.36.134/32,no-resolve
+  - IP-CIDR,20.190.104.59/32,no-resolve
+  - IP-CIDR,20.193.73.108/32,no-resolve
+  - IP-CIDR,20.194.216.119/32,no-resolve
+  - IP-CIDR,20.194.216.186/32,no-resolve
+  - IP-CIDR,20.194.222.101/32,no-resolve
+  - IP-CIDR,20.194.51.26/32,no-resolve
+  - IP-CIDR,20.195.180.205/32,no-resolve
+  - IP-CIDR,20.195.182.161/32,no-resolve
+  - IP-CIDR,20.195.182.251/32,no-resolve
+  - IP-CIDR,20.195.185.53/32,no-resolve
+  - IP-CIDR,20.195.188.32/32,no-resolve
+  - IP-CIDR,20.195.188.94/32,no-resolve
+  - IP-CIDR,20.196.192.29/32,no-resolve
+  - IP-CIDR,20.196.195.248/32,no-resolve
+  - IP-CIDR,20.196.210.182/32,no-resolve
+  - IP-CIDR,20.197.177.17/32,no-resolve
+  - IP-CIDR,20.197.179.218/32,no-resolve
+  - IP-CIDR,20.197.180.156/32,no-resolve
+  - IP-CIDR,20.197.192.104/32,no-resolve
+  - IP-CIDR,20.197.198.64/32,no-resolve
+  - IP-CIDR,20.197.236.1/32,no-resolve
+  - IP-CIDR,20.197.26.229/32,no-resolve
+  - IP-CIDR,20.197.27.170/32,no-resolve
+  - IP-CIDR,20.197.31.14/32,no-resolve
+  - IP-CIDR,20.198.64.173/32,no-resolve
+  - IP-CIDR,20.198.73.189/32,no-resolve
+  - IP-CIDR,20.198.73.88/32,no-resolve
+  - IP-CIDR,20.199.179.171/32,no-resolve
+  - IP-CIDR,20.199.240.35/32,no-resolve
+  - IP-CIDR,20.199.242.129/32,no-resolve
+  - IP-CIDR,20.199.243.45/32,no-resolve
+  - IP-CIDR,20.199.248.42/32,no-resolve
+  - IP-CIDR,20.199.250.64/32,no-resolve
+  - IP-CIDR,20.200.182.97/32,no-resolve
+  - IP-CIDR,20.200.215.61/32,no-resolve
+  - IP-CIDR,20.200.220.119/32,no-resolve
+  - IP-CIDR,20.203.135.202/32,no-resolve
+  - IP-CIDR,20.203.136.26/32,no-resolve
+  - IP-CIDR,20.203.144.245/32,no-resolve
+  - IP-CIDR,20.203.145.145/32,no-resolve
+  - IP-CIDR,20.203.145.225/32,no-resolve
+  - IP-CIDR,20.203.161.63/32,no-resolve
+  - IP-CIDR,20.203.168.39/32,no-resolve
+  - IP-CIDR,20.203.241.30/32,no-resolve
+  - IP-CIDR,20.203.253.103/32,no-resolve
+  - IP-CIDR,20.205.234.64/32,no-resolve
+  - IP-CIDR,20.206.109.122/32,no-resolve
+  - IP-CIDR,20.206.69.234/32,no-resolve
+  - IP-CIDR,20.206.77.238/32,no-resolve
+  - IP-CIDR,20.206.90.17/32,no-resolve
+  - IP-CIDR,20.207.196.19/32,no-resolve
+  - IP-CIDR,20.207.197.123/32,no-resolve
+  - IP-CIDR,20.207.201.240/32,no-resolve
+  - IP-CIDR,20.207.202.126/32,no-resolve
+  - IP-CIDR,20.208.195.157/32,no-resolve
+  - IP-CIDR,20.208.217.90/32,no-resolve
+  - IP-CIDR,20.208.229.129/32,no-resolve
+  - IP-CIDR,20.208.36.62/32,no-resolve
+  - IP-CIDR,20.210.162.43/32,no-resolve
+  - IP-CIDR,20.210.209.113/32,no-resolve
+  - IP-CIDR,20.210.247.237/32,no-resolve
+  - IP-CIDR,20.211.100.168/32,no-resolve
+  - IP-CIDR,20.211.124.176/32,no-resolve
+  - IP-CIDR,20.211.160.187/32,no-resolve
+  - IP-CIDR,20.211.204.106/32,no-resolve
+  - IP-CIDR,20.211.207.196/32,no-resolve
+  - IP-CIDR,20.211.232.159/32,no-resolve
+  - IP-CIDR,20.211.28.213/32,no-resolve
+  - IP-CIDR,20.211.97.222/32,no-resolve
+  - IP-CIDR,20.212.202.65/32,no-resolve
+  - IP-CIDR,20.212.25.108/32,no-resolve
+  - IP-CIDR,20.212.83.76/32,no-resolve
+  - IP-CIDR,20.212.87.8/32,no-resolve
+  - IP-CIDR,20.213.235.219/32,no-resolve
+  - IP-CIDR,20.213.240.252/32,no-resolve
+  - IP-CIDR,20.213.249.68/32,no-resolve
+  - IP-CIDR,20.213.73.163/32,no-resolve
+  - IP-CIDR,20.214.104.72/32,no-resolve
+  - IP-CIDR,20.214.150.207/32,no-resolve
+  - IP-CIDR,20.214.186.125/32,no-resolve
+  - IP-CIDR,20.214.204.77/32,no-resolve
+  - IP-CIDR,20.214.225.136/32,no-resolve
+  - IP-CIDR,20.214.59.74/32,no-resolve
+  - IP-CIDR,20.215.184.221/32,no-resolve
+  - IP-CIDR,20.215.189.48/32,no-resolve
+  - IP-CIDR,20.215.211.9/32,no-resolve
+  - IP-CIDR,20.215.212.130/32,no-resolve
+  - IP-CIDR,20.215.213.37/32,no-resolve
+  - IP-CIDR,20.215.219.87/32,no-resolve
+  - IP-CIDR,20.215.248.137/32,no-resolve
+  - IP-CIDR,20.215.249.129/32,no-resolve
+  - IP-CIDR,20.215.250.197/32,no-resolve
+  - IP-CIDR,20.215.253.155/32,no-resolve
+  - IP-CIDR,20.215.254.178/32,no-resolve
+  - IP-CIDR,20.215.51.40/32,no-resolve
+  - IP-CIDR,20.215.51.56/32,no-resolve
+  - IP-CIDR,20.215.66.87/32,no-resolve
+  - IP-CIDR,20.215.69.18/32,no-resolve
+  - IP-CIDR,20.218.28.103/32,no-resolve
+  - IP-CIDR,20.218.33.35/32,no-resolve
+  - IP-CIDR,20.218.33.36/32,no-resolve
+  - IP-CIDR,20.218.36.119/32,no-resolve
+  - IP-CIDR,20.218.37.123/32,no-resolve
+  - IP-CIDR,20.218.43.103/32,no-resolve
+  - IP-CIDR,20.219.1.167/32,no-resolve
+  - IP-CIDR,20.219.10.94/32,no-resolve
+  - IP-CIDR,20.219.100.169/32,no-resolve
+  - IP-CIDR,20.219.100.240/32,no-resolve
+  - IP-CIDR,20.219.102.5/32,no-resolve
+  - IP-CIDR,20.219.109.3/32,no-resolve
+  - IP-CIDR,20.219.11.5/32,no-resolve
+  - IP-CIDR,20.219.115.125/32,no-resolve
+  - IP-CIDR,20.219.120.240/32,no-resolve
+  - IP-CIDR,20.219.124.186/32,no-resolve
+  - IP-CIDR,20.219.21.151/32,no-resolve
+  - IP-CIDR,20.219.3.248/32,no-resolve
+  - IP-CIDR,20.219.51.88/32,no-resolve
+  - IP-CIDR,20.219.56.35/32,no-resolve
+  - IP-CIDR,20.220.212.87/32,no-resolve
+  - IP-CIDR,20.222.121.190/32,no-resolve
+  - IP-CIDR,20.223.176.41/32,no-resolve
+  - IP-CIDR,20.225.138.3/32,no-resolve
+  - IP-CIDR,20.225.156.200/32,no-resolve
+  - IP-CIDR,20.225.60.114/32,no-resolve
+  - IP-CIDR,20.225.60.147/32,no-resolve
+  - IP-CIDR,20.225.80.254/32,no-resolve
+  - IP-CIDR,20.226.11.145/32,no-resolve
+  - IP-CIDR,20.226.124.254/32,no-resolve
+  - IP-CIDR,20.226.126.241/32,no-resolve
+  - IP-CIDR,20.226.17.32/32,no-resolve
+  - IP-CIDR,20.226.19.149/32,no-resolve
+  - IP-CIDR,20.226.2.101/32,no-resolve
+  - IP-CIDR,20.226.2.110/32,no-resolve
+  - IP-CIDR,20.226.20.169/32,no-resolve
+  - IP-CIDR,20.226.20.90/32,no-resolve
+  - IP-CIDR,20.226.21.227/32,no-resolve
+  - IP-CIDR,20.226.3.47/32,no-resolve
+  - IP-CIDR,20.226.32.129/32,no-resolve
+  - IP-CIDR,20.226.36.119/32,no-resolve
+  - IP-CIDR,20.226.36.140/32,no-resolve
+  - IP-CIDR,20.226.38.105/32,no-resolve
+  - IP-CIDR,20.226.42.137/32,no-resolve
+  - IP-CIDR,20.226.43.135/32,no-resolve
+  - IP-CIDR,20.226.46.7/32,no-resolve
+  - IP-CIDR,20.226.52.74/32,no-resolve
+  - IP-CIDR,20.226.58.166/32,no-resolve
+  - IP-CIDR,20.226.74.46/32,no-resolve
+  - IP-CIDR,20.226.79.66/32,no-resolve
+  - IP-CIDR,20.226.84.92/32,no-resolve
+  - IP-CIDR,20.226.86.24/32,no-resolve
+  - IP-CIDR,20.226.88.108/32,no-resolve
+  - IP-CIDR,20.226.89.95/32,no-resolve
+  - IP-CIDR,20.226.90.193/32,no-resolve
+  - IP-CIDR,20.229.39.104/32,no-resolve
+  - IP-CIDR,20.229.39.45/32,no-resolve
+  - IP-CIDR,20.230.143.90/32,no-resolve
+  - IP-CIDR,20.230.203.236/32,no-resolve
+  - IP-CIDR,20.230.47.206/32,no-resolve
+  - IP-CIDR,20.230.54.10/32,no-resolve
+  - IP-CIDR,20.234.111.90/32,no-resolve
+  - IP-CIDR,20.235.145.149/32,no-resolve
+  - IP-CIDR,20.236.106.138/32,no-resolve
+  - IP-CIDR,20.236.141.128/32,no-resolve
+  - IP-CIDR,20.236.64.56/32,no-resolve
+  - IP-CIDR,20.237.159.17/32,no-resolve
+  - IP-CIDR,20.237.181.163/32,no-resolve
+  - IP-CIDR,20.237.207.200/32,no-resolve
+  - IP-CIDR,20.237.223.82/32,no-resolve
+  - IP-CIDR,20.240.192.70/32,no-resolve
+  - IP-CIDR,20.240.247.233/32,no-resolve
+  - IP-CIDR,20.242.106.26/32,no-resolve
+  - IP-CIDR,20.242.22.99/32,no-resolve
+  - IP-CIDR,20.242.88.209/32,no-resolve
+  - IP-CIDR,20.245.11.12/32,no-resolve
+  - IP-CIDR,20.245.11.229/32,no-resolve
+  - IP-CIDR,20.245.239.248/32,no-resolve
+  - IP-CIDR,20.246.3.13/32,no-resolve
+  - IP-CIDR,20.248.121.10/32,no-resolve
+  - IP-CIDR,20.248.204.134/32,no-resolve
+  - IP-CIDR,20.25.136.71/32,no-resolve
+  - IP-CIDR,20.25.140.215/32,no-resolve
+  - IP-CIDR,20.25.144.79/32,no-resolve
+  - IP-CIDR,20.25.176.169/32,no-resolve
+  - IP-CIDR,20.25.232.108/32,no-resolve
+  - IP-CIDR,20.250.8.66/32,no-resolve
+  - IP-CIDR,20.253.201.211/32,no-resolve
+  - IP-CIDR,20.27.32.48/32,no-resolve
+  - IP-CIDR,20.29.106.142/32,no-resolve
+  - IP-CIDR,20.29.109.127/32,no-resolve
+  - IP-CIDR,20.29.73.138/32,no-resolve
+  - IP-CIDR,20.29.78.164/32,no-resolve
+  - IP-CIDR,20.29.83.156/32,no-resolve
+  - IP-CIDR,20.29.94.5/32,no-resolve
+  - IP-CIDR,20.3.97.14/32,no-resolve
+  - IP-CIDR,20.37.248.26/32,no-resolve
+  - IP-CIDR,20.37.47.202/32,no-resolve
+  - IP-CIDR,20.38.171.133/32,no-resolve
+  - IP-CIDR,20.38.5.158/32,no-resolve
+  - IP-CIDR,20.4.36.230/32,no-resolve
+  - IP-CIDR,20.41.103.173/32,no-resolve
+  - IP-CIDR,20.41.220.129/32,no-resolve
+  - IP-CIDR,20.41.223.46/32,no-resolve
+  - IP-CIDR,20.41.97.13/32,no-resolve
+  - IP-CIDR,20.42.209.232/32,no-resolve
+  - IP-CIDR,20.42.216.2/32,no-resolve
+  - IP-CIDR,20.44.48.204/32,no-resolve
+  - IP-CIDR,20.45.59.121/32,no-resolve
+  - IP-CIDR,20.46.119.239/32,no-resolve
+  - IP-CIDR,20.46.180.229/32,no-resolve
+  - IP-CIDR,20.48.96.69/32,no-resolve
+  - IP-CIDR,20.50.123.47/32,no-resolve
+  - IP-CIDR,20.53.245.54/32,no-resolve
+  - IP-CIDR,20.55.129.73/32,no-resolve
+  - IP-CIDR,20.55.173.90/32,no-resolve
+  - IP-CIDR,20.57.67.181/32,no-resolve
+  - IP-CIDR,20.58.186.41/32,no-resolve
+  - IP-CIDR,20.59.119.195/32,no-resolve
+  - IP-CIDR,20.61.69.127/32,no-resolve
+  - IP-CIDR,20.63.211.30/32,no-resolve
+  - IP-CIDR,20.63.218.125/32,no-resolve
+  - IP-CIDR,20.63.57.32/32,no-resolve
+  - IP-CIDR,20.65.237.43/32,no-resolve
+  - IP-CIDR,20.66.44.126/32,no-resolve
+  - IP-CIDR,20.67.98.144/32,no-resolve
+  - IP-CIDR,20.69.180.146/32,no-resolve
+  - IP-CIDR,20.69.27.102/32,no-resolve
+  - IP-CIDR,20.69.44.76/32,no-resolve
+  - IP-CIDR,20.70.109.186/32,no-resolve
+  - IP-CIDR,20.70.112.76/32,no-resolve
+  - IP-CIDR,20.70.32.20/32,no-resolve
+  - IP-CIDR,20.70.66.73/32,no-resolve
+  - IP-CIDR,20.70.72.196/32,no-resolve
+  - IP-CIDR,20.74.221.21/32,no-resolve
+  - IP-CIDR,20.78.149.97/32,no-resolve
+  - IP-CIDR,20.78.168.55/32,no-resolve
+  - IP-CIDR,20.78.240.51/32,no-resolve
+  - IP-CIDR,20.80.28.195/32,no-resolve
+  - IP-CIDR,20.80.39.1/32,no-resolve
+  - IP-CIDR,20.83.246.205/32,no-resolve
+  - IP-CIDR,20.85.214.85/32,no-resolve
+  - IP-CIDR,20.85.245.104/32,no-resolve
+  - IP-CIDR,20.86.156.204/32,no-resolve
+  - IP-CIDR,20.89.101.223/32,no-resolve
+  - IP-CIDR,20.89.130.145/32,no-resolve
+  - IP-CIDR,20.89.216.20/32,no-resolve
+  - IP-CIDR,20.89.229.203/32,no-resolve
+  - IP-CIDR,20.89.236.125/32,no-resolve
+  - IP-CIDR,20.89.241.218/32,no-resolve
+  - IP-CIDR,20.89.40.149/32,no-resolve
+  - IP-CIDR,20.89.54.131/32,no-resolve
+  - IP-CIDR,20.89.98.73/32,no-resolve
+  - IP-CIDR,20.9.39.246/32,no-resolve
+  - IP-CIDR,20.9.6.44/32,no-resolve
+  - IP-CIDR,20.9.65.240/32,no-resolve
+  - IP-CIDR,20.92.121.243/32,no-resolve
+  - IP-CIDR,20.92.18.45/32,no-resolve
+  - IP-CIDR,20.92.244.157/32,no-resolve
+  - IP-CIDR,20.92.244.176/32,no-resolve
+  - IP-CIDR,20.92.245.118/32,no-resolve
+  - IP-CIDR,20.94.77.217/32,no-resolve
+  - IP-CIDR,20.97.10.7/32,no-resolve
+  - IP-CIDR,20.97.113.13/32,no-resolve
+  - IP-CIDR,20.97.18.7/32,no-resolve
+  - IP-CIDR,20.97.28.35/32,no-resolve
+  - IP-CIDR,20.97.3.92/32,no-resolve
+  - IP-CIDR,20.97.4.136/32,no-resolve
+  - IP-CIDR,20.97.67.8/32,no-resolve
+  - IP-CIDR,20.98.53.205/32,no-resolve
+  - IP-CIDR,20.98.94.72/32,no-resolve
+  - IP-CIDR,23.100.103.59/32,no-resolve
+  - IP-CIDR,23.100.36.27/32,no-resolve
+  - IP-CIDR,23.100.84.202/32,no-resolve
+  - IP-CIDR,23.101.123.148/32,no-resolve
+  - IP-CIDR,23.101.216.138/32,no-resolve
+  - IP-CIDR,23.101.220.4/32,no-resolve
+  - IP-CIDR,23.101.222.84/32,no-resolve
+  - IP-CIDR,23.101.226.95/32,no-resolve
+  - IP-CIDR,4.150.28.152/32,no-resolve
+  - IP-CIDR,4.150.48.254/32,no-resolve
+  - IP-CIDR,4.151.125.58/32,no-resolve
+  - IP-CIDR,4.151.146.120/32,no-resolve
+  - IP-CIDR,4.151.150.176/32,no-resolve
+  - IP-CIDR,4.151.162.218/32,no-resolve
+  - IP-CIDR,4.151.164.142/32,no-resolve
+  - IP-CIDR,4.151.166.30/32,no-resolve
+  - IP-CIDR,4.151.178.112/32,no-resolve
+  - IP-CIDR,4.151.182.10/32,no-resolve
+  - IP-CIDR,4.151.200.38/32,no-resolve
+  - IP-CIDR,4.151.204.68/32,no-resolve
+  - IP-CIDR,4.151.50.34/32,no-resolve
+  - IP-CIDR,4.154.76.98/32,no-resolve
+  - IP-CIDR,4.154.79.100/32,no-resolve
+  - IP-CIDR,4.155.146.196/32,no-resolve
+  - IP-CIDR,4.155.233.173/32,no-resolve
+  - IP-CIDR,4.190.156.139/32,no-resolve
+  - IP-CIDR,4.190.204.74/32,no-resolve
+  - IP-CIDR,4.193.122.227/32,no-resolve
+  - IP-CIDR,4.193.188.169/32,no-resolve
+  - IP-CIDR,4.197.155.147/32,no-resolve
+  - IP-CIDR,4.197.172.116/32,no-resolve
+  - IP-CIDR,4.197.185.255/32,no-resolve
+  - IP-CIDR,4.198.120.198/32,no-resolve
+  - IP-CIDR,4.201.106.68/32,no-resolve
+  - IP-CIDR,4.201.106.74/32,no-resolve
+  - IP-CIDR,4.201.155.22/32,no-resolve
+  - IP-CIDR,4.201.169.177/32,no-resolve
+  - IP-CIDR,4.201.186.94/32,no-resolve
+  - IP-CIDR,4.201.217.80/32,no-resolve
+  - IP-CIDR,4.201.73.50/32,no-resolve
+  - IP-CIDR,4.201.89.247/32,no-resolve
+  - IP-CIDR,4.213.138.217/32,no-resolve
+  - IP-CIDR,4.217.222.97/32,no-resolve
+  - IP-CIDR,4.217.235.100/32,no-resolve
+  - IP-CIDR,4.218.14.95/32,no-resolve
+  - IP-CIDR,4.223.117.119/32,no-resolve
+  - IP-CIDR,4.225.200.166/32,no-resolve
+  - IP-CIDR,4.225.221.123/32,no-resolve
+  - IP-CIDR,4.228.201.208/32,no-resolve
+  - IP-CIDR,4.232.88.121/32,no-resolve
+  - IP-CIDR,4.242.133.59/32,no-resolve
+  - IP-CIDR,4.245.198.13/32,no-resolve
+  - IP-CIDR,4.246.114.35/32,no-resolve
+  - IP-CIDR,4.255.183.181/32,no-resolve
+  - IP-CIDR,4.255.228.31/32,no-resolve
+  - IP-CIDR,40.112.161.169/32,no-resolve
+  - IP-CIDR,40.115.140.113/32,no-resolve
+  - IP-CIDR,40.115.143.140/32,no-resolve
+  - IP-CIDR,40.118.236.137/32,no-resolve
+  - IP-CIDR,40.124.24.47/32,no-resolve
+  - IP-CIDR,40.124.7.113/32,no-resolve
+  - IP-CIDR,40.64.120.63/32,no-resolve
+  - IP-CIDR,40.74.72.113/32,no-resolve
+  - IP-CIDR,40.74.72.150/32,no-resolve
+  - IP-CIDR,40.75.170.15/32,no-resolve
+  - IP-CIDR,40.80.93.99/32,no-resolve
+  - IP-CIDR,48.193.40.95/32,no-resolve
+  - IP-CIDR,48.193.41.10/32,no-resolve
+  - IP-CIDR,48.193.41.165/32,no-resolve
+  - IP-CIDR,48.193.42.115/32,no-resolve
+  - IP-CIDR,48.193.42.165/32,no-resolve
+  - IP-CIDR,48.193.43.27/32,no-resolve
+  - IP-CIDR,48.193.46.27/32,no-resolve
+  - IP-CIDR,48.193.47.255/32,no-resolve
+  - IP-CIDR,51.103.128.240/32,no-resolve
+  - IP-CIDR,51.104.228.147/32,no-resolve
+  - IP-CIDR,51.105.39.183/32,no-resolve
+  - IP-CIDR,51.107.168.125/32,no-resolve
+  - IP-CIDR,51.107.175.203/32,no-resolve
+  - IP-CIDR,51.107.225.131/32,no-resolve
+  - IP-CIDR,51.107.225.155/32,no-resolve
+  - IP-CIDR,51.107.227.17/32,no-resolve
+  - IP-CIDR,51.107.238.19/32,no-resolve
+  - IP-CIDR,51.107.238.43/32,no-resolve
+  - IP-CIDR,51.11.190.65/32,no-resolve
+  - IP-CIDR,51.116.210.160/32,no-resolve
+  - IP-CIDR,51.116.220.101/32,no-resolve
+  - IP-CIDR,51.116.24.47/32,no-resolve
+  - IP-CIDR,51.116.3.148/32,no-resolve
+  - IP-CIDR,51.116.3.174/32,no-resolve
+  - IP-CIDR,51.116.3.178/32,no-resolve
+  - IP-CIDR,51.116.3.185/32,no-resolve
+  - IP-CIDR,51.116.81.203/32,no-resolve
+  - IP-CIDR,51.116.82.1/32,no-resolve
+  - IP-CIDR,51.116.84.241/32,no-resolve
+  - IP-CIDR,51.116.89.102/32,no-resolve
+  - IP-CIDR,51.116.89.99/32,no-resolve
+  - IP-CIDR,51.124.193.231/32,no-resolve
+  - IP-CIDR,51.4.112.173/32,no-resolve
+  - IP-CIDR,51.57.168.20/32,no-resolve
+  - IP-CIDR,51.57.68.153/32,no-resolve
+  - IP-CIDR,51.57.79.182/32,no-resolve
+  - IP-CIDR,52.140.123.35/32,no-resolve
+  - IP-CIDR,52.140.124.30/32,no-resolve
+  - IP-CIDR,52.140.192.106/32,no-resolve
+  - IP-CIDR,52.141.0.43/32,no-resolve
+  - IP-CIDR,52.141.4.125/32,no-resolve
+  - IP-CIDR,52.141.4.85/32,no-resolve
+  - IP-CIDR,52.141.64.228/32,no-resolve
+  - IP-CIDR,52.143.181.161/32,no-resolve
+  - IP-CIDR,52.148.5.163/32,no-resolve
+  - IP-CIDR,52.150.160.195/32,no-resolve
+  - IP-CIDR,52.150.164.49/32,no-resolve
+  - IP-CIDR,52.150.192.178/32,no-resolve
+  - IP-CIDR,52.154.179.138/32,no-resolve
+  - IP-CIDR,52.157.177.65/32,no-resolve
+  - IP-CIDR,52.157.77.98/32,no-resolve
+  - IP-CIDR,52.159.141.180/32,no-resolve
+  - IP-CIDR,52.161.44.89/32,no-resolve
+  - IP-CIDR,52.173.106.93/32,no-resolve
+  - IP-CIDR,52.173.14.148/32,no-resolve
+  - IP-CIDR,52.173.68.32/32,no-resolve
+  - IP-CIDR,52.176.127.161/32,no-resolve
+  - IP-CIDR,52.180.153.90/32,no-resolve
+  - IP-CIDR,52.182.134.239/32,no-resolve
+  - IP-CIDR,52.187.232.160/32,no-resolve
+  - IP-CIDR,52.188.105.61/32,no-resolve
+  - IP-CIDR,52.188.151.95/32,no-resolve
+  - IP-CIDR,52.188.65.158/32,no-resolve
+  - IP-CIDR,52.188.70.97/32,no-resolve
+  - IP-CIDR,52.189.110.97/32,no-resolve
+  - IP-CIDR,52.190.193.191/32,no-resolve
+  - IP-CIDR,52.190.199.20/32,no-resolve
+  - IP-CIDR,52.225.92.238/32,no-resolve
+  - IP-CIDR,52.230.160.227/32,no-resolve
+  - IP-CIDR,52.230.89.145/32,no-resolve
+  - IP-CIDR,52.233.237.91/32,no-resolve
+  - IP-CIDR,52.233.253.172/32,no-resolve
+  - IP-CIDR,52.234.38.201/32,no-resolve
+  - IP-CIDR,52.234.45.139/32,no-resolve
+  - IP-CIDR,52.236.51.132/32,no-resolve
+  - IP-CIDR,52.237.113.253/32,no-resolve
+  - IP-CIDR,52.238.209.196/32,no-resolve
+  - IP-CIDR,52.241.5.84/32,no-resolve
+  - IP-CIDR,52.241.6.99/32,no-resolve
+  - IP-CIDR,52.243.62.231/32,no-resolve
+  - IP-CIDR,52.243.63.233/32,no-resolve
+  - IP-CIDR,52.247.69.68/32,no-resolve
+  - IP-CIDR,52.248.40.170/32,no-resolve
+  - IP-CIDR,52.253.104.78/32,no-resolve
+  - IP-CIDR,52.253.109.199/32,no-resolve
+  - IP-CIDR,52.253.109.90/32,no-resolve
+  - IP-CIDR,52.253.94.230/32,no-resolve
+  - IP-CIDR,52.255.236.197/32,no-resolve
+  - IP-CIDR,57.154.22.182/32,no-resolve
+  - IP-CIDR,57.154.34.112/32,no-resolve
+  - IP-CIDR,57.154.34.216/32,no-resolve
+  - IP-CIDR,57.154.36.159/32,no-resolve
+  - IP-CIDR,57.154.40.120/32,no-resolve
+  - IP-CIDR,57.154.42.34/32,no-resolve
+  - IP-CIDR,57.154.43.65/32,no-resolve
+  - IP-CIDR,57.154.51.173/32,no-resolve
+  - IP-CIDR,57.154.55.99/32,no-resolve
+  - IP-CIDR,57.154.65.61/32,no-resolve
+  - IP-CIDR,57.154.67.255/32,no-resolve
+  - IP-CIDR,57.156.64.73/32,no-resolve
+  - IP-CIDR,64.236.175.115/32,no-resolve
+  - IP-CIDR,68.155.152.41/32,no-resolve
+  - IP-CIDR,68.211.146.249/32,no-resolve
+  - IP-CIDR,68.221.131.157/32,no-resolve
+  - IP-CIDR,68.221.142.180/32,no-resolve
+  - IP-CIDR,68.221.176.216/32,no-resolve
+  - IP-CIDR,68.221.193.248/32,no-resolve
+  - IP-CIDR,68.221.200.92/32,no-resolve
+  - IP-CIDR,68.221.67.93/32,no-resolve
+  - IP-CIDR,68.221.70.192/32,no-resolve
+  - IP-CIDR,68.221.76.47/32,no-resolve
+  - IP-CIDR,70.153.147.32/32,no-resolve
+  - IP-CIDR,70.153.147.7/32,no-resolve
+  - IP-CIDR,70.153.147.96/32,no-resolve
+  - IP-CIDR,70.153.148.19/32,no-resolve
+  - IP-CIDR,70.153.150.120/32,no-resolve
+  - IP-CIDR,70.153.151.108/32,no-resolve
+  - IP-CIDR,70.153.151.223/32,no-resolve
+  - IP-CIDR,70.153.184.76/32,no-resolve
+  - IP-CIDR,70.153.185.177/32,no-resolve
+  - IP-CIDR,70.153.185.178/32,no-resolve
+  - IP-CIDR,70.153.83.155/32,no-resolve
+  - IP-CIDR,72.146.20.246/32,no-resolve
+  - IP-CIDR,72.146.30.82/32,no-resolve
+  - IP-CIDR,72.146.45.116/32,no-resolve
+  - IP-CIDR,72.146.46.71/32,no-resolve
+  - IP-CIDR,74.152.48.241/32,no-resolve
+  - IP-CIDR,74.152.49.125/32,no-resolve
+  - IP-CIDR,74.152.49.195/32,no-resolve
+  - IP-CIDR,74.152.64.2/31,no-resolve
+  - IP-CIDR,74.152.64.218/32,no-resolve
+  - IP-CIDR,74.152.64.238/32,no-resolve
+  - IP-CIDR,74.152.65.165/32,no-resolve
+  - IP-CIDR,74.152.65.198/32,no-resolve
+  - IP-CIDR,74.152.65.43/32,no-resolve
+  - IP-CIDR,74.152.65.58/32,no-resolve
+  - IP-CIDR,74.152.66.182/32,no-resolve
+  - IP-CIDR,74.152.66.187/32,no-resolve
+  - IP-CIDR,74.152.66.189/32,no-resolve
+  - IP-CIDR,74.152.66.229/32,no-resolve
+  - IP-CIDR,74.152.67.132/32,no-resolve
+  - IP-CIDR,74.152.68.175/32,no-resolve
+  - IP-CIDR,74.159.28.251/32,no-resolve
+  - IP-CIDR,74.159.49.46/32,no-resolve
+  - IP-CIDR,74.159.51.124/32,no-resolve
+  - IP-CIDR,74.159.51.54/32,no-resolve
+  - IP-CIDR,74.159.91.163/32,no-resolve
+  - IP-CIDR,74.225.202.57/32,no-resolve
+  - IP-CIDR,74.225.219.218/32,no-resolve
+  - IP-CIDR,74.234.73.171/32,no-resolve
+  - IP-CIDR,74.234.97.129/32,no-resolve
+  - IP-CIDR,74.235.172.182/32,no-resolve
+  - IP-CIDR,74.248.120.121/32,no-resolve
+  - IP-CIDR,74.248.132.250/32,no-resolve
+  - IP-CIDR,74.248.133.172/32,no-resolve
+  - IP-CIDR,74.248.136.89/32,no-resolve
+  - IP-CIDR,74.248.139.136/32,no-resolve
+  - IP-CIDR,74.248.139.85/32,no-resolve
+  - IP-CIDR,74.248.148.7/32,no-resolve
+  - IP-CIDR,74.248.19.80/32,no-resolve
+  - IP-CIDR,74.248.21.91/32,no-resolve
+  - IP-CIDR,74.248.21.95/32,no-resolve
+  - IP-CIDR,74.248.32.176/32,no-resolve
+  - IP-CIDR,74.248.32.218/32,no-resolve
+  - IP-CIDR,74.248.33.152/32,no-resolve
+  - IP-CIDR,74.248.34.11/32,no-resolve
+  - IP-CIDR,74.248.35.102/32,no-resolve
+  - IP-CIDR,74.248.35.12/32,no-resolve
+  - IP-CIDR,74.248.35.125/32,no-resolve
+  - IP-CIDR,74.248.36.40/32,no-resolve
+  - IP-CIDR,74.248.37.11/32,no-resolve
+  - IP-CIDR,74.248.37.119/32,no-resolve
+  - IP-CIDR,74.248.39.132/32,no-resolve
+  - IP-CIDR,74.248.99.89/32,no-resolve
+  - IP-CIDR,74.249.153.227/32,no-resolve
+  - IP-CIDR,74.249.207.14/32,no-resolve
+  - IP-CIDR,74.249.241.198/32,no-resolve
+  - IP-CIDR,74.249.249.6/32,no-resolve
+  - IP-CIDR,74.7.105.213/32,no-resolve
+  - IP-CIDR,74.7.105.82/32,no-resolve
+  - IP-CIDR,74.7.106.15/32,no-resolve
+  - IP-CIDR,74.7.32.105/32,no-resolve
+  - IP-CIDR,74.7.32.111/32,no-resolve
+  - IP-CIDR,74.7.32.190/32,no-resolve
+  - IP-CIDR,74.7.32.207/32,no-resolve
+  - IP-CIDR,74.7.32.33/32,no-resolve
+  - IP-CIDR,74.7.32.69/32,no-resolve
+  - IP-CIDR,74.7.33.139/32,no-resolve
+  - IP-CIDR,74.7.33.140/32,no-resolve
+  - IP-CIDR,74.7.33.71/32,no-resolve
+  - IP-CIDR,85.211.177.52/32,no-resolve
+  - IP-CIDR,85.211.179.105/32,no-resolve
+  - IP-CIDR,85.211.180.16/32,no-resolve
+  - IP-CIDR,85.211.180.65/32,no-resolve
+  - IP-CIDR,85.211.181.109/32,no-resolve
+  - IP-CIDR,85.211.181.129/32,no-resolve
+  - IP-CIDR,85.211.181.198/32,no-resolve
+  - IP-CIDR,85.211.182.61/32,no-resolve
+  - IP-CIDR,85.211.183.194/32,no-resolve
+  - IP-CIDR,85.211.193.130/32,no-resolve
+  - IP-CIDR,85.211.195.125/32,no-resolve
+  - IP-CIDR,85.211.197.223/32,no-resolve
+  - IP-CIDR,85.211.240.84/32,no-resolve
+  - IP-CIDR,85.211.241.13/32,no-resolve
+  - IP-CIDR,85.211.245.172/32,no-resolve
+  - IP-CIDR,85.211.245.237/32,no-resolve
+  - IP-CIDR,85.211.247.42/32,no-resolve
+  - IP-CIDR,85.211.247.9/32,no-resolve
+  - IP-CIDR,85.211.248.220/32,no-resolve
+  - IP-CIDR,9.160.160.178/32,no-resolve
+  - IP-CIDR,9.160.160.218/32,no-resolve
+  - IP-CIDR,9.160.161.150/32,no-resolve
+  - IP-CIDR,9.160.162.11/32,no-resolve
+  - IP-CIDR,9.160.163.154/32,no-resolve
+  - IP-CIDR,9.160.163.160/32,no-resolve
+  - IP-CIDR,9.160.164.236/32,no-resolve
+  - IP-CIDR,9.160.165.137/32,no-resolve
+  - IP-CIDR,9.160.165.37/32,no-resolve
+  - IP-CIDR,9.160.35.238/32,no-resolve
+  - IP-CIDR,9.160.36.206/32,no-resolve
+  - IP-CIDR,9.160.37.102/32,no-resolve
+  - IP-CIDR,9.160.37.127/32,no-resolve
+  - IP-CIDR,9.160.37.213/32,no-resolve
+  - IP-CIDR,9.160.37.69/32,no-resolve
+  - IP-CIDR,9.205.154.223/32,no-resolve
+  - IP-CIDR,9.205.158.44/32,no-resolve
+  - IP-CIDR,9.205.159.112/32,no-resolve
+  - IP-CIDR,9.205.159.128/32,no-resolve
+  - IP-CIDR,9.205.159.144/32,no-resolve
+  - IP-CIDR,9.205.24.29/32,no-resolve
+  - IP-CIDR,9.205.248.20/31,no-resolve
+  - IP-CIDR,9.205.248.226/32,no-resolve
+  - IP-CIDR,9.205.248.42/32,no-resolve
+  - IP-CIDR,9.205.248.77/32,no-resolve
+  - IP-CIDR,9.205.250.126/32,no-resolve
+  - IP-CIDR,9.205.250.159/32,no-resolve
+  - IP-CIDR,9.205.250.31/32,no-resolve
+  - IP-CIDR,9.205.251.250/32,no-resolve
+  - IP-CIDR,9.205.251.252/32,no-resolve
+  - IP-CIDR,9.205.27.108/32,no-resolve
+  - IP-CIDR,9.205.27.214/32,no-resolve
+  - IP-CIDR,9.205.31.157/32,no-resolve
+  - IP-CIDR,9.205.31.3/32,no-resolve
+  - IP-CIDR,9.205.88.233/32,no-resolve
+  - IP-CIDR,9.205.89.33/32,no-resolve
+  - IP-CIDR,9.205.91.41/32,no-resolve
+  - IP-CIDR,9.205.94.183/32,no-resolve
+  - IP-CIDR,9.205.94.184/31,no-resolve
