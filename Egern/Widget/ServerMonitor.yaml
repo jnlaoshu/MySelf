@@ -1,7 +1,7 @@
 # ==========================================
 # 📌 模块名称: 服务器监控 (Server Monitor) 单组件配置
 # ✨ 主要功能: 提供服务器监控面板的可视化配置。支持配置多达 5 台服务器的 SSH 硬件直连，可控制轮播频率、断开重试容错等高级设定。
-# 🔗 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/ServerMonitor.yaml
+# 🔗 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/ServerMonitor.yaml
 # ⏱️ 更新时间: 2026.03.31 10:00
 # ==========================================
 
@@ -138,7 +138,7 @@ env_schema:
 scriptings:
   - generic:
       name: 服务器监控
-      script_url: https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/ServerMonitor.js
+      script_url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/ServerMonitor.js
       timeout: 10
 
 widgets:

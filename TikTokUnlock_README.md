@@ -83,22 +83,22 @@ https://raw.githubusercontent.com/Semporia/TikTok-Unlock/master/Surge/TikTok.lis
 
 **日本**
 ```
-https://raw.githubusercontent.com/laoshur/MySelf/master/Stash/Script/TikTokUnlock/TikTok-JP.stoverride
+https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Stash/Script/TikTokUnlock/TikTok-JP.stoverride
 ```
 
 **台湾**
 ```
-https://raw.githubusercontent.com/laoshur/MySelf/master/Stash/Script/TikTokUnlock/TikTok-TW.stoverride
+https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Stash/Script/TikTokUnlock/TikTok-TW.stoverride
 ```
 
 **韩国**
 ```
-https://raw.githubusercontent.com/laoshur/MySelf/master/Stash/Script/TikTokUnlock/TikTok-KR.stoverride
+https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Stash/Script/TikTokUnlock/TikTok-KR.stoverride
 ```
 
 **美国**
 ```
-https://raw.githubusercontent.com/laoshur/MySelf/master/Stash/Script/TikTokUnlock/TikTok-US.stoverride
+https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Stash/Script/TikTokUnlock/TikTok-US.stoverride
 ```
 
 3、添加以下`分流`

@@ -2,7 +2,7 @@
  * ==========================================
  * 📌 代码名称: 📅 岁时黄历（节气流转全览版）小组件
  * ✨ 特色功能: 深度融合农历信息、传统宜忌、星座运势与最近四大节气动态追踪，全面支持 iOS 系统深浅模式自适应切换。
- * 🔗 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/Almanac.js
+ * 🔗 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/Almanac.js
  * ⏱️ 更新时间: 2026-03-16 (日历跳转功能版)
  * ==========================================
  */

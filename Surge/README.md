@@ -4,16 +4,16 @@
 
 ### 全局配置：
 
-* [Config.conf](https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Surge/Config.conf)
+* [Config.conf](https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Surge/Config.conf)
 
 ### 脚本订阅配置：
 * [Panel.sgmodule](https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Surge/Panel.sgmodule) 面板订阅
 
-* [Script.sgmodule](https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Surge/Script.sgmodule) 脚本订阅
+* [Script.sgmodule](https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Surge/Script.sgmodule) 脚本订阅
 
-* [Cookie.sgmodule](https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Surge/Cookie.sgmodule) 获取Cookie订阅
+* [Cookie.sgmodule](https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Surge/Cookie.sgmodule) 获取Cookie订阅
 
-* [Task.sgmodule](https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Surge/Task.sgmodule) 定时任务订阅
+* [Task.sgmodule](https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Surge/Task.sgmodule) 定时任务订阅
 
 ### TikTok 解锁：
 

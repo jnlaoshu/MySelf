@@ -7,7 +7,7 @@
  * • 农历引擎：本地计算干支、生肖、农历日期及二十四节气（完美修复跨时区及当月首节气匹配漏洞）。
  * • 远程数据：请求 openApiData 获取宜忌、冲煞及运势评分，网络异常时支持本地容错降级。
  * • 顶部角标：支持「星座」与「周次」双模式切换。星座模式可附带教学周进度，周次模式纯净显示年/周次及年内天数。
- * 🔗 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/Almanac.js
+ * 🔗 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/Almanac.js
  * ⏱️ 更新时间: 2026.06.20 21:50
  * ==========================================
  */

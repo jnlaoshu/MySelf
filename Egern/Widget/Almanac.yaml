@@ -1,7 +1,7 @@
 # ==========================================
 # 📌 模块名称: 岁时黄历 Widget
 # ✨ 主要功能: 三尺寸自适应，农历双引擎，支持黄历角标切换与教学周配置。
-# 🔗 https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/Almanac.yaml
+# 🔗 https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/Almanac.yaml
 # ⏱️ 2026.03.30 10:00
 # ==========================================
 
@@ -38,7 +38,7 @@ env_schema:
 scriptings:
   - generic:
       name: 岁时黄历
-      script_url: https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/Almanac.js
+      script_url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/Almanac.js
 
 widgets:
   - name: 岁时黄历

@@ -8,4 +8,4 @@
 
 ### 全局配置：
 
-* [Profile.yaml](https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Mihomo/ClashParty/Profile.yaml)
+* [Profile.yaml](https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Mihomo/ClashParty/Profile.yaml)

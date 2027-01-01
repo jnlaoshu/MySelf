@@ -9,43 +9,43 @@
 
 **📦 模块大合集安装链接 (YAML)：**
 ```http
-https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/Widgets.yaml
+https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/Widgets.yaml
 ````
 -----
 
 ## 🧩 组件特色功能与安装指引
 
 ### 1. 📅 岁时黄历 (Almanac)
-🔗 **源码链接：** [Almanac.js](https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/Almanac.js)
-🔗 **模块链接：** [Almanac.yaml](https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/Almanac.yaml)
+🔗 **源码链接：** [Almanac.js](https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/Almanac.js)
+🔗 **模块链接：** [Almanac.yaml](https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/Almanac.yaml)
 * **核心推算**：实时推算公农历、干支生肖、时辰及未来 4 个节气的倒数天数。
 * **数据聚合**：调用开放 API 获取每日宜忌、冲煞方位与运势星级评定。
 * **专属定制**：右上角角标支持在“星座”与“当年/当月周次”双模式间动态切换；在星座模式下，还支持外挂显示“教学周”进度。
 
 ### 2. ⏳ 时光倒数 (Countdown)
-🔗 **源码链接：** [Countdown.js](https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/Countdown.js)
-🔗 **模块链接：** [Countdown.yaml](https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/Countdown.yaml)
+🔗 **源码链接：** [Countdown.js](https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/Countdown.js)
+🔗 **模块链接：** [Countdown.yaml](https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/Countdown.yaml)
 * **核心展示**：提取并按就近时间排序展示未来法定、民俗与国际节日。
 * **个性配置**：高度可定制，支持设定最多 6 个专属纪念日；支持一键开关春假/秋假，以及 A 股期指/期权金融交割日显示。
 * **智能置顶**：提供倒数 ≤200 天自动触发的专属节假日置顶机制。
 
 ### 3. 🌐 实时网络信息 (Network Info)
-🔗 **源码链接：** [NetworkInfo.js](https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/NetworkInfo.js)
-🔗 **模块链接：** [NetworkInfo.yaml](https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/NetworkInfo.yaml)
+🔗 **源码链接：** [NetworkInfo.js](https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/NetworkInfo.js)
+🔗 **模块链接：** [NetworkInfo.yaml](https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/NetworkInfo.yaml)
 * **状态侦测**：实时侦测内网、本地与代理节点 IP 及详尽地理位置，智能映射国旗 Emoji。
 * **深度测速**：解析 ASN 与防欺诈风险评分，动态测算 Ping 延迟并分级警示。
 * **便捷交互**：精准识别 Wi-Fi 或蜂窝网络代际状态及当前运营商，支持点击唤起官方营业厅 App。
 
 ### 4. ⛽ 全国油价 (Gas Price)
-🔗 **源码链接：** [GasPrice.js](https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/GasPrice.js)
-🔗 **模块链接：** [GasPrice.yaml](https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/GasPrice.yaml)
+🔗 **源码链接：** [GasPrice.js](https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/GasPrice.js)
+🔗 **模块链接：** [GasPrice.yaml](https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/GasPrice.yaml)
 * **实时追踪**：实时抓取指定省市各标号（92/95/98/0号）最新价格与本轮调价涨跌趋势。
 * **趋势倒数**：内置历法推算，精准倒数下轮油价调整窗口（精确到小时）。
 * **底层机制**：采用现代正则解析引擎，配合原生 Flex 布局呈现绝对等宽四宫格。
 
 ### 5. 🖥️ 服务器监控 (Server Monitor)
-🔗 **源码链接：** [ServerMonitor.js](https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/ServerMonitor.js)
-🔗 **模块链接：** [ServerMonitor.yaml](https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/ServerMonitor.yaml)
+🔗 **源码链接：** [ServerMonitor.js](https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/ServerMonitor.js)
+🔗 **模块链接：** [ServerMonitor.yaml](https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/ServerMonitor.yaml)
 * **核心探针**：通过原生 SSH 隧道直连远程 VPS、NAS 或软路由，内置私钥智能解析。
 * **多台轮播**：支持最多配置 5 台服务器，可通过参数自定义轮播切换频率，面板自带页码指示器。
 * **全景面板**：并发抓取并解析 CPU、内存、磁盘占用、温度、系统负载及实时网络上下行速率，**硬核支持 GPU 状态（利用率/显存/温度）及 Docker 容器数量实时侦测**。

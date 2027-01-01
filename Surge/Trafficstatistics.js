@@ -1,10 +1,10 @@
-// 流量统计𝐔𝐑𝐋： https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Surge/Trafficstatistics.js
+// 流量统计𝐔𝐑𝐋： https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Surge/Trafficstatistics.js
 // 𝐅𝐫𝐨𝐦：https://raw.githubusercontent.com/fishingworld/something/main/PanelScripts/trafficstatistics.js
 // 𝐔𝐩𝐝𝐚𝐭𝐞：2022.05.27 14:00
 
 /*
 [Script]
-流量统计 = type=generic,timeout=10,script-path=https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Surge/Trafficstatistics.js,argument=icon=arrow.up.arrow.down.circle&color=#5d84f8
+流量统计 = type=generic,timeout=10,script-path=https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Surge/Trafficstatistics.js,argument=icon=arrow.up.arrow.down.circle&color=#5d84f8
   对应参数：
     icon：图标
     color：图标颜色

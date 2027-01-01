@@ -3,7 +3,7 @@
 # ✨ 主要功能: 提供组件的全局可视化配置入口。支持黄历角标切换与教学周配置、
 #             专属纪念日设定、节假日置顶、金融交割日开关，
 #             及最多 5 台服务器的轮播监控配置。
-# 🔗 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/Widgets.yaml
+# 🔗 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/Widgets.yaml
 # ⏱️ 更新时间: 2026.03.25
 # ==========================================
 
@@ -187,11 +187,11 @@ env_schema:
 # ─────────────────────────────────────────────────────────────────────────────
 
 scriptings:
-  - generic: { name: 岁时黄历,   script_url: "https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/Almanac.js"       }
-  - generic: { name: 时光倒数,   script_url: "https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/Countdown.js"     }
-  - generic: { name: 网络信息,   script_url: "https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/NetworkInfo.js"   }
-  - generic: { name: 全国油价,   script_url: "https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/GasPrice.js"      }
-  - generic: { name: 服务器监控, script_url: "https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/ServerMonitor.js" }
+  - generic: { name: 岁时黄历,   script_url: "https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/Almanac.js"       }
+  - generic: { name: 时光倒数,   script_url: "https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/Countdown.js"     }
+  - generic: { name: 网络信息,   script_url: "https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/NetworkInfo.js"   }
+  - generic: { name: 全国油价,   script_url: "https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/GasPrice.js"      }
+  - generic: { name: 服务器监控, script_url: "https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/ServerMonitor.js" }
 
 widgets:
   - { name: 岁时黄历,   script_name: 岁时黄历   }

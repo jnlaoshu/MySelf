@@ -8,4 +8,4 @@
 
 ### 全局配置：
 
-* [Profile.yaml](https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Mihomo/ClashVerge/Profile.yaml)
+* [Profile.yaml](https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Mihomo/ClashVerge/Profile.yaml)

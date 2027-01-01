@@ -11,7 +11,7 @@
  * • 容灾容错引擎：内置连接失败异常捕获、指数退避重试与请求防抖机制。
  * • 物理级 UI 对齐：采用底层定高容器与弹性占位隔离方案，实现跨端渲染的像素级防错位对齐。
  *
- * 🔗 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/ServerMonitor.js
+ * 🔗 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/ServerMonitor.js
  * ⏱️ 更新时间: 2026.03.31 10:00
  * ==========================================
  */

@@ -1,5 +1,5 @@
  // 𝐒𝐮𝐫𝐠𝐞𝐏𝐫𝐨 机场信息
- // 𝐔𝐑𝐋： https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Surge/Sub_info.js
+ // 𝐔𝐑𝐋： https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Surge/Sub_info.js
  // 𝐅𝐫𝐨𝐦：https://raw.githubusercontent.com/mieqq/mieqq/master/sub_info.js
  // 𝐔𝐩𝐝𝐚𝐭𝐞：2022.06.13 09:10
  
@@ -13,7 +13,7 @@ Surge配置参考注释,感谢@congcong.
 AmyInfo = select, policy-path=http://sub.info?url=机场节点链接&reset_day=1&alert=1, update-interval=3600
 
 [Script]
-机场信息 = type=http-request,pattern=http://sub\.info,script-path=https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Surge/Sub_info.js,timeout=10
+机场信息 = type=http-request,pattern=http://sub\.info,script-path=https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Surge/Sub_info.js,timeout=10
 ----------------------------------------
 
 脚本不用修改，直接配置就好。

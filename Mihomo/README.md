@@ -11,7 +11,7 @@
 |------|-------------|-------------|
 | 📖 使用指南 | [官方文档](https://clashparty.org/docs/handson) | [官方文档](https://www.clashverge.dev/) |
 | 🆕 更新日志 | [Releases](https://github.com/mihomo-party-org/clash-party/releases) | [Releases](https://github.com/clash-verge-rev/clash-verge-rev/releases/) |
-| ⚙️ 配置文件 | [Profile.yaml](https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Mihomo/ClashParty/Profile.yaml) | [Profile.yaml](https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Mihomo/ClashVerge/Profile.yaml) |
+| ⚙️ 配置文件 | [Profile.yaml](https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Mihomo/ClashParty/Profile.yaml) | [Profile.yaml](https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Mihomo/ClashVerge/Profile.yaml) |
 
 ## 📌 使用
 1. 根据客户端下载对应的 `Profile.yaml`，导入前建议备份原配置。

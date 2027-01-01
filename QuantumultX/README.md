@@ -4,16 +4,16 @@
 
 ### 全局配置：
 
-* [Config.conf](https://raw.githubusercontent.com/jnlaoshu/MySelf/master/QuantumultX/Config.conf)
+* [Config.conf](https://raw.githubusercontent.com/jnlaoshu/MySelf/main/QuantumultX/Config.conf)
 
 ### 脚本订阅配置：
-* [Script.conf](https://raw.githubusercontent.com/jnlaoshu/MySelf/master/QuantumultX/Script.conf) 脚本订阅
+* [Script.conf](https://raw.githubusercontent.com/jnlaoshu/MySelf/main/QuantumultX/Script.conf) 脚本订阅
 
-* [Cookie.conf](https://raw.githubusercontent.com/jnlaoshu/MySelf/master/QuantumultX/Cookie.conf) 获取Cookie订阅
+* [Cookie.conf](https://raw.githubusercontent.com/jnlaoshu/MySelf/main/QuantumultX/Cookie.conf) 获取Cookie订阅
 
 * [Task.json](https://raw.githubusercontent.com/jnlaoshu/MySelf/main/QuantumultX/Task.json) 定时任务订阅
 
-* [StartUpAD.conf](https://raw.githubusercontent.com/jnlaoshu/MySelf/master/QuantumultX/StartUpAD.conf) 去开屏广告
+* [StartUpAD.conf](https://raw.githubusercontent.com/jnlaoshu/MySelf/main/QuantumultX/StartUpAD.conf) 去开屏广告
 
 ### TikTok 解锁：
 

@@ -1,3 +1,23 @@
+# MySelf 自用代理配置仓库
+
+> 更新：2027.01.01 规范整理（自有链接统一 main 分支、失效引用清理、Egern 主配置同步 v13）
+
+## 目录结构
+
+| 目录 | 内容 |
+|---|---|
+| `Egern/` | Egern 主配置 Profile.yaml、去广告模块 Module/、规则集 Rule/、小组件 Widget/ |
+| `Clash/` | Clash 配置与规则集 Rule/ |
+| `Mihomo/` | Clash Party / Clash Verge 配置与规则集 Rule/ |
+| `Surge/` `Loon/` `QuantumultX/` `Shadowrocket/` `Stash/` | 各客户端配置、脚本与规则集 |
+| `Script/` | 通用脚本（京东比价、黄历、网络信息等） |
+| `sing-box/` | sing-box 配置 |
+| `image/` | 策略组图标 |
+| `.github/workflows/` | Build 每日同步上游规则、Convert-and-Distribute 转换分发、ClearCommits |
+
+规则集由工作流每日自动同步上游并转换分发到各客户端目录，请勿手动改 Rule/ 下文件（手动增删放 `Egern/Rule/Manual/`）。
+
+---
 # 源自网络，感谢分享！自用配置，谨慎使用！
 
 ### 特别感谢：

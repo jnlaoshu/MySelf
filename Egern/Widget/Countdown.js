@@ -20,7 +20,7 @@
  * - SHOW_SCHOOL_HOLIDAYS / SHOW_FINANCE_DATES / ENABLE_PRIORITY_SORT / ENABLE_EXCLUSIVE_WEIGHT / ENABLE_WEEKEND_THEME : 功能开关
  * - SMALL_MAX_ITEMS : 小尺寸最大显示条目数，默认 11
  *
- * 仓库地址: https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/Countdown.js
+ * 仓库地址: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/Countdown.js
  * 更新时间: 2026.08.09 23:00
  * ==========================================
  */

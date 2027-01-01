@@ -10,7 +10,7 @@
  * • 测速模块：双向实时网速测试；双轨测速胶囊底座 (仅中/大号启用)。
  * • 稳健防护：3.5秒全局超时熔断机制，杜绝假死白屏。
  *
- * 🔗 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/NetworkInfo.js
+ * 🔗 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/NetworkInfo.js
  * ⏱️ 更新时间: 2026.03.30 10:00
  * ==========================================
  */

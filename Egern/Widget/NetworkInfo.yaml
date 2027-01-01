@@ -1,7 +1,7 @@
 # ==========================================
 # 📌 模块名称: 网络信息 Widget
 # ✨ 主要功能: 实时网络防欺诈侦测，双轨测速胶囊，防假死时间戳水印。
-# 🔗 https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/NetworkInfo.yaml
+# 🔗 https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/NetworkInfo.yaml
 # ⏱️ 2026.03.30 10:00
 # ==========================================
 
@@ -14,7 +14,7 @@ auto_update:
 scriptings:
   - generic:
       name: 网络信息
-      script_url: https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Egern/Widget/NetworkInfo.js
+      script_url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Widget/NetworkInfo.js
 
 widgets:
   - name: 网络信息

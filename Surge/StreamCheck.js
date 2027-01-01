@@ -1,10 +1,10 @@
-// 流媒体解锁检测 𝐔𝐑𝐋： https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Surge/StreamCheck.js
+// 流媒体解锁检测 𝐔𝐑𝐋： https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Surge/StreamCheck.js
 // 𝐅𝐫𝐨𝐦： https://raw.githubusercontent.com/LucaLin233/Luca_Conf/main/Surge/JS/stream-all.js
 // 𝐔𝐩𝐝𝐚𝐭𝐞：2022.05.30 15:30
 
 /*
 [Script]
-流媒体解锁检测 = type=generic, timeout=15, script-path=https://raw.githubusercontent.com/jnlaoshu/MySelf/master/Surge/StreamCheck.js
+流媒体解锁检测 = type=generic, timeout=15, script-path=https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Surge/StreamCheck.js
 [Panel]
 流媒体解锁检测 = script-name=流媒体解锁检测, title=流媒体解锁检测, content="请刷新面板", update-interval=-1
 */
