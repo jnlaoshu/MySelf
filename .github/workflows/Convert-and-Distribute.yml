@@ -2,7 +2,7 @@
 # 工作流：规则转换与多平台分发
 # 更新：2026.12.19（改为 Build 成功后触发分发；依赖钉版本）
 # 注意：blackmatrix7 已于 2026-11-28 归档冻结。2027.01.01 起分三批迁 v2fly：
-#       已切组（第一批 11 组 + Google/Microsoft/Netflix）由 Egern 版转换分发，未切组仍下载冻结版。
+#       已切组（14 组 + AIGC）由 Egern 版转换分发；Direct/Apple/WeChat/BlockHttpDNS/YouTubeMusic 未切，仍下载冻结版待单独评估。
 #
 # 功能：
 #   - 已切 v2fly 组与 AdBlock、AIGC、Telegram 由 Egern 版转换分发到各平台
@@ -81,7 +81,7 @@ jobs:
 
           SOURCE_MAP = {
               "AdBlock": "AdGuard DNS Filter, AdRules, AWAvenue",
-              "AIGC": "blackmatrix7, ConnersHua, Repcz",
+              "AIGC": "v2fly/domain-list-community, ConnersHua, Repcz, SukkaW",
               "Telegram": "blackmatrix7, SukkaW",
               "Bing": "v2fly/domain-list-community",
               "Disney": "v2fly/domain-list-community",
@@ -491,7 +491,7 @@ jobs:
 
           SOURCE_MAP = {
               "AdBlock": "AdGuard DNS Filter, AdRules, AWAvenue",
-              "AIGC": "blackmatrix7, ConnersHua, Repcz",
+              "AIGC": "v2fly/domain-list-community, ConnersHua, Repcz, SukkaW",
               "Telegram": "blackmatrix7, SukkaW",
               "Bing": "v2fly/domain-list-community",
               "Disney": "v2fly/domain-list-community",

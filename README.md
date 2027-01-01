@@ -1,6 +1,6 @@
 # MySelf 自用代理配置仓库
 
-> 更新：2027.01.01 规范整理（自有链接统一 main 分支、失效引用清理、Egern 主配置同步 v13）
+> 更新：2027.01.01 规则上游迁移 C 方案三批完成（v2fly 多源），Build 定时北京时间每天 06:17
 
 ## 目录结构
 
@@ -13,11 +13,11 @@
 | `Script/` | 通用脚本（京东比价、黄历、网络信息等） |
 | `sing-box/` | sing-box 配置 |
 | `image/` | 策略组图标 |
-| `.github/workflows/` | Build 每日同步上游规则、Convert-and-Distribute 转换分发、ClearCommits |
+| `.github/workflows/` | Build 每日北京时间 06:17 同步上游规则、Convert-and-Distribute 转换分发、ClearCommits |
 
 规则集由工作流每日自动同步上游并转换分发到各客户端目录，请勿手动改 Rule/ 下文件（手动增删放 `Egern/Rule/Manual/`）。
 
-> ⚠️ 上游状态（2027.01.01 核查）：主要规则上游 blackmatrix7/ios_rule_script 已于 2026-11-28 被作者归档（只读），最后提交 2026-10-27，规则不再更新；归档不影响文件访问，同步工作流仍可正常拉取，但拉到的是冻结内容，规则会随时间逐渐过时。AdBlock（AdGuard/AdRules/AWAvenue）与 AIGC、Telegram 的其他合并源不受影响。替代上游迁移待定，确定前维持现状。
+> 上游状态（2027.01.01 迁移）：blackmatrix7/ios_rule_script 已于 2026-11-28 归档冻结。规则同步已分三批迁至 v2fly/domain-list-community（Lan/Twitter 另加 Loyalsoldier geoip，AIGC 保留 ConnersHua/Repcz 并加 SukkaW 合并，Netflix 只换域名、IP 段保留冻结版）。Direct、Apple、WeChat、BlockHttpDNS、YouTubeMusic 五组口径与 v2fly 不同，暂保留 blackmatrix7 冻结同步，待单独评估。Telegram 仍为 blackmatrix7 + SukkaW 合并。Build 定时北京时间每天 06:17，Convert 随 Build 成功后分发。各规则文件头「规则来源」标明实际来源。
 
 ---
 # 源自网络，感谢分享！自用配置，谨慎使用！

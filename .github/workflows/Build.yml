@@ -3,7 +3,8 @@
 # 更新：2026.12.19（actions 版本统一 checkout v5 / setup-python v6）
 # 注意：上游 blackmatrix7/ios_rule_script 已于 2026-11-28 归档冻结（最后提交 2026-10-27）。
 #       2027.01.01 起分三批迁至 v2fly/domain-list-community（+Loyalsoldier geoip/Sukka）：
-#       第一批 11 组、第二批 Google/Microsoft/Netflix 已切 v2fly；未切组仍同步冻结版。
+#       三批迁移完成：14 组 + AIGC 换源已切 v2fly 多源；Direct/Apple/WeChat/BlockHttpDNS/YouTubeMusic 五组口径不同，保留冻结同步待单独评估。
+# 定时：北京时间每天 06:17（cron 17 22 * * * UTC），Convert 随 Build 成功后分发。
 #
 # 主要功能：
 #   - 合并 AdGuard DNS Filter + AdRules + AWAvenue 生成 AdBlock.yaml
@@ -27,7 +28,7 @@ name: Build
 on:
   workflow_dispatch:
   schedule:
-    - cron: "30 0 * * *"
+    - cron: "17 22 * * *"  # 北京时间每天 06:17（赶在早晨使用前完成同步、避开整点排队高峰、上游夜间更新已落定）
 
 concurrency:
   group: build-egern-rules
@@ -134,11 +135,13 @@ jobs:
           # AIGC / Telegram 多源合并
           MERGE_SOURCES = {
               "AIGC": [
-                  "blackmatrix7/OpenAI|https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/OpenAI/OpenAI.list",
-                  "blackmatrix7/Claude|https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Claude/Claude.list",
-                  "blackmatrix7/Gemini|https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Gemini/Gemini.list",
+                  "v2fly/openai|dlc:openai",
+                  "v2fly/anthropic|dlc:anthropic",
+                  "v2fly/google-gemini|dlc:google-gemini",
                   "ConnersHua|https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/AI.list",
                   "Repcz|https://raw.githubusercontent.com/Repcz/Tool/refs/heads/X/Egern/Rules/AI.yaml",
+                  "SukkaW/ai|https://ruleset.skk.moe/List/non_ip/ai.conf",
+                  "SukkaW/ai_ip|https://ruleset.skk.moe/List/ip/ai.conf",
               ],
               "Telegram": [
                   "blackmatrix7|https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Telegram/Telegram.list",
@@ -965,11 +968,18 @@ jobs:
               print("=" * 72)
               all_rules: list[str] = []
               total_skipped = 0
+              dlc_lists = None
               for item in sources:
                   src_name, url = item.split("|", 1)
                   print(f"\n[{src_name}]")
-                  content = download(url, use_cache=USE_CACHE)
-                  rules, skipped = parse_source(content)
+                  if url.startswith("dlc:"):
+                      if dlc_lists is None:
+                          dlc_lists = load_dlc_lists()
+                      rules = dlc_rules({"lists": [url[4:]]}, dlc_lists)
+                      skipped = 0
+                  else:
+                      content = download(url, use_cache=USE_CACHE)
+                      rules, skipped = parse_source(content)
                   if not rules:
                       raise RuntimeError(f"{name}/{src_name}: zero valid rules")
                   print(f"  Valid: {len(rules):,}  Skipped: {skipped}")
@@ -1186,7 +1196,7 @@ jobs:
 
           SOURCE_MAP = {
               "AdBlock": "AdGuard DNS Filter, AdRules, AWAvenue",
-              "AIGC": "blackmatrix7, ConnersHua, Repcz",
+              "AIGC": "v2fly/domain-list-community, ConnersHua, Repcz, SukkaW",
               "Telegram": "blackmatrix7, SukkaW",
               "Bing": "v2fly/domain-list-community",
               "Disney": "v2fly/domain-list-community",
