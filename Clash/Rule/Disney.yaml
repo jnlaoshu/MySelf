@@ -1,28 +1,30 @@
 # 规则名称: Disney
-# 规则统计: 174
-# 规则来源: blackmatrix7/ios_rule_script
+# 规则统计: 222
+# 规则来源: v2fly/domain-list-community
 # 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/Disney.yaml
-# 更新时间: 2027-01-01 15:29:29
+# 更新时间: 2027-01-01 19:49:38
 
 payload:
+  - DOMAIN,disney.my.sentry.io
+  - DOMAIN,disneyplus.com.ssl.sc.omtrdc.net
+  - DOMAIN,espn.hb.omtrdc.net
+  - DOMAIN,espndotcom.tt.omtrdc.net
+  - DOMAIN-SUFFIX,112263.com
+  - DOMAIN-SUFFIX,20thcenturystudios.com
   - DOMAIN-SUFFIX,20thcenturystudios.com.au
   - DOMAIN-SUFFIX,20thcenturystudios.com.br
   - DOMAIN-SUFFIX,20thcenturystudios.jp
   - DOMAIN-SUFFIX,abc-studios.com
   - DOMAIN-SUFFIX,abc.com
   - DOMAIN-SUFFIX,abcnews.com
-  - DOMAIN-SUFFIX,abcnews.edgesuite.net
-  - DOMAIN-SUFFIX,adobedtm.com
   - DOMAIN-SUFFIX,adventuresbydisney.com
   - DOMAIN-SUFFIX,babble.com
   - DOMAIN-SUFFIX,babyzone.com
-  - DOMAIN-SUFFIX,bam.nr-data.net
   - DOMAIN-SUFFIX,bamgrid.com
+  - DOMAIN-SUFFIX,bamtech.net
   - DOMAIN-SUFFIX,beautyandthebeastmusical.co.uk
-  - DOMAIN-SUFFIX,braze.com
-  - DOMAIN-SUFFIX,cdn.optimizely.com
-  - DOMAIN-SUFFIX,conviva.com
-  - DOMAIN-SUFFIX,d9.flashtalking.com
+  - DOMAIN-SUFFIX,callhulu.com
+  - DOMAIN-SUFFIX,detpress.com
   - DOMAIN-SUFFIX,dilcdn.com
   - DOMAIN-SUFFIX,disney-asia.com
   - DOMAIN-SUFFIX,disney-discount.com
@@ -48,7 +50,6 @@ payload:
   - DOMAIN-SUFFIX,disney.com.tw
   - DOMAIN-SUFFIX,disney.cz
   - DOMAIN-SUFFIX,disney.de
-  - DOMAIN-SUFFIX,disney.demdex.net
   - DOMAIN-SUFFIX,disney.dk
   - DOMAIN-SUFFIX,disney.es
   - DOMAIN-SUFFIX,disney.fi
@@ -60,7 +61,6 @@ payload:
   - DOMAIN-SUFFIX,disney.io
   - DOMAIN-SUFFIX,disney.it
   - DOMAIN-SUFFIX,disney.my
-  - DOMAIN-SUFFIX,disney.my.sentry.io
   - DOMAIN-SUFFIX,disney.nl
   - DOMAIN-SUFFIX,disney.no
   - DOMAIN-SUFFIX,disney.ph
@@ -70,7 +70,9 @@ payload:
   - DOMAIN-SUFFIX,disney.ru
   - DOMAIN-SUFFIX,disney.se
   - DOMAIN-SUFFIX,disney.sg
+  - DOMAIN-SUFFIX,disneyaccount.com
   - DOMAIN-SUFFIX,disneyadsales.com
+  - DOMAIN-SUFFIX,disneyanimation.com
   - DOMAIN-SUFFIX,disneyarena.com
   - DOMAIN-SUFFIX,disneyaulani.com
   - DOMAIN-SUFFIX,disneybaby.com
@@ -107,7 +109,6 @@ payload:
   - DOMAIN-SUFFIX,disneypeoplesurveys.com
   - DOMAIN-SUFFIX,disneyplus.bn5x.net
   - DOMAIN-SUFFIX,disneyplus.com
-  - DOMAIN-SUFFIX,disneyplus.com.ssl.sc.omtrdc.net
   - DOMAIN-SUFFIX,disneyprivacycenter.com
   - DOMAIN-SUFFIX,disneyredirects.com
   - DOMAIN-SUFFIX,disneysrivieraresort.com
@@ -119,29 +120,66 @@ payload:
   - DOMAIN-SUFFIX,disneyturkiye.com.tr
   - DOMAIN-SUFFIX,disneytvajobs.com
   - DOMAIN-SUFFIX,disneyworld-go.com
-  - DOMAIN-SUFFIX,dlp-media.com
   - DOMAIN-SUFFIX,dmed.technology
-  - DOMAIN-SUFFIX,dssedge.com
   - DOMAIN-SUFFIX,dssott.com
   - DOMAIN-SUFFIX,dtci.co
   - DOMAIN-SUFFIX,dtci.technology
   - DOMAIN-SUFFIX,edgedatg.com
   - DOMAIN-SUFFIX,espn.co.uk
   - DOMAIN-SUFFIX,espn.com
-  - DOMAIN-SUFFIX,espn.hb.omtrdc.net
   - DOMAIN-SUFFIX,espn.net
   - DOMAIN-SUFFIX,espncdn.com
-  - DOMAIN-SUFFIX,espndotcom.tt.omtrdc.net
   - DOMAIN-SUFFIX,espnqa.com
-  - DOMAIN-SUFFIX,execute-api.us-east-1.amazonaws.com
+  - DOMAIN-SUFFIX,findyourlimits.com
+  - DOMAIN-SUFFIX,freeform.com
+  - DOMAIN-SUFFIX,freehulu.com
+  - DOMAIN-SUFFIX,fxnetwork.com
+  - DOMAIN-SUFFIX,fxnetworks.com
   - DOMAIN-SUFFIX,go-disneyworldgo.com
   - DOMAIN-SUFFIX,go.com
+  - DOMAIN-SUFFIX,hongkongdisneyland.com
+  - DOMAIN-SUFFIX,hooloo.tv
+  - DOMAIN-SUFFIX,hoolu.com
+  - DOMAIN-SUFFIX,hoolu.tv
   - DOMAIN-SUFFIX,hotstar-cdn.net
   - DOMAIN-SUFFIX,hotstar-labs.com
   - DOMAIN-SUFFIX,hotstar.com
   - DOMAIN-SUFFIX,hotstarext.com
   - DOMAIN-SUFFIX,hsprepack.akamaized.net
-  - DOMAIN-SUFFIX,js-agent.newrelic.com
+  - DOMAIN-SUFFIX,hu1u.com
+  - DOMAIN-SUFFIX,huloo.cc
+  - DOMAIN-SUFFIX,huloo.tv
+  - DOMAIN-SUFFIX,hulu.com
+  - DOMAIN-SUFFIX,hulu.jp
+  - DOMAIN-SUFFIX,hulu.tv
+  - DOMAIN-SUFFIX,hulu.us
+  - DOMAIN-SUFFIX,huluaction.com
+  - DOMAIN-SUFFIX,huluad.com
+  - DOMAIN-SUFFIX,huluapp.com
+  - DOMAIN-SUFFIX,huluasks.com
+  - DOMAIN-SUFFIX,hulucall.com
+  - DOMAIN-SUFFIX,hulufree.com
+  - DOMAIN-SUFFIX,hulugans.com
+  - DOMAIN-SUFFIX,hulugermany.com
+  - DOMAIN-SUFFIX,hulugo.com
+  - DOMAIN-SUFFIX,huluim.com
+  - DOMAIN-SUFFIX,huluinstantmessenger.com
+  - DOMAIN-SUFFIX,huluitaly.com
+  - DOMAIN-SUFFIX,hulunet.com
+  - DOMAIN-SUFFIX,hulunetwork.com
+  - DOMAIN-SUFFIX,huluplus.com
+  - DOMAIN-SUFFIX,hulupremium.com
+  - DOMAIN-SUFFIX,hulupurchase.com
+  - DOMAIN-SUFFIX,huluqa.com
+  - DOMAIN-SUFFIX,hulurussia.com
+  - DOMAIN-SUFFIX,huluspain.com
+  - DOMAIN-SUFFIX,hulusports.com
+  - DOMAIN-SUFFIX,hulustream.com
+  - DOMAIN-SUFFIX,huluteam.com
+  - DOMAIN-SUFFIX,hulutv.com
+  - DOMAIN-SUFFIX,huluusa.com
+  - DOMAIN-SUFFIX,joinmaidez.com
+  - DOMAIN-SUFFIX,lucasfilm.com
   - DOMAIN-SUFFIX,marvel.com
   - DOMAIN-SUFFIX,marvel10thanniversary.com
   - DOMAIN-SUFFIX,marveldimensionofheroes.com
@@ -153,12 +191,20 @@ payload:
   - DOMAIN-SUFFIX,marvelsuperwar.com
   - DOMAIN-SUFFIX,mickey.tv
   - DOMAIN-SUFFIX,moviesanywhere.com
+  - DOMAIN-SUFFIX,mushymush.tv
+  - DOMAIN-SUFFIX,myhulu.com
   - DOMAIN-SUFFIX,natgeomaps.com
   - DOMAIN-SUFFIX,nationalgeographic.com
   - DOMAIN-SUFFIX,nationalgeographicpartners.com
   - DOMAIN-SUFFIX,ngeo.com
   - DOMAIN-SUFFIX,nomadlandmovie.ch
+  - DOMAIN-SUFFIX,originalhulu.com
+  - DOMAIN-SUFFIX,payhulu.com
+  - DOMAIN-SUFFIX,pixar.com
   - DOMAIN-SUFFIX,playmation.com
+  - DOMAIN-SUFFIX,registerhulu.com
+  - DOMAIN-SUFFIX,searchlightpictures.com
+  - DOMAIN-SUFFIX,shanghaidisneyresort.com
   - DOMAIN-SUFFIX,shopdisney.com
   - DOMAIN-SUFFIX,shops-disney.com
   - DOMAIN-SUFFIX,sorcerersarena.com
@@ -171,11 +217,13 @@ payload:
   - DOMAIN-SUFFIX,starwarsgalacticstarcruiser.com
   - DOMAIN-SUFFIX,starwarskids.com
   - DOMAIN-SUFFIX,streamingdisney.net
+  - DOMAIN-SUFFIX,thehulubraintrust.com
   - DOMAIN-SUFFIX,themarvelexperiencetour.com
   - DOMAIN-SUFFIX,thestationbymaker.com
   - DOMAIN-SUFFIX,thewaltdisneycompany.com
   - DOMAIN-SUFFIX,thisispolaris.com
+  - DOMAIN-SUFFIX,tokyodisneyresort.jp
+  - DOMAIN-SUFFIX,waltdisneystudios.com
   - DOMAIN-SUFFIX,watchdisneyfe.com
   - DOMAIN-SUFFIX,watchespn.com
-  - PROCESS-NAME,com.disney.datg.videoplatforms.android.abc
-  - PROCESS-NAME,com.disney.disneyplus
+  - DOMAIN-SUFFIX,wwwhuluplus.com

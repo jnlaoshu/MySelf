@@ -1,15 +1,47 @@
 # 规则名称: Bing
-# 规则统计: 9
-# 规则来源: blackmatrix7/ios_rule_script
+# 规则统计: 41
+# 规则来源: v2fly/domain-list-community
 # 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/QuantumultX/Rule/Bing.list
-# 更新时间: 2027-01-01 15:29:29
+# 更新时间: 2027-01-01 19:49:37
 
-HOST-SUFFIX,bing.com,Bing
-HOST-SUFFIX,bing.com.cn,Bing
-HOST-SUFFIX,bing.net,Bing
-HOST-SUFFIX,bingads.com,Bing
-HOST-SUFFIX,bingagencyawards.com,Bing
-HOST-SUFFIX,bingapistatistics.com,Bing
-HOST-SUFFIX,bingsandbox.com,Bing
-HOST-SUFFIX,bingvisualsearch.com,Bing
-HOST-SUFFIX,bingworld.com,Bing
+DOMAIN,bj1.api.bing.com
+DOMAIN,location.microsoft.com
+SUFFIX,bing
+SUFFIX,bing.com
+SUFFIX,bing.com.cn
+SUFFIX,bing.net
+SUFFIX,bing123.com
+SUFFIX,bingads.com
+SUFFIX,bingagencyawards.com
+SUFFIX,bingapis.com
+SUFFIX,bingapistatistics.com
+SUFFIX,bingparachute.com
+SUFFIX,bingsandbox.com
+SUFFIX,bingstatic.com
+SUFFIX,bingvisualsearch.com
+SUFFIX,bingworld.com
+SUFFIX,bluehatnights.com
+SUFFIX,cn.bing.com
+SUFFIX,cn.bing.net
+SUFFIX,cn.mm.bing.net
+SUFFIX,copilot-stg.com
+SUFFIX,copilot.cloud.microsoft
+SUFFIX,copilot.com
+SUFFIX,copilot.microsoft.com
+SUFFIX,dictate.ms
+SUFFIX,ditu.live.com
+SUFFIX,flipwithsurface.com
+SUFFIX,masalladeloslimites.com
+SUFFIX,microsoft-give.com
+SUFFIX,microsoftcloudsummit.com
+SUFFIX,microsoftdiplomados.com
+SUFFIX,microsoftlatamholiday.com
+SUFFIX,microsoftmxfilantropia.com
+SUFFIX,microsoftpartnersolutions.com
+SUFFIX,msunlimitedcloudsummit.com
+SUFFIX,office365love.com
+SUFFIX,office365tw.com
+SUFFIX,r.bing.com
+SUFFIX,renovacionoffice.com
+SUFFIX,sprinklesapp.com
+SUFFIX,th.bing.com

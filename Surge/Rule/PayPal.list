@@ -1,10 +1,10 @@
 # 规则名称: PayPal
-# 规则统计: 248
-# 规则来源: blackmatrix7/ios_rule_script
+# 规则统计: 245
+# 规则来源: v2fly/domain-list-community
 # 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Surge/Rule/PayPal.list
-# 更新时间: 2027-01-01 15:29:30
+# 更新时间: 2027-01-01 19:49:39
 
-DOMAIN-KEYWORD,paypal
+DOMAIN,venmo.s3.amazonaws.com
 DOMAIN-SUFFIX,account-paypal.info
 DOMAIN-SUFFIX,account-paypal.net
 DOMAIN-SUFFIX,account-paypal.org
@@ -115,7 +115,6 @@ DOMAIN-SUFFIX,paypal-mainstreet.net
 DOMAIN-SUFFIX,paypal-marketing.com
 DOMAIN-SUFFIX,paypal-media.com
 DOMAIN-SUFFIX,paypal-merchantloyalty.com
-DOMAIN-SUFFIX,paypal-mktg.com
 DOMAIN-SUFFIX,paypal-mobilemoney.com
 DOMAIN-SUFFIX,paypal-network.org
 DOMAIN-SUFFIX,paypal-notice.com
@@ -238,7 +237,6 @@ DOMAIN-SUFFIX,venmo.com
 DOMAIN-SUFFIX,venmo.info
 DOMAIN-SUFFIX,venmo.net
 DOMAIN-SUFFIX,venmo.org
-DOMAIN-SUFFIX,venmo.s3.amazonaws.com
 DOMAIN-SUFFIX,webmoneyinfo.com
 DOMAIN-SUFFIX,wiremoneytoirelandwithxoomeasierandcheaper.com
 DOMAIN-SUFFIX,www-paypal.info
@@ -251,4 +249,3 @@ DOMAIN-SUFFIX,xoom.io
 DOMAIN-SUFFIX,xoom.net.cn
 DOMAIN-SUFFIX,xoom.us
 DOMAIN-SUFFIX,xoomcom.com
-USER-AGENT,PayPal*

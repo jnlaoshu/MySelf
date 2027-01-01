@@ -1,8 +1,8 @@
 # 规则名称: Lan
-# 规则统计: 142
-# 规则来源: blackmatrix7, Repcz
+# 规则统计: 160
+# 规则来源: v2fly/domain-list-community, Loyalsoldier geoip
 # 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/Lan.yaml
-# 更新时间: 2027-01-01 15:29:30
+# 更新时间: 2027-01-01 19:49:38
 
 payload:
   - DOMAIN,asusrouter.com
@@ -10,10 +10,15 @@ payload:
   - DOMAIN,local.adguard.org
   - DOMAIN,localhost.weixin.qq.com
   - DOMAIN,localhost.work.weixin.qq.com
+  - DOMAIN,miwifi.com
   - DOMAIN,oasisauth.h3c.com
   - DOMAIN,router.asus.com
+  - DOMAIN,routerlogin.com
   - DOMAIN,setmeup.arubanetworks.com
+  - DOMAIN,tplogin.cn
   - DOMAIN,www.asusrouter.com
+  - DOMAIN,www.miwifi.com
+  - DOMAIN,www.routerlogin.com
   - DOMAIN-SUFFIX,1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
   - DOMAIN-SUFFIX,10.in-addr.arpa
   - DOMAIN-SUFFIX,100.100.in-addr.arpa
@@ -107,43 +112,56 @@ payload:
   - DOMAIN-SUFFIX,98.100.in-addr.arpa
   - DOMAIN-SUFFIX,99.100.in-addr.arpa
   - DOMAIN-SUFFIX,a.e.f.ip6.arpa
-  - DOMAIN-SUFFIX,acl4.ssr
   - DOMAIN-SUFFIX,b.e.f.ip6.arpa
   - DOMAIN-SUFFIX,d.f.ip6.arpa
+  - DOMAIN-SUFFIX,example
   - DOMAIN-SUFFIX,hiwifi.com
   - DOMAIN-SUFFIX,home.arpa
+  - DOMAIN-SUFFIX,internal
+  - DOMAIN-SUFFIX,invalid
   - DOMAIN-SUFFIX,kis.v2.scr.kaspersky-labs.com
+  - DOMAIN-SUFFIX,lan
   - DOMAIN-SUFFIX,leike.cc
+  - DOMAIN-SUFFIX,local
+  - DOMAIN-SUFFIX,localdomain
+  - DOMAIN-SUFFIX,localhost
   - DOMAIN-SUFFIX,localhost.ptlogin2.qq.com
   - DOMAIN-SUFFIX,localhost.sec.qq.com
   - DOMAIN-SUFFIX,my.router
-  - DOMAIN-SUFFIX,p.to
   - DOMAIN-SUFFIX,peiluyou.com
   - DOMAIN-SUFFIX,phicomm.me
   - DOMAIN-SUFFIX,plex.direct
   - DOMAIN-SUFFIX,router.ctc
-  - DOMAIN-SUFFIX,routerlogin.com
   - DOMAIN-SUFFIX,tendawifi.com
+  - DOMAIN-SUFFIX,test
   - DOMAIN-SUFFIX,tplinkwifi.net
-  - DOMAIN-SUFFIX,tplogin.cn
   - DOMAIN-SUFFIX,ts.net
-  - DOMAIN-SUFFIX,wifi.cmcc
   - DOMAIN-SUFFIX,zte.home
-  - IP-CIDR,0.0.0.0/8
-  - IP-CIDR,10.0.0.0/8
-  - IP-CIDR,100.64.0.0/10
-  - IP-CIDR,127.0.0.0/8
-  - IP-CIDR,169.254.0.0/16
-  - IP-CIDR,172.16.0.0/12
-  - IP-CIDR,192.0.0.0/24
-  - IP-CIDR,192.0.2.0/24
-  - IP-CIDR,192.168.0.0/16
-  - IP-CIDR,192.88.99.0/24
-  - IP-CIDR,198.18.0.0/15
-  - IP-CIDR,198.51.100.0/24
-  - IP-CIDR,203.0.113.0/24
-  - IP-CIDR,224.0.0.0/3
-  - IP-CIDR6,::/127
-  - IP-CIDR6,fc00::/7
-  - IP-CIDR6,fe80::/10
-  - IP-CIDR6,ff00::/8
+  - IP-CIDR,0.0.0.0/8,no-resolve
+  - IP-CIDR,10.0.0.0/8,no-resolve
+  - IP-CIDR,100.64.0.0/10,no-resolve
+  - IP-CIDR,127.0.0.0/8,no-resolve
+  - IP-CIDR,169.254.0.0/16,no-resolve
+  - IP-CIDR,172.16.0.0/12,no-resolve
+  - IP-CIDR,192.0.0.0/24,no-resolve
+  - IP-CIDR,192.0.2.0/24,no-resolve
+  - IP-CIDR,192.168.0.0/16,no-resolve
+  - IP-CIDR,192.31.196.0/24,no-resolve
+  - IP-CIDR,192.52.193.0/24,no-resolve
+  - IP-CIDR,192.88.99.0/24,no-resolve
+  - IP-CIDR,198.18.0.0/15,no-resolve
+  - IP-CIDR,198.51.100.0/24,no-resolve
+  - IP-CIDR,203.0.113.0/24,no-resolve
+  - IP-CIDR,224.0.0.0/3,no-resolve
+  - IP-CIDR6,100::/64,no-resolve
+  - IP-CIDR6,2001::/23,no-resolve
+  - IP-CIDR6,2001:db8::/32,no-resolve
+  - IP-CIDR6,2620:4f:8000::/48,no-resolve
+  - IP-CIDR6,3fff::/20,no-resolve
+  - IP-CIDR6,5f00::/16,no-resolve
+  - IP-CIDR6,64:ff9b:1::/48,no-resolve
+  - IP-CIDR6,64:ff9b::/96,no-resolve
+  - IP-CIDR6,::/127,no-resolve
+  - IP-CIDR6,fc00::/7,no-resolve
+  - IP-CIDR6,fe80::/10,no-resolve
+  - IP-CIDR6,ff00::/8,no-resolve

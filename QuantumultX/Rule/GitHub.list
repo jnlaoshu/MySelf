@@ -1,37 +1,50 @@
 # 规则名称: GitHub
-# 规则统计: 31
-# 规则来源: blackmatrix7/ios_rule_script
+# 规则统计: 44
+# 规则来源: v2fly/domain-list-community
 # 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/QuantumultX/Rule/GitHub.list
-# 更新时间: 2027-01-01 15:29:29
+# 更新时间: 2027-01-01 19:49:38
 
-HOST-KEYWORD,github,GitHub
-HOST-SUFFIX,atom.io,GitHub
-HOST-SUFFIX,dependabot.com,GitHub
-HOST-SUFFIX,ghcr.io,GitHub
-HOST-SUFFIX,git.io,GitHub
-HOST-SUFFIX,github-atom-io-herokuapp-com.freetls.fastly.net,GitHub
-HOST-SUFFIX,github-avatars.oss-cn-hongkong.aliyuncs.com,GitHub
-HOST-SUFFIX,github-cloud.s3.amazonaws.com,GitHub
-HOST-SUFFIX,github.blog,GitHub
-HOST-SUFFIX,github.com,GitHub
-HOST-SUFFIX,github.community,GitHub
-HOST-SUFFIX,github.dev,GitHub
-HOST-SUFFIX,github.io,GitHub
-HOST-SUFFIX,githubapp.com,GitHub
-HOST-SUFFIX,githubassets.com,GitHub
-HOST-SUFFIX,githubcopilot.com,GitHub
-HOST-SUFFIX,githubhackathon.com,GitHub
-HOST-SUFFIX,githubnext.com,GitHub
-HOST-SUFFIX,githubpreview.dev,GitHub
-HOST-SUFFIX,githubstatus.com,GitHub
-HOST-SUFFIX,githubuniverse.com,GitHub
-HOST-SUFFIX,githubusercontent.com,GitHub
-HOST-SUFFIX,myoctocat.com,GitHub
-HOST-SUFFIX,npm.community,GitHub
-HOST-SUFFIX,npmjs.com,GitHub
-HOST-SUFFIX,npmjs.org,GitHub
-HOST-SUFFIX,opensource.guide,GitHub
-HOST-SUFFIX,rawgit.com,GitHub
-HOST-SUFFIX,rawgithub.com,GitHub
-HOST-SUFFIX,repo.new,GitHub
-HOST-SUFFIX,thegithubshop.com,GitHub
+DOMAIN,copilot-telemetry-service.githubusercontent.com
+DOMAIN,copilot-telemetry.githubusercontent.com
+DOMAIN,copilotprodattachments.blob.core.windows.net
+DOMAIN,github-api.arkoselabs.com
+DOMAIN,github-cloud.s3.amazonaws.com
+DOMAIN,github-production-release-asset-2e65be.s3.amazonaws.com
+DOMAIN,github-production-repository-file-5c1aeb.s3.amazonaws.com
+DOMAIN,github-production-repository-image-32fea6.s3.amazonaws.com
+DOMAIN,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
+DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com
+DOMAIN,production-copilot-host-westus.webpubsub.azure.com
+SUFFIX,atom.io
+SUFFIX,cafe.github.com
+SUFFIX,collector.github.com
+SUFFIX,dependabot.com
+SUFFIX,gh.io
+SUFFIX,ghcr.io
+SUFFIX,ghe.com
+SUFFIX,git.io
+SUFFIX,github.ai
+SUFFIX,github.blog
+SUFFIX,github.career
+SUFFIX,github.com
+SUFFIX,github.community
+SUFFIX,github.dev
+SUFFIX,github.io
+SUFFIX,githubapp.com
+SUFFIX,githubassets.com
+SUFFIX,githubcopilot.com
+SUFFIX,githubhackathon.com
+SUFFIX,githubnext.com
+SUFFIX,githubpreview.dev
+SUFFIX,githubstatus.com
+SUFFIX,githubsupport.com
+SUFFIX,githubuniverse.com
+SUFFIX,githubusercontent.com
+SUFFIX,myoctocat.com
+SUFFIX,npm.community
+SUFFIX,npmjs.com
+SUFFIX,npmjs.org
+SUFFIX,octocaptcha.com
+SUFFIX,opensource.guide
+SUFFIX,repo.new
+SUFFIX,thegithubshop.com

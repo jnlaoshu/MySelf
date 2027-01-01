@@ -1,10 +1,80 @@
 # 规则名称: Instagram
-# 规则统计: 4
-# 规则来源: blackmatrix7/ios_rule_script
+# 规则统计: 74
+# 规则来源: v2fly/domain-list-community
 # 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/QuantumultX/Rule/Instagram.list
-# 更新时间: 2027-01-01 15:29:30
+# 更新时间: 2027-01-01 19:49:38
 
-HOST-KEYWORD,instagram,Instagram
-HOST-SUFFIX,cdninstagram.com,Instagram
-HOST-SUFFIX,instagr.am,Instagram
-HOST-SUFFIX,instagram.com,Instagram
+SUFFIX,achat-followers-instagram.com
+SUFFIX,acheter-followers-instagram.com
+SUFFIX,acheterdesfollowersinstagram.com
+SUFFIX,acheterfollowersinstagram.com
+SUFFIX,bookstagram.com
+SUFFIX,carstagram.com
+SUFFIX,cdninstagram.com
+SUFFIX,chickstagram.com
+SUFFIX,graph-fallback.instagram.com
+SUFFIX,graph.instagram.com
+SUFFIX,ig.me
+SUFFIX,igcdn.com
+SUFFIX,igsonar.com
+SUFFIX,igtv.com
+SUFFIX,imstagram.com
+SUFFIX,imtagram.com
+SUFFIX,instaadder.com
+SUFFIX,instachecker.com
+SUFFIX,instafallow.com
+SUFFIX,instafollower.com
+SUFFIX,instagainer.com
+SUFFIX,instagda.com
+SUFFIX,instagify.com
+SUFFIX,instagmania.com
+SUFFIX,instagor.com
+SUFFIX,instagram-brand.com
+SUFFIX,instagram-engineering.com
+SUFFIX,instagram-help.com
+SUFFIX,instagram-press.com
+SUFFIX,instagram-press.net
+SUFFIX,instagram.com
+SUFFIX,instagramci.com
+SUFFIX,instagramcn.com
+SUFFIX,instagramdi.com
+SUFFIX,instagramhashtags.net
+SUFFIX,instagramhilecim.com
+SUFFIX,instagramhilesi.org
+SUFFIX,instagramium.com
+SUFFIX,instagramizlenme.com
+SUFFIX,instagramkusu.com
+SUFFIX,instagramlogin.com
+SUFFIX,instagramm.com
+SUFFIX,instagramn.com
+SUFFIX,instagrampartners.com
+SUFFIX,instagramphoto.com
+SUFFIX,instagramq.com
+SUFFIX,instagramsepeti.com
+SUFFIX,instagramtakipcisatinal.net
+SUFFIX,instagramtakiphilesi.com
+SUFFIX,instagramtips.com
+SUFFIX,instagramtr.com
+SUFFIX,instagran.com
+SUFFIX,instagranm.com
+SUFFIX,instagrem.com
+SUFFIX,instagrm.com
+SUFFIX,instagtram.com
+SUFFIX,instagy.com
+SUFFIX,instamgram.com
+SUFFIX,instangram.com
+SUFFIX,instanttelegram.com
+SUFFIX,instaplayer.net
+SUFFIX,instastyle.tv
+SUFFIX,instgram.com
+SUFFIX,intagram.com
+SUFFIX,intagrm.com
+SUFFIX,intgram.com
+SUFFIX,kingstagram.com
+SUFFIX,lnstagram-help.com
+SUFFIX,oninstagram.com
+SUFFIX,online-instagram.com
+SUFFIX,onlineinstagram.com
+SUFFIX,theinstagramhack.com
+SUFFIX,web-instagram.net
+SUFFIX,wwwinstagram.com
