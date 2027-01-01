@@ -1,6 +1,6 @@
 # 名称：Egern 自用配置（laoshu）
 # 引用：https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Profile.yaml
-# 更新：2027-01-01（同步 v13：银联/银行域名直连绕过、msmp 拦截、HDB/BTN/PTP 强制直连）
+# 更新：2027-01-02（DNS 按规则集分流、直连与真实IP移入自建模块、Loyalsoldier 国内域名集、Lan 本地名优先）
 # 说明：订阅版（Sub-Store AllServer），不含自建节点凭据。
 # 适配版本：Egern 2.22.0（TestFlight Build 804）
 # 主要功能：地区 Smart 选优、AIGC/PayPal 美国稳定、国内直连与境外代理、
@@ -20,48 +20,7 @@ hide_vpn_icon: false                 # 不隐藏状态栏 VPN 图标
 vif_only: true
 block_quic: true
 close_connections_on_policy_change: true
-bypass_tunnel_proxy:
-- '*.cmbc.com.cn'
-- '*.psbc.com'
-- '*.cgbchina.com.cn'
-- '*.cmbchina.com'
-- '*.citicbank.com'
-- '*.ecitic.com'
-- '*.cib.com.cn'
-- '*.bocd.com.cn'
-- '*.abchina.com.cn'
-- '*.icbc.com.cn'
-- '*.pingan.com'
-- '*.spdb.com.cn'
-- '*.ccb.com'
-- '*.boc.cn'
-- '*.bankcomm.com'
-- '*.snccb.com'
-- '*.unionpay.com'
-- '*.unionpayintl.com'
-- '*.unionpaysecure.com'
-- '*.95516.com'
-- '*.95516.net'
-- '*.abchina.com'
-- '*.cebbank.com'
-- '*.cmbimg.com'
-- '*.cmbimg.cn'
-- '*.cmbt.cn'
-- '*.bankofchina.com'
-- '*.icbc-ltd.com'
-- '*.qpic.cn'
-- '*.gtimg.cn'
-- '*.gtimg.com'
-- '*.qlogo.cn'
-- '*.tc.qq.com'
-- '*.wx.qq.com'
-- '*.wechat.com'
-- '*.weixin.com'
-- '*.video.qq.com'
-- '*.hdbits.org'
-- '*.broadcasthe.net'
-- '*.passthepopcorn.me'
-- '*.byr.pt'  # 校园网 IPv6 直连：绕过隧道走系统路由（见规则处注释）
+# bypass_tunnel_proxy / real_ip_domains 已移入模块「直连与真实IP列表」(Egern/Module/SkipProxy.yaml)
 hijack_dns:
 - '*:53'
 
@@ -113,6 +72,31 @@ dns:
     - https://doh.pub/dns-query
 
   forward:
+  # Lan 本地名优先于规则集：局域网后缀交系统解析，保留名直接拒绝（防泄漏到上游）
+  - domain_suffix:
+      match: lan
+      value: system
+  - domain_suffix:
+      match: home.arpa
+      value: system
+  - domain_suffix:
+      match: local
+      value: reject
+  - domain_suffix:
+      match: arpa
+      value: reject
+  - domain_suffix:
+      match: internal
+      value: reject
+  - domain_suffix:
+      match: test
+      value: reject
+  - domain_suffix:
+      match: example
+      value: reject
+  - domain_suffix:
+      match: localhost
+      value: reject
 
   - domain_suffix:
       match: oracle.com
@@ -298,10 +282,88 @@ dns:
       match: toutiaocdn.com
       value: ByteDNS
 
+  # DNS 按规则集分流（2027-01-02）：直连类走 DNSPod，代理类走 Default，广告类拒绝解析。
+  - proxy_rule_set:
+      match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Lan.yaml
+      value: system
+      update_interval: 604800
+  - proxy_rule_set:
+      match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/AdBlock.yaml
+      value: reject
+      update_interval: 604800
+  - proxy_rule_set:
+      match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/BlockHttpDNS.yaml
+      value: reject
+      update_interval: 604800
+  - proxy_rule_set:
+      match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Apple.yaml
+      value: DNSPod
+      update_interval: 604800
+  - proxy_rule_set:
+      match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/WeChat.yaml
+      value: DNSPod
+      update_interval: 604800
+  - proxy_rule_set:
+      match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Microsoft.yaml
+      value: DNSPod
+      update_interval: 604800
+  - proxy_rule_set:
+      match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/AIGC.yaml
+      value: Default
+      update_interval: 604800
+  - proxy_rule_set:
+      match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/PayPal.yaml
+      value: Default
+      update_interval: 604800
+  - proxy_rule_set:
+      match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/GitHub.yaml
+      value: Default
+      update_interval: 604800
+  - proxy_rule_set:
+      match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Bing.yaml
+      value: Default
+      update_interval: 604800
+  - proxy_rule_set:
+      match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Spotify.yaml
+      value: Default
+      update_interval: 604800
+  - proxy_rule_set:
+      match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/TikTok.yaml
+      value: Default
+      update_interval: 604800
+  - proxy_rule_set:
+      match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Netflix.yaml
+      value: Default
+      update_interval: 604800
+  - proxy_rule_set:
+      match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Disney.yaml
+      value: Default
+      update_interval: 604800
+  - proxy_rule_set:
+      match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/HBO.yaml
+      value: Default
+      update_interval: 604800
+  - proxy_rule_set:
+      match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Telegram.yaml
+      value: Default
+      update_interval: 604800
+  - proxy_rule_set:
+      match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Twitter.yaml
+      value: Default
+      update_interval: 604800
+  - proxy_rule_set:
+      match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Instagram.yaml
+      value: Default
+      update_interval: 604800
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Direct.yaml
       value: DNSPod
       update_interval: 604800
+  # Loyalsoldier 国内域名集（geosite:cn 展开，约10.8万条）：解析走国内 DNS
+  - proxy_rule_set:
+      match: https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/direct.txt
+      value: DNSPod
+      update_interval: 86400
 
   - domain_suffix:
       match: itunes.apple.com
@@ -310,30 +372,6 @@ dns:
       match: apps.apple.com
       value: Default
 
-  - domain_suffix:
-      match: lan
-      value: system
-  - domain_suffix:
-      match: home.arpa
-      value: system
-  - domain_suffix:
-      match: local
-      value: reject
-  - domain_suffix:
-      match: arpa
-      value: reject
-  - domain_suffix:
-      match: internal
-      value: reject
-  - domain_suffix:
-      match: test
-      value: reject
-  - domain_suffix:
-      match: example
-      value: reject
-  - domain_suffix:
-      match: localhost
-      value: reject
 
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/YouTubeMusic.yaml
@@ -397,87 +435,6 @@ dns:
   skip_tls_verify: false
 
 # 三、真实 IP 域名（不使用 Fake-IP 的域名）
-real_ip_domains:
-- '*.lan'
-- '*.local'
-- '*.home.arpa'
-- '*.tailscale.net'
-- '*.apple-dns.net'
-- '*.safebrowsing.apple'
-- setup.icloud.com
-- '*.push.apple.com'
-- ocsp.apple.com
-- ocsp2.apple.com
-- find.synology.com
-- '*.synology.me'
-- '*.myqcloud.com'
-- '*.myqnapcloud.com'
-- '*.routerlogin.net'
-- '*.unifi.ui.com'
-- '*.gl-inet.com'
-- router.asus.com
-- '*.battle.net'
-- '*.blzstatic.cn'
-- '*.battlenet.com'
-- '*.battlenet.com.cn'
-- '*.xboxlive.com'
-- xbox.*.microsoft.com
-- '*.stun.playstation.net'
-- '*.srv.nintendo.net'
-- '*.msftncsi.com'
-- '*.msftconnecttest.com'
-- '*.epicgames.com'
-- '*.riotgames.com'
-- '*.steampowered.com'
-- '*.steamcommunity.com'
-- '*.steamstatic.com'
-- '*.nvidia.com'
-
-- '*.oracle.com'
-- '*.oraclecloud.com'
-- '*.cybersource.com'
-- '*.online-metrix.net'
-- '*.hdbits.org'
-- '*.broadcasthe.net'
-- '*.passthepopcorn.me'
-- '*.byr.pt'
-- '*.cmbc.com.cn'
-- '*.psbc.com'
-- '*.cgbchina.com.cn'
-- '*.cmbchina.com'
-- '*.citicbank.com'
-- '*.ecitic.com'
-- '*.cib.com.cn'
-- '*.bocd.com.cn'
-- '*.abchina.com.cn'
-- '*.icbc.com.cn'
-- '*.pingan.com'
-- '*.spdb.com.cn'
-- '*.ccb.com'
-- '*.boc.cn'
-- '*.bankcomm.com'
-- '*.snccb.com'
-- '*.unionpay.com'
-- '*.unionpayintl.com'
-- '*.unionpaysecure.com'
-- '*.95516.com'
-- '*.95516.net'
-- '*.abchina.com'
-- '*.cebbank.com'
-- '*.cmbimg.com'
-- '*.cmbimg.cn'
-- '*.cmbt.cn'
-- '*.bankofchina.com'
-- '*.icbc-ltd.com'
-- '*.qpic.cn'
-- '*.gtimg.cn'
-- '*.gtimg.com'
-- '*.qlogo.cn'
-- '*.qq.com'
-- '*.servicewechat.com'
-- '*.tenpay.com'
-
-# 四、策略组
 policy_groups:
 - auto_test:
     name: 全部节点
@@ -1038,6 +995,11 @@ rules:
     match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Direct.yaml
     policy: DIRECT
     update_interval: 604800
+# Loyalsoldier 国内域名集直连（广告域名已由上方 AdBlock 先拦截）
+- rule_set:
+    match: https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/direct.txt
+    policy: DIRECT
+    update_interval: 86400
 
 - default:
     policy: Proxy
@@ -1153,8 +1115,8 @@ modules:
   url: https://github.com/NSRingo/WeatherKit/releases/latest/download/iRingo.WeatherKit.sgmodule
   update_interval: 259200
   enabled: true
-- name: 跳过代理域名列表（mieqq）
-  url: https://raw.githubusercontent.com/mieqq/mieqq/master/skip-proxy-lists.sgmodule
+- name: 直连与真实IP列表
+  url: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Module/SkipProxy.yaml
   update_interval: 259200
   enabled: true
 - name: 雪球去广告
