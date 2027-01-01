@@ -1,5 +1,5 @@
 #!name=综合电商去广告
-#!desc=2026.12.19 更新 | 覆盖拼多多、京东(含京喜)、淘宝/闲鱼、美团、抖音、快手、小红书、得物、苏宁等主流电商
+#!desc=2027.01.01 更新 | 覆盖拼多多、京东(含京喜)、淘宝/闲鱼、美团、抖音、快手、小红书、得物、苏宁等主流电商
 #!author=AI优化, ZenmoFeiShi, 可莉🅥, QingRex, RuCu6, Maasea, fmz200, zirawell
 #!homepage=https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Module/EcommerceAdBlock.yaml
 
@@ -59,7 +59,7 @@ DOMAIN-SUFFIX,ad.suning.com,REJECT              # 苏宁
 # ==================== 全局兜底 ====================
 IP-CIDR,103.37.155.60/32,REJECT
 
-[Rewrite]
+[Body Rewrite]
 # ================= JQ 数据处理 =================
 # 快手
 http-response-jq ^https:\/\/.*\.(ksapisrv|gifshow)\.com\/rest\/n\/(reskinConfig|sidebarExSquareStyle) 'delpaths([["reskinConfig"],["sidebarExSquareStyle","moreList"],["sidebarExSquareStyle","topList"]]) | .data.sidebarExSquareStyle.commonlyUsedList? |= map(select(.title as $t | $t != "设置" and $t != "历史记录" and $t != "草稿箱" and $t != "我的钱包" and $t != "小程序" and $t != "未成年人模式" and $t != "官方客服" and $t != "内容偏好" and $t != "离线模式" and $t != "稍后再看" and $t != "举报中心" and $t != "挂件"))'
@@ -77,10 +77,5 @@ http-response-jq ^https:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idlehome\.ho
 # 美团
 http-response-jq ^https:\/\/rms\.meituan\.com\/api\/v\d\/rmsmina\/c\/queryShopPortalInfo\? 'delpaths([["data","popUpWindows"]])'
 
-[Script]
-# JD 去广告脚本
-
-# 淘宝/闲鱼 去广告脚本
-
 [MITM]
-hostname = api.pinduoduo.com, acs.m.goofish.com, rms.meituan.com, api.m.jd.com, jxapi.m.jd.com, guide-acs.m.taobao.com, poplayer.template.alibaba.com, *.ksapisrv.com, *.gifshow.com
+hostname = %APPEND% api.pinduoduo.com, acs.m.goofish.com, rms.meituan.com, *.ksapisrv.com, *.gifshow.com
