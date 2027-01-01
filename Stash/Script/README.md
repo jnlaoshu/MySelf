@@ -31,4 +31,4 @@
 
 * [去除微信微博部分广告] https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Stash/Script/WxWbAD.stoverride
 
-* [TikTok解锁] https://github.com/jnlaoshu/MySelf/tree/master/Stash/Script/TikTokUnlock
+* [TikTok解锁] https://github.com/jnlaoshu/MySelf/tree/main/Stash/Script/TikTokUnlock
