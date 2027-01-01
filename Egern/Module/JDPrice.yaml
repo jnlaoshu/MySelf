@@ -1,7 +1,7 @@
 #!name=京东比价
-#!desc=2027.01.01 更新 | 京东App历史价格（商品详情页面查阅）表格
+#!desc=2027-01-01 更新 | 京东 App 商品详情页历史价格表格
 #!arguments=MMMCK_SCRIPT:慢慢买CK
-#!arguments-desc=[参数设置]\n1. MMMCK_SCRIPT:慢慢买CK 脚本前往慢慢买App获取Cookie\n2.避免不必要的重写，禁用请设置为"#"
+#!arguments-desc=[参数设置]\n1. MMMCK_SCRIPT：慢慢买 CK，前往慢慢买 App 获取 Cookie\n2. 避免不必要的重写，禁用请设置为「#」
 #!homepage=https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Module/JDPrice.yaml
 
 [Script]

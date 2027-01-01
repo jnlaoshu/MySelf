@@ -1,13 +1,13 @@
 # ==========================================
-# 📌 模块名称: 一汽奥迪 App 极速净屏模块
-# ✨ 主要功能: 底层拦截开屏广告、首页展位广告、轮播大图以及全域的隐私行为追踪探针。
-# 🔗 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/refs/heads/main/Egern/Module/Audi_AdBlock.yaml
-# ⏱️ 更新时间: 2027.01.01（location 改官方 reject-dict 特殊值，删未用 MITM 主机）
+# 名称：一汽奥迪 App 去广告
+# 功能：拦截开屏广告、首页展位广告、轮播大图与行为追踪探针。
+# 引用：https://raw.githubusercontent.com/jnlaoshu/MySelf/refs/heads/main/Egern/Module/Audi_AdBlock.yaml
+# 更新：2027-01-01（location 改官方 reject-dict 特殊值，删未用 MITM 主机）
 # ==========================================
 name: "一汽奥迪去广告"
-description: "底层阻断一汽奥迪 App 商业广告与行为探针，提升启动速度。"
+description: "拦截一汽奥迪 App 商业广告与行为探针，提升启动速度。"
 
-# --- MITM 解密配置 ---
+# MITM 解密配置
 mitm:
   hostnames:
     - "audi2c.faw-vw.com"

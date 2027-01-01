@@ -1,6 +1,6 @@
-# 𝐥𝐚𝐨𝐬𝐡𝐮@𝐒𝐭𝐚𝐬𝐡 自用配置
-# 𝐔𝐑𝐋： https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Stash/Config.yaml
-# 𝐔𝐩𝐝𝐚𝐭𝐞： 2023.08.07 10:36
+# 名称：Stash 自用配置（laoshu）
+# 引用：https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Stash/Config.yaml
+# 更新：2023-08-07（旧配置，未同步现行口径，谨慎使用）
 
 mixed-port: 7890
 allow-lan: true
@@ -10,7 +10,7 @@ log-level: info
 ipv6: true
 external-controller: :9090
 
-# > 机场流量信息
+# 机场流量信息
 subscribe-url: https://sub.store/download/Server1
 
 proxy-providers:

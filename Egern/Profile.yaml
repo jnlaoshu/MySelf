@@ -1,9 +1,9 @@
-# Egern@laoshu 专用配置
-# 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Profile.yaml
-# 更新时间: 2027.01.01（同步 v13：银联/银行域名直连绕过、msmp 拦截、HDB/BTN/PTP 强制直连）
-# 说明: 订阅版（Sub-Store AllServer），不含自建节点凭据
-# 适配版本: Egern 2.22.0 (TestFlight Build 804)
-# 主要功能：地区 smart 选优、AIGC/PayPal 美国稳定、国内直连境外代理、
+# 名称：Egern 自用配置（laoshu）
+# 引用：https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Profile.yaml
+# 更新：2027-01-01（同步 v13：银联/银行域名直连绕过、msmp 拦截、HDB/BTN/PTP 强制直连）
+# 说明：订阅版（Sub-Store AllServer），不含自建节点凭据。
+# 适配版本：Egern 2.22.0（TestFlight Build 804）
+# 主要功能：地区 Smart 选优、AIGC/PayPal 美国稳定、国内直连与境外代理、
 # Oracle/银行/银联直连绕过、厂商分流 DNS、双层去广告、13 个模块。
 # ⚠️ MITM 密码仍为默认值（公开仓库可见），建议更换：App 内重生成 CA 并同步改下方 ca_passphrase。
 # ⚠️ 维护警告：① MITM excludes 只是给模块兜底，模块 hostname 仍须各自声明；

@@ -1,6 +1,6 @@
-# 𝐥𝐚𝐨𝐬𝐡𝐮@𝐒𝐭𝐚𝐬𝐡 自用配置
-# 𝐔𝐑𝐋： https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Stash/Default.yaml
-# 𝐔𝐩𝐝𝐚𝐭𝐞： 2023.10.29 18:33
+# 名称：Stash 默认配置（laoshu）
+# 引用：https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Stash/Default.yaml
+# 更新：2023-10-29（旧配置，未同步现行口径，谨慎使用）
 
 mixed-port: 7890
 allow-lan: true
@@ -9,17 +9,17 @@ ipv6: false
 mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
-#DNS设置
+# DNS 设置
 dns:
   enable: true
   ipv6: false
   listen: 0.0.0.0:53
-  #DNS服务器
+  # DNS 服务器
   default-nameserver:
     - 223.5.5.5
     - 119.28.28.28
     - system
-  #DoH服务器
+  # DoH 服务器
   nameserver:
     - https://dns.alidns.com/dns-query
     - https://doh.dns.sb/dns-query
