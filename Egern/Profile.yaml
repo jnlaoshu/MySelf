@@ -1,14 +1,22 @@
 # Egern@laoshu 专用配置
 # 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Profile.yaml
-# 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Profile.yaml
 # 更新时间: 2027.01.01（同步 v13：银联/银行域名直连绕过、msmp 拦截、HDB/BTN/PTP 强制直连）
 # 说明: 订阅版（Sub-Store AllServer），不含自建节点凭据
 # 适配版本: Egern 2.22.0 (TestFlight Build 804)
 # 主要功能：地区 smart 选优、AIGC/PayPal 美国稳定、国内直连境外代理、
 # Oracle/银行/银联直连绕过、厂商分流 DNS、双层去广告、13 个模块。
-# MITM 密码为默认 egern，换密码须在 App 内重生成 CA 并同步改文件。
+# ⚠️ MITM 密码仍为默认值（公开仓库可见），建议更换：App 内重生成 CA 并同步改下方 ca_passphrase。
+# ⚠️ 维护警告：① MITM excludes 只是给模块兜底，模块 hostname 仍须各自声明；
+# ② DNS forward 自上而下首个命中，顺序不可乱调（厂商分流在前、通配兜底在后）；
+# ③ 分流规则靠前遮蔽靠后，新增规则先想清与既有规则的遮蔽关系；
+# ④ 「其他节点」filter 是 6 个地区组 filter 的取反合集，改地区组必须同步改它；
+# ⑤ 字节/快手/小红书直连段不可删、不可后移到 TikTok 等规则集之后（snssdk 同时在 TikTok 表内）。
 
 ipv6: false
+http_port: 3080                      # 本地 HTTP 代理端口（恢复 v12 显式设置）
+socks_port: 3090                     # 本地 SOCKS5 代理端口
+allow_external_connections: false    # 禁止局域网内其他设备连接本机代理
+hide_vpn_icon: false                 # 不隐藏状态栏 VPN 图标
 vif_only: true
 block_quic: true
 close_connections_on_policy_change: true
