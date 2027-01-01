@@ -1,4 +1,5 @@
-#!name=YouTube & Music 终极融合版 
+#!name=YouTube & Music 去广告
+#!author=Maasea（脚本），laoshu 整合
 #!desc=2027.01.01 更新 | YouTube & Music 去广告 + 界面净化（kelee.one 字幕脚本已失效 403 已移除，字幕/歌词翻译走 Maasea 参数）
 #!arguments=屏蔽上传按钮:true,屏蔽选段按钮:true,屏蔽Shorts按钮:false,字幕翻译语言:zh-Hans,歌词翻译语言:zh-Hans,启用调试模式:false
 #!arguments-desc=1. 屏蔽参数：[true, false] 2. 翻译参数：[语言代码, off] 3. 开启调试模式可输出日志
@@ -42,4 +43,4 @@ youtube-response = type=http-response, pattern=^https:\/\/youtubei\.googleapis\.
 # MITM 全域配置
 ############################
 [MITM]
-hostname = %APPEND% *.googlevideo.com, youtubei.googleapis.com, www.youtube.com, m.youtube.com, tv.youtube.com, music.youtube.com
+hostname = %APPEND% *.googlevideo.com, youtubei.googleapis.com, www.youtube.com
