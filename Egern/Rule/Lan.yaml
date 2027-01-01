@@ -1,8 +1,8 @@
 # 规则名称: Lan
-# 规则统计: 142
-# 规则来源: blackmatrix7/ios_rule_script
+# 规则统计: 161
+# 规则来源: v2fly/domain-list-community, Loyalsoldier geoip
 # 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Lan.yaml
-# 更新时间: 2026-10-20 13:08:09
+# 更新时间: 2027-01-01 19:48:41
 
 no_resolve: true
 domain_set:
@@ -11,10 +11,15 @@ domain_set:
 - local.adguard.org
 - localhost.weixin.qq.com
 - localhost.work.weixin.qq.com
+- miwifi.com
 - oasisauth.h3c.com
 - router.asus.com
+- routerlogin.com
 - setmeup.arubanetworks.com
+- tplogin.cn
 - www.asusrouter.com
+- www.miwifi.com
+- www.routerlogin.com
 domain_suffix_set:
 - 1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
 - 10.in-addr.arpa
@@ -109,28 +114,33 @@ domain_suffix_set:
 - 98.100.in-addr.arpa
 - 99.100.in-addr.arpa
 - a.e.f.ip6.arpa
-- acl4.ssr
 - b.e.f.ip6.arpa
 - d.f.ip6.arpa
+- example
 - hiwifi.com
 - home.arpa
+- internal
+- invalid
 - kis.v2.scr.kaspersky-labs.com
+- lan
 - leike.cc
+- local
+- localdomain
+- localhost
 - localhost.ptlogin2.qq.com
 - localhost.sec.qq.com
 - my.router
-- p.to
 - peiluyou.com
 - phicomm.me
 - plex.direct
 - router.ctc
-- routerlogin.com
 - tendawifi.com
+- test
 - tplinkwifi.net
-- tplogin.cn
 - ts.net
-- wifi.cmcc
 - zte.home
+domain_regex_set:
+- ^[a-z]([a-z0-9-]{0
 ip_cidr_set:
 - 0.0.0.0/8
 - 10.0.0.0/8
@@ -141,12 +151,22 @@ ip_cidr_set:
 - 192.0.0.0/24
 - 192.0.2.0/24
 - 192.168.0.0/16
+- 192.31.196.0/24
+- 192.52.193.0/24
 - 192.88.99.0/24
 - 198.18.0.0/15
 - 198.51.100.0/24
 - 203.0.113.0/24
 - 224.0.0.0/3
 ip_cidr6_set:
+- 100::/64
+- 2001::/23
+- 2001:db8::/32
+- 2620:4f:8000::/48
+- 3fff::/20
+- 5f00::/16
+- 64:ff9b:1::/48
+- 64:ff9b::/96
 - ::/127
 - fc00::/7
 - fe80::/10

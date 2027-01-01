@@ -1,23 +1,28 @@
 # 规则名称: YouTube
-# 规则统计: 190
-# 规则来源: blackmatrix7/ios_rule_script
+# 规则统计: 197
+# 规则来源: v2fly/domain-list-community
 # 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/YouTube.yaml
-# 更新时间: 2026-08-15 22:27:52
+# 更新时间: 2027-01-01 19:48:41
 
-no_resolve: true
+domain_set:
+- jnn-pa.googleapis.com
+- wide-youtube.l.google.com
+- youtube-ui.l.google.com
+- youtube.googleapis.com
+- youtubeembeddedplayer.googleapis.com
+- youtubei.googleapis.com
+- yt3.googleusercontent.com
 domain_suffix_set:
+- ads.youtube.com
 - ggpht.cn
 - ggpht.com
 - googlevideo.com
-- gvt1.com
-- gvt2.com
 - video.google.com
-- wide-youtube.l.google.com
 - withyoutube.com
 - youtu.be
 - youtube
+- youtube-3rd-party.com
 - youtube-nocookie.com
-- youtube-ui.l.google.com
 - youtube.ae
 - youtube.al
 - youtube.am
@@ -41,11 +46,16 @@ domain_suffix_set:
 - youtube.co.id
 - youtube.co.il
 - youtube.co.in
+- youtube.co.it
 - youtube.co.jp
 - youtube.co.ke
 - youtube.co.kr
 - youtube.co.ma
+- youtube.co.me
+- youtube.co.ni
+- youtube.co.nl
 - youtube.co.nz
+- youtube.co.rs
 - youtube.co.th
 - youtube.co.tz
 - youtube.co.ug
@@ -63,6 +73,7 @@ domain_suffix_set:
 - youtube.com.br
 - youtube.com.by
 - youtube.com.co
+- youtube.com.cy
 - youtube.com.do
 - youtube.com.ec
 - youtube.com.ee
@@ -76,6 +87,7 @@ domain_suffix_set:
 - youtube.com.hr
 - youtube.com.jm
 - youtube.com.jo
+- youtube.com.kh
 - youtube.com.kw
 - youtube.com.lb
 - youtube.com.lv
@@ -108,6 +120,7 @@ domain_suffix_set:
 - youtube.cz
 - youtube.de
 - youtube.dk
+- youtube.ec
 - youtube.ee
 - youtube.es
 - youtube.fi
@@ -117,8 +130,10 @@ domain_suffix_set:
 - youtube.gr
 - youtube.gt
 - youtube.hk
+- youtube.hn
 - youtube.hr
 - youtube.hu
+- youtube.id
 - youtube.ie
 - youtube.in
 - youtube.iq
@@ -129,6 +144,7 @@ domain_suffix_set:
 - youtube.kr
 - youtube.kz
 - youtube.la
+- youtube.li
 - youtube.lk
 - youtube.lt
 - youtube.lu
@@ -170,8 +186,8 @@ domain_suffix_set:
 - youtube.ug
 - youtube.uy
 - youtube.vn
+- youtubebrandcast.com
 - youtubeeducation.com
-- youtubeembeddedplayer.googleapis.com
 - youtubefanfest.com
 - youtubegaming.com
 - youtubego.co.id
@@ -183,20 +199,7 @@ domain_suffix_set:
 - youtubei.googleapis.com
 - youtubekids.com
 - youtubemobilesupport.com
+- youtubemusic.com
+- youtubetv.com
 - yt.be
 - ytimg.com
-domain_keyword_set:
-- youtube
-ip_cidr_set:
-- 172.110.32.0/21
-- 216.73.80.0/20
-ip_cidr6_set:
-- 2620:120:e000::/40
-user_agent_set:
-- '*com.google.ios.youtubemusic*'
-- '*youtube*'
-- '*YouTubeMusic*'
-- com.google.ios.youtube*
-- com.google.ios.youtubemusic*
-- YouTube*
-- YouTubeMusic*

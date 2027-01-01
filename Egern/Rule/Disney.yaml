@@ -1,28 +1,31 @@
 # 规则名称: Disney
-# 规则统计: 173
-# 规则来源: blackmatrix7/ios_rule_script
+# 规则统计: 223
+# 规则来源: v2fly/domain-list-community
 # 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Disney.yaml
-# 更新时间: 2026-08-15 12:15:05
+# 更新时间: 2027-01-01 19:48:41
 
+domain_set:
+- disney.my.sentry.io
+- disneyplus.com.ssl.sc.omtrdc.net
+- espn.hb.omtrdc.net
+- espndotcom.tt.omtrdc.net
 domain_suffix_set:
+- 112263.com
+- 20thcenturystudios.com
 - 20thcenturystudios.com.au
 - 20thcenturystudios.com.br
 - 20thcenturystudios.jp
 - abc-studios.com
 - abc.com
 - abcnews.com
-- abcnews.edgesuite.net
-- adobedtm.com
 - adventuresbydisney.com
 - babble.com
 - babyzone.com
-- bam.nr-data.net
 - bamgrid.com
+- bamtech.net
 - beautyandthebeastmusical.co.uk
-- braze.com
-- cdn.optimizely.com
-- conviva.com
-- d9.flashtalking.com
+- callhulu.com
+- detpress.com
 - dilcdn.com
 - disney-asia.com
 - disney-discount.com
@@ -48,7 +51,6 @@ domain_suffix_set:
 - disney.com.tw
 - disney.cz
 - disney.de
-- disney.demdex.net
 - disney.dk
 - disney.es
 - disney.fi
@@ -60,7 +62,6 @@ domain_suffix_set:
 - disney.io
 - disney.it
 - disney.my
-- disney.my.sentry.io
 - disney.nl
 - disney.no
 - disney.ph
@@ -70,7 +71,9 @@ domain_suffix_set:
 - disney.ru
 - disney.se
 - disney.sg
+- disneyaccount.com
 - disneyadsales.com
+- disneyanimation.com
 - disneyarena.com
 - disneyaulani.com
 - disneybaby.com
@@ -107,7 +110,6 @@ domain_suffix_set:
 - disneypeoplesurveys.com
 - disneyplus.bn5x.net
 - disneyplus.com
-- disneyplus.com.ssl.sc.omtrdc.net
 - disneyprivacycenter.com
 - disneyredirects.com
 - disneysrivieraresort.com
@@ -119,29 +121,66 @@ domain_suffix_set:
 - disneyturkiye.com.tr
 - disneytvajobs.com
 - disneyworld-go.com
-- dlp-media.com
 - dmed.technology
-- dssedge.com
 - dssott.com
 - dtci.co
 - dtci.technology
 - edgedatg.com
 - espn.co.uk
 - espn.com
-- espn.hb.omtrdc.net
 - espn.net
 - espncdn.com
-- espndotcom.tt.omtrdc.net
 - espnqa.com
-- execute-api.us-east-1.amazonaws.com
+- findyourlimits.com
+- freeform.com
+- freehulu.com
+- fxnetwork.com
+- fxnetworks.com
 - go-disneyworldgo.com
 - go.com
+- hongkongdisneyland.com
+- hooloo.tv
+- hoolu.com
+- hoolu.tv
 - hotstar-cdn.net
 - hotstar-labs.com
 - hotstar.com
 - hotstarext.com
 - hsprepack.akamaized.net
-- js-agent.newrelic.com
+- hu1u.com
+- huloo.cc
+- huloo.tv
+- hulu.com
+- hulu.jp
+- hulu.tv
+- hulu.us
+- huluaction.com
+- huluad.com
+- huluapp.com
+- huluasks.com
+- hulucall.com
+- hulufree.com
+- hulugans.com
+- hulugermany.com
+- hulugo.com
+- huluim.com
+- huluinstantmessenger.com
+- huluitaly.com
+- hulunet.com
+- hulunetwork.com
+- huluplus.com
+- hulupremium.com
+- hulupurchase.com
+- huluqa.com
+- hulurussia.com
+- huluspain.com
+- hulusports.com
+- hulustream.com
+- huluteam.com
+- hulutv.com
+- huluusa.com
+- joinmaidez.com
+- lucasfilm.com
 - marvel.com
 - marvel10thanniversary.com
 - marveldimensionofheroes.com
@@ -153,12 +192,20 @@ domain_suffix_set:
 - marvelsuperwar.com
 - mickey.tv
 - moviesanywhere.com
+- mushymush.tv
+- myhulu.com
 - natgeomaps.com
 - nationalgeographic.com
 - nationalgeographicpartners.com
 - ngeo.com
 - nomadlandmovie.ch
+- originalhulu.com
+- payhulu.com
+- pixar.com
 - playmation.com
+- registerhulu.com
+- searchlightpictures.com
+- shanghaidisneyresort.com
 - shopdisney.com
 - shops-disney.com
 - sorcerersarena.com
@@ -171,11 +218,15 @@ domain_suffix_set:
 - starwarsgalacticstarcruiser.com
 - starwarskids.com
 - streamingdisney.net
+- thehulubraintrust.com
 - themarvelexperiencetour.com
 - thestationbymaker.com
 - thewaltdisneycompany.com
 - thisispolaris.com
+- tokyodisneyresort.jp
+- waltdisneystudios.com
 - watchdisneyfe.com
 - watchespn.com
-user_agent_set:
-- Disney+*
+- wwwhuluplus.com
+domain_regex_set:
+- ^hses[1-7]?\.akamaized\.net$

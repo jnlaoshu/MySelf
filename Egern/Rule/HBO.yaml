@@ -1,57 +1,74 @@
 # 规则名称: HBO
-# 规则统计: 49
-# 规则来源: blackmatrix7/ios_rule_script
+# 规则统计: 66
+# 规则来源: v2fly/domain-list-community
 # 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/HBO.yaml
-# 更新时间: 2026-08-15 12:15:05
+# 更新时间: 2027-01-01 19:48:41
 
+domain_set:
+- d1mgq2hv32qvw2.cloudfront.net
 domain_suffix_set:
-- bcbolthboa-a.akamaihd.net
-- cf-images.ap-southeast-1.prod.boltdns.net
+- beforeigners.com
+- brightline.tv
 - cinemax.com
-- dai3fd1oh325y.cloudfront.net
-- execute-api.ap-southeast-1.amazonaws.com
-- execute-api.us-east-1.amazonaws.com
+- discomax.com
+- elpionero.es
 - forthethrone.com
+- h264.io
+- hbo
+- hbo-europe.com
+- hbo.ba
+- hbo.bg
 - hbo.com
 - hbo.com.c.footprint.net
 - hbo.com.edgesuite.net
+- hbo.cz
+- hbo.eu
+- hbo.hr
+- hbo.hu
 - hbo.map.fastly.net
+- hbo.me
+- hbo.mk
+- hbo.pl
+- hbo.ro
+- hbo.rs
+- hbo.sk
+- hboaccess.com
+- hboarchives.com
 - hboasia.com
-- hboasia1-i.akamaihd.net
-- hboasia2-i.akamaihd.net
-- hboasia3-i.akamaihd.net
-- hboasia4-i.akamaihd.net
-- hboasia5-i.akamaihd.net
-- hboasialive.akamaized.net
-- hbogeo.cust.footprint.net
+- hboenterprises.com
+- hboespana.com
 - hbogo.co.th
 - hbogo.com
+- hbogo.cz
 - hbogo.eu
+- hbogo.hu
+- hbogo.sk
 - hbogoasia.com
 - hbogoasia.hk
 - hbogoasia.id
+- hbogoasia.my
 - hbogoasia.ph
 - hbogoasia.sg
 - hbogoasia.tw
-- hbogoprod-vod.akamaized.net
-- hbolb.onwardsmg.com
+- hboinflight.com
+- hbolacontent.net
+- hbolaunchpad.com
+- hbomailman.com
+- hbomax-images.warnermediacdn.com
 - hbomax.com
+- hbomax.eu
 - hbomaxcdn.com
 - hbomaxdash.s.llnwi.net
+- hbomediarelations.com
+- hbonordic.com
+- hbonordic.tv
 - hbonow.com
-- hbounify-prod.evergent.com
-- manifest.prod.boltdns.net
+- hboportugal.com
+- hboprod.com
+- hbospain.com
+- hbotvsales.com
+- homebox.com
+- homeboxoffice.com
 - max.com
 - maxgo.com
-- now-ashare.com
-- now-tv.com
-- now.com
-- now.com.hk
-- nowe.com
-- nowe.hk
-- players.brightcove.net
-- warnermediacdn.com
-- youboranqs01.com
-user_agent_set:
-- HBO%20NOW*
-- HBOMAX*
+- redbyhbo.com
