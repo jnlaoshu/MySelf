@@ -1,11 +1,13 @@
-# 源自网络，感谢分享！自用配置，谨慎使用！
+# Shadowrocket 自用配置
 
-* 只搬运和同步更新大佬脚本，不负责维护脚本.
+源自网络，感谢分享。自用配置，谨慎使用。
 
-### 全局配置：
+仅搬运与同步上游配置和脚本，不维护脚本本身。
+
+### 全局配置
 
 * [Config.conf](https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Shadowrocket/Config.conf)
 
-### TikTok 解锁：
+### TikTok 区域解锁
 
-* [TikTok](https://github.com/jnlaoshu/MySelf/blob/main/Shadowrocket/TikTokUnlock_README.md) 解锁 + 换区 + 发布视频 + 直播 + 点赞评论
+* [TikTok](https://github.com/jnlaoshu/MySelf/blob/main/Shadowrocket/TikTokUnlock_README.md) 区域解锁、换区，以及发布视频、直播、点赞评论说明

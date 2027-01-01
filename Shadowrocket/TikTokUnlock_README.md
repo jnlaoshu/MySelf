@@ -1,4 +1,4 @@
-# TikTok 解锁  + 换区 + 发布视频 + 直播 + 点赞评论
+# TikTok 区域解锁、换区与发布说明
 
 *感谢 [Semporia](https://github.com/Semporia/TikTok-Unlock)分享
 
@@ -22,7 +22,7 @@
 
 ### 关于换区
 
-* 解锁并换区：将`CN`改为想看的国家/地区的2位`大写`英文简写，
+* 解锁并换区：将 `CN` 改为目标国家/地区的 2 位大写英文简写，
 
     * 在`HTTP复写`中，将`CN`的替换值改为`SG`、`MO`、`TW`等即可换区
 
@@ -143,6 +143,6 @@ https://raw.githubusercontent.com/Semporia/TikTok-Unlock/master/Shadowrocket/Tik
 使用说明
 ===
 
-不同观看地区的Tiktok解锁规则，一次仅能使用一个，`切勿多重勾选启用!`，可以如下图导入多个地区规则，但仅启用一个！
+不同观看地区的 TikTok 区域解锁规则一次只能启用一个，切勿多重勾选；可导入多个地区规则，但仅启用其中一个。
 
 ![](https://raw.githubusercontent.com/Infatuation-Fei/explain/main/Picture/Tiktok%E8%AF%B4%E6%98%8E.png)
