@@ -72,6 +72,10 @@ bypass_tunnel_proxy:
 - '*.ts.net'
 - localhost.weixin.qq.com
 real_ip_domains:
+- '*.github.com'
+- github.com
+- '*.githubusercontent.com'
+- '*.githubassets.com'
 - easy-login.10099.com.cn
 - '*-update.xoyocdn.com'
 - id6.me
