@@ -1,0 +1,36 @@
+# 规则名称: Bank
+# 规则统计: 28
+# 规则来源: 手动维护（银行/银联直连名单；与主配置 MITM excludes、SkipProxy 模块 bypass/real_ip 两表四处同步，加银行须四处同改）
+# 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Bank.yaml
+# 更新时间: 2027-01-02
+# 注意: 本文件为手动规则集，已在 Build 工作流 MANUAL_ONLY 排除名单登记，不参与上游同步，勿删登记。
+
+domain_suffix_set:
+- 95516.com
+- 95516.net
+- abchina.com
+- abchina.com.cn
+- bankcomm.com
+- bankofchina.com
+- boc.cn
+- bocd.com.cn
+- ccb.com
+- cebbank.com
+- cgbchina.com.cn
+- cib.com.cn
+- citicbank.com
+- cmbc.com.cn
+- cmbchina.com
+- cmbimg.cn
+- cmbimg.com
+- cmbt.cn
+- ecitic.com
+- icbc-ltd.com
+- icbc.com.cn
+- pingan.com
+- psbc.com
+- snccb.com
+- spdb.com.cn
+- unionpay.com
+- unionpayintl.com
+- unionpaysecure.com
