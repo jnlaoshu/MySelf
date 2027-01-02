@@ -892,7 +892,9 @@ jobs:
           # ------------------------------------------------------------------
           def build_blackmatrix7() -> None:
               merge_names = set(MERGE_SOURCES)
-              excluded = merge_names | {"AdBlock"} | set(V2FLY_GROUPS)
+              # MANUAL_ONLY: 手动维护规则集（Bank/Douyin），不参与 blackmatrix7 隐式同步认领
+              MANUAL_ONLY = {"Bank", "Douyin"}
+              excluded = merge_names | {"AdBlock"} | set(V2FLY_GROUPS) | MANUAL_ONLY
               existing = sorted(
                   p.stem for p in RULE_DIR.glob("*.yaml") if p.stem not in excluded
               )
