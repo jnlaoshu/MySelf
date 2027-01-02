@@ -1,6 +1,6 @@
 # 名称：Egern 自用配置（laoshu）
 # 引用：https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Profile.yaml
-# 更新：2027-01-02（DNS 按规则集分流、直连与真实IP移入自建模块、Loyalsoldier 国内域名集、Lan 本地名优先）
+# 更新：2027-01-02（审计精简：GitHub 显式置顶、Bank/Douyin 规则集、广告瘦身、规则集日更、代理 DNS 回归 Forward 分流）
 # 说明：订阅版（Sub-Store AllServer），不含自建节点凭据。
 # 适配版本：Egern 2.22.0（TestFlight Build 804）
 # 主要功能：地区 Smart 选优、AIGC/PayPal 美国稳定、国内直连与境外代理、
@@ -67,9 +67,6 @@ dns:
     Default:
     - h3://dns.google/dns-query
     - https://cloudflare-dns.com/dns-query
-    ProxyDNS:
-    - h3://dns.alidns.com/dns-query
-    - https://doh.pub/dns-query
 
   forward:
   # Lan 本地名优先于规则集：局域网后缀交系统解析，保留名直接拒绝（防泄漏到上游）
@@ -110,6 +107,13 @@ dns:
   - domain_suffix:
       match: online-metrix.net
       value: DNSPod
+  - domain_suffix:
+      match: sslip.io
+      value: DNSPod
+  - proxy_rule_set:
+      match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Bank.yaml
+      value: DNSPod
+      update_interval: 86400
 
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/reject.txt
@@ -218,75 +222,16 @@ dns:
       match: yximgs.com
       value: DNSPod
 
-  - domain_suffix:
-      match: amemv.com
+  - proxy_rule_set:
+      match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Douyin.yaml
       value: ByteDNS
-  - domain_suffix:
-      match: awemeughun.com
-      value: ByteDNS
-  - domain_suffix:
-      match: bytecdn.cn
-      value: ByteDNS
-  - domain_suffix:
-      match: bytecdn.com
-      value: ByteDNS
-  - domain_suffix:
-      match: bytedance.com
-      value: ByteDNS
-  - domain_suffix:
-      match: bytedns.net
-      value: ByteDNS
-  - domain_suffix:
-      match: bytednsdoc.com
-      value: ByteDNS
-  - domain_suffix:
-      match: bytegoofy.com
-      value: ByteDNS
-  - domain_suffix:
-      match: byteimg.com
-      value: ByteDNS
-  - domain_suffix:
-      match: douyin.com
-      value: ByteDNS
-  - domain_suffix:
-      match: douyincdn.com
-      value: ByteDNS
-  - domain_suffix:
-      match: douyinpic.com
-      value: ByteDNS
-  - domain_suffix:
-      match: douyinstatic.com
-      value: ByteDNS
-  - domain_suffix:
-      match: douyinvod.com
-      value: ByteDNS
-  - domain_suffix:
-      match: idouyinvod.com
-      value: ByteDNS
-  - domain_suffix:
-      match: iesdouyin.com
-      value: ByteDNS
-  - domain_suffix:
-      match: isnssdk.com
-      value: ByteDNS
-  - domain_suffix:
-      match: ixigua.com
-      value: ByteDNS
-  - domain_suffix:
-      match: pstatp.com
-      value: ByteDNS
-  - domain_suffix:
-      match: toutiao.com
-      value: ByteDNS
-  - domain_suffix:
-      match: toutiaocdn.com
-      value: ByteDNS
+      update_interval: 86400
 
   # DNS 按规则集分流（2027-01-02）：直连类走 DNSPod，代理类走 Default，广告类拒绝解析。
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Lan.yaml
       value: system
-      update_interval: 604800
+      update_interval: 86400
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/AdBlock.yaml
       value: reject
@@ -294,71 +239,71 @@ dns:
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/BlockHttpDNS.yaml
       value: reject
-      update_interval: 604800
+      update_interval: 86400
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Apple.yaml
       value: DNSPod
-      update_interval: 604800
+      update_interval: 86400
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/WeChat.yaml
       value: DNSPod
-      update_interval: 604800
+      update_interval: 86400
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Microsoft.yaml
       value: DNSPod
-      update_interval: 604800
+      update_interval: 86400
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/AIGC.yaml
       value: Default
-      update_interval: 604800
+      update_interval: 86400
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/PayPal.yaml
       value: Default
-      update_interval: 604800
+      update_interval: 86400
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/GitHub.yaml
       value: Default
-      update_interval: 604800
+      update_interval: 86400
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Bing.yaml
       value: Default
-      update_interval: 604800
+      update_interval: 86400
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Spotify.yaml
       value: Default
-      update_interval: 604800
+      update_interval: 86400
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/TikTok.yaml
       value: Default
-      update_interval: 604800
+      update_interval: 86400
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Netflix.yaml
       value: Default
-      update_interval: 604800
+      update_interval: 86400
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Disney.yaml
       value: Default
-      update_interval: 604800
+      update_interval: 86400
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/HBO.yaml
       value: Default
-      update_interval: 604800
+      update_interval: 86400
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Telegram.yaml
       value: Default
-      update_interval: 604800
+      update_interval: 86400
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Twitter.yaml
       value: Default
-      update_interval: 604800
+      update_interval: 86400
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Instagram.yaml
       value: Default
-      update_interval: 604800
+      update_interval: 86400
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Direct.yaml
       value: DNSPod
-      update_interval: 604800
+      update_interval: 86400
   # Loyalsoldier 国内域名集（geosite:cn 展开，约10.8万条）：解析走国内 DNS
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/direct.txt
@@ -376,15 +321,15 @@ dns:
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/YouTubeMusic.yaml
       value: Google
-      update_interval: 604800
+      update_interval: 86400
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/YouTube.yaml
       value: Google
-      update_interval: 604800
+      update_interval: 86400
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Google.yaml
       value: Google
-      update_interval: 604800
+      update_interval: 86400
 
   - domain_suffix:
       match: cn
@@ -409,8 +354,7 @@ dns:
     - 104.16.248.249
     - 104.16.249.249
 
-  proxy_nameservers:
-  - ProxyDNS
+  # 无 proxy_nameservers：代理 DNS 与默认 DNS 共用上方 Forward 分流（官方文档：设了会绕过 Forward 强制走指定上游，境外域名被国内 DoH 直连解析有污染/泄漏风险）
 
   block_ips:
   - 0.0.0.0/8
@@ -661,11 +605,21 @@ policy_groups:
     name: 猎杀广告
     policies:
     - REJECT
+    - DIRECT
     icon: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/image/AdBlock.png
-    hidden: true
 
 # 五、分流规则（自上而下首个命中生效）
 rules:
+# GitHub 必须走节点（显式规则，不依赖规则集加载；Loyalsoldier 国内集含 github.com，靠置顶防直连）
+- domain_suffix:
+    match: github.com
+    policy: GitHub
+- domain_suffix:
+    match: githubusercontent.com
+    policy: GitHub
+- domain_suffix:
+    match: githubassets.com
+    policy: GitHub
 # byr.pt 只有 AAAA 无 A，用户本意校园网 IPv6 直连：DIRECT+bypass+real_ip+MITM excludes 四件套，
 # hosts 钉 AAAA。主配置 ipv6:false（官方文档仅述「是否启用 IPv6」，未述 DIRECT 例外），
 # 靠 bypass 绕过隧道走系统 IPv6 路由；若校园网仍不通，最小改动是临时改 ipv6:true 再测
@@ -782,20 +736,17 @@ rules:
     match: icbc-ltd.com
     policy: DIRECT
 
-- rule_set:
-    match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Lan.yaml
-    policy: DIRECT
-    update_interval: 604800
-
+# msmp 拦截（SkipProxy 模块同名 REJECT 为冗余兜底）
 - domain:
     match: msmp.abchina.com.cn
     policy: REJECT
 - rule_set:
-    match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/AdBlock.yaml
-    policy: 猎杀广告
+    match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Lan.yaml
+    policy: DIRECT
     update_interval: 86400
+
 - rule_set:
-    match: https://ruleset.skk.moe/List/non_ip/reject.conf
+    match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/AdBlock.yaml
     policy: 猎杀广告
     update_interval: 86400
 - rule_set:
@@ -805,74 +756,12 @@ rules:
 - rule_set:
     match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/BlockHttpDNS.yaml
     policy: 猎杀广告
-    update_interval: 604800
+    update_interval: 86400
 
-- domain_suffix:
-    match: amemv.com
+- rule_set:
+    match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Douyin.yaml
     policy: DIRECT
-- domain_suffix:
-    match: awemeughun.com
-    policy: DIRECT
-- domain_suffix:
-    match: bytecdn.cn
-    policy: DIRECT
-- domain_suffix:
-    match: bytecdn.com
-    policy: DIRECT
-- domain_suffix:
-    match: bytegoofy.com
-    policy: DIRECT
-- domain_suffix:
-    match: byteimg.com
-    policy: DIRECT
-- domain_suffix:
-    match: bytedance.com
-    policy: DIRECT
-- domain_suffix:
-    match: bytedns.net
-    policy: DIRECT
-- domain_suffix:
-    match: bytednsdoc.com
-    policy: DIRECT
-- domain_suffix:
-    match: douyin.com
-    policy: DIRECT
-- domain_suffix:
-    match: douyincdn.com
-    policy: DIRECT
-- domain_suffix:
-    match: douyinpic.com
-    policy: DIRECT
-- domain_suffix:
-    match: douyinstatic.com
-    policy: DIRECT
-- domain_suffix:
-    match: douyinvod.com
-    policy: DIRECT
-- domain_suffix:
-    match: idouyinvod.com
-    policy: DIRECT
-- domain_suffix:
-    match: iesdouyin.com
-    policy: DIRECT
-- domain_suffix:
-    match: isnssdk.com
-    policy: DIRECT
-- domain_suffix:
-    match: ixigua.com
-    policy: DIRECT
-- domain_suffix:
-    match: pstatp.com
-    policy: DIRECT
-- domain_suffix:
-    match: snssdk.com
-    policy: DIRECT
-- domain_suffix:
-    match: toutiao.com
-    policy: DIRECT
-- domain_suffix:
-    match: toutiaocdn.com
-    policy: DIRECT
+    update_interval: 86400
 - domain_suffix:
     match: gifshow.com
     policy: DIRECT
@@ -895,26 +784,26 @@ rules:
 - rule_set:
     match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Apple.yaml
     policy: Apple
-    update_interval: 604800
+    update_interval: 86400
 
 - rule_set:
     match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/AIGC.yaml
     policy: AIGC
-    update_interval: 604800
+    update_interval: 86400
 
 - rule_set:
     match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/YouTube.yaml
     policy: YouTube
-    update_interval: 604800
+    update_interval: 86400
 - rule_set:
     match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/YouTubeMusic.yaml
     policy: YouTubeMusic
-    update_interval: 604800
+    update_interval: 86400
 
 - rule_set:
     match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Google.yaml
     policy: Google
-    update_interval: 604800
+    update_interval: 86400
 
 - domain_suffix:
     match: windowsupdate.com
@@ -928,15 +817,15 @@ rules:
 - rule_set:
     match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Bing.yaml
     policy: Bing
-    update_interval: 604800
+    update_interval: 86400
 - rule_set:
     match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Microsoft.yaml
     policy: Microsoft
-    update_interval: 604800
+    update_interval: 86400
 - rule_set:
     match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/GitHub.yaml
     policy: GitHub
-    update_interval: 604800
+    update_interval: 86400
 - domain_suffix:
     match: workers.dev
     policy: Proxy
@@ -947,45 +836,45 @@ rules:
 - rule_set:
     match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Spotify.yaml
     policy: Spotify
-    update_interval: 604800
+    update_interval: 86400
 - rule_set:
     match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/TikTok.yaml
     policy: TikTok
-    update_interval: 604800
+    update_interval: 86400
 - rule_set:
     match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Netflix.yaml
     policy: Netflix
-    update_interval: 604800
+    update_interval: 86400
 - rule_set:
     match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Disney.yaml
     policy: Disney
-    update_interval: 604800
+    update_interval: 86400
 - rule_set:
     match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/HBO.yaml
     policy: HBO
-    update_interval: 604800
+    update_interval: 86400
 
 - rule_set:
     match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/PayPal.yaml
     policy: PayPal
-    update_interval: 604800
+    update_interval: 86400
 
 - rule_set:
     match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Telegram.yaml
     policy: Telegram
-    update_interval: 604800
+    update_interval: 86400
 - rule_set:
     match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Twitter.yaml
     policy: Twitter
-    update_interval: 604800
+    update_interval: 86400
 - rule_set:
     match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Instagram.yaml
     policy: Instagram
-    update_interval: 604800
+    update_interval: 86400
 - rule_set:
     match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/WeChat.yaml
     policy: WeChat
-    update_interval: 604800
+    update_interval: 86400
 
 - geoip:
     match: CN
@@ -994,7 +883,7 @@ rules:
 - rule_set:
     match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Direct.yaml
     policy: DIRECT
-    update_interval: 604800
+    update_interval: 86400
 # Loyalsoldier 国内域名集直连（广告域名已由上方 AdBlock 先拦截）
 - rule_set:
     match: https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/direct.txt
