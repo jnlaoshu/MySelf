@@ -204,9 +204,6 @@ dns:
       match: qlogo.cn
       value: DNSPod
   - domain_suffix:
-      match: qq.com
-      value: DNSPod
-  - domain_suffix:
       match: servicewechat.com
       value: DNSPod
   - domain_suffix:
@@ -235,7 +232,7 @@ dns:
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/AdBlock.yaml
       value: reject
-      update_interval: 604800
+      update_interval: 86400
   - proxy_rule_set:
       match: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/BlockHttpDNS.yaml
       value: reject

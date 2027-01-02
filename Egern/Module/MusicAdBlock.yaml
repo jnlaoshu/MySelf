@@ -136,5 +136,6 @@ Spotify_去广告_Request = type=http-request, pattern=^https:\/\/(spclient\.wg\
 # 网易云（去广告脚本）；喜马拉雅解锁脚本已移除，仅规则+JQ
 网易云_核心净化 = type=http-response, pattern=^https?:\/\/interface(\d)?\.music\.163\.com\/e?api\/(link|ad|search|side-bar)\/.*, requires-body=true, script-path=https://gist.githubusercontent.com/ddgksf2013/4f53b7c6083678df25fecc8ff68b52c4/raw/netease.adblock.js
 
+# MITM 主机范围偏宽（如 *.kuwo.cn 等通配），收窄需真机逐项验证，暂保留待验证。
 [MITM]
 hostname = %APPEND% splash.kugou.com, *.kuwo.cn, interface.music.163.com, interface3.music.163.com, tmeadcomm.y.qq.com, mobile.ximalaya.com, mobilehera.ximalaya.com, mobwsa.ximalaya.com, app.qtfm.cn, app.missevan.com, beta-luna.douyin.com, api.qishui.com, spclient.wg.spotify.com, *-spclient.spotify.com

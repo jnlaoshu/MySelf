@@ -1,7 +1,7 @@
 # ==========================================
 # 名称：一汽奥迪 App 去广告
 # 功能：拦截开屏广告、首页展位广告、轮播大图与行为追踪探针。
-# 引用：https://raw.githubusercontent.com/jnlaoshu/MySelf/refs/heads/main/Egern/Module/Audi_AdBlock.yaml
+# 引用：https://raw.githubusercontent.com/jnlaoshu/MySelf/refs/heads/main/Egern/Module/AudiAdBlock.yaml
 # 更新：2027-01-01（location 改官方 reject-dict 特殊值，删未用 MITM 主机）
 # ==========================================
 name: "一汽奥迪去广告"

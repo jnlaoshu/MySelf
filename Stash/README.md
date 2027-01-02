@@ -4,6 +4,8 @@
 
 仅搬运与同步上游配置和脚本，不维护脚本本身。
 
+> 性质说明：本目录含去广告配置与 TikTok 区域解锁等解锁类内容，均为第三方上游（来源见各文件内引用），使用风险自负。
+
 ### 全局配置
 
 * [Config.yaml](https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Stash/Config.yaml)
