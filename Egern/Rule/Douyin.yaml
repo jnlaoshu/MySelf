@@ -1,0 +1,30 @@
+# 规则名称: Douyin
+# 规则统计: 22
+# 规则来源: 手动维护（抖音/字节系直连名单，须排在 TikTok 规则集之前；快手/小红书仍在主配置显式保留）
+# 引用链接: https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/Douyin.yaml
+# 更新时间: 2027-01-02
+# 注意: 本文件为手动规则集，已在 Build 工作流 MANUAL_ONLY 排除名单登记，不参与上游同步，勿删登记。
+
+domain_suffix_set:
+- amemv.com
+- awemeughun.com
+- bytecdn.cn
+- bytecdn.com
+- bytedance.com
+- bytedns.net
+- bytednsdoc.com
+- bytegoofy.com
+- byteimg.com
+- douyin.com
+- douyincdn.com
+- douyinpic.com
+- douyinstatic.com
+- douyinvod.com
+- idouyinvod.com
+- iesdouyin.com
+- isnssdk.com
+- ixigua.com
+- pstatp.com
+- snssdk.com
+- toutiao.com
+- toutiaocdn.com
